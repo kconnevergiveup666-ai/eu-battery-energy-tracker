@@ -1003,7 +1003,7 @@ window.CURATED = [
         { date: "2026-09-09", lane: "epc", text: "三位报告员发布联合报告草案（267 条修正案）：“欧洲制造”与低碳门槛 2036 年升至 50%；纳入海事制造；战略材料扩展至建筑用塑料；提高风机/光伏/热泵/核电的欧盟成分" },
         { date: "2026-12-01", lane: "epc", text: "联合委员会表决（Legislative Train 排期）", planned: true },
         { date: "2026-12-14", lane: "epc", text: "媒体报道（MLex）：委员会表决推迟至 12 月 14 日，修正案超过 5,000 条", planned: true, src: "MLex（媒体）", verified: false },
-        { date: "2026-12-14", lane: "epp", text: "全会表决并确定议会谈判立场（12 月 14 日当周，待确认；OEIL 预测日期 14/12）", planned: true }
+        { date: "2026-12-14", lane: "epp", text: "全会表决并确定议会谈判立场（日期待定；OEIL 已撤下原 12 月 14 日预测）", planned: true }
       ],
       outlook: "议会与理事会立场均预计在 2026 年底前后形成，2027 年进入三方谈判；理事会内部对“欧洲制造”概念分歧明显。"
     },
@@ -2124,7 +2124,8 @@ window.CURATED = [
       { date: "2026-01-13", stage: "wp", label: "环境工作组非正式会议首次交换意见", body: "环境工作组" },
       { date: "2026-03-17", stage: "wp", label: "环境理事会政策辩论", body: "环境理事会" },
       { date: "2026-06-25", stage: "wp", label: "环境理事会第二次政策辩论", body: "环境理事会" },
-      { date: "2026-12-11", stage: "ga", label: "预计环境理事会达成总体方针", body: "环境理事会", planned: true }
+      { date: "2026-12-09", stage: "wp", label: "成员国未能就理事会立场达成一致（媒体报道）", body: "常驻代表委员会" },
+      { date: "2026-12-16", stage: "ga", label: "主席国再次尝试达成总体方针（媒体报道）", body: "理事会", planned: true }
     ],
     tracking: {
       asOf: "2026-10-25", source: "EP Legislative Train",
@@ -2135,9 +2136,10 @@ window.CURATED = [
         { date: "2026-04-17", lane: "epc", text: "报告员发布报告草案（提出进一步重大修改）" },
         { date: "2026-04-29", lane: "other", text: "欧洲经济和社会委员会通过意见（报告员 Matteo Borsani）" },
         { date: "2026-10-14", lane: "other", text: "欧洲地区委员会通过“汽车一揽子”意见" },
-        { date: "2026-11-23", lane: "epp", text: "全会表决预计日期（Legislative Train）；OEIL 预测为 2026-12-14", planned: true }
+        { date: "2026-11-23", lane: "epp", text: "全会表决预计日期（Legislative Train）；OEIL 现定为 2026-12-15", planned: true },
+        { date: "2026-12-10", lane: "other", text: "媒体报道（electrive）：成员国 12 月 9 日仍未就理事会立场达成一致，主席国将于 12 月 16 日再试", src: "electrive（媒体）" }
       ],
-      outlook: "ENVI 已于 2026-11-04 表决；理事会预计 2026-12-11 达成总体方针，之后启动三方谈判。"
+      outlook: "ENVI 已于 2026-11-04 表决，全会定于 2026-12-15；理事会立场 12-09 未能达成，主席国定于 12-16 再试，之后启动三方谈判。"
     },
     milestones: []
   },
@@ -3033,7 +3035,8 @@ window.CURATED = [
    "impactZh": [
     "2027 年起，使用亚洲进口电芯或电池包的英国产电动车出口欧盟、欧盟产电动车出口英国，可能无法享受零关税，须按 10% 整车关税缴纳",
     "最终规则的具体比例以 TCA 附件 3 原文为准（一般理解为整车非原产材料上限降至 45% 左右，并要求电池具备原产资格，待核实）",
-    "在英国或欧盟本地生产电芯、电池包的价值显著上升"
+    "在英国或欧盟本地生产电芯、电池包的价值显著上升",
+    "2026-12-07 媒体报道（electrive）：欧委会已提出具体方案，争取在 2027 年 1 月 1 日前避免英欧之间电动车 10% 关税；尚无正式决定，待核实"
    ],
    "batteryImpact": {
     "level": "high",
