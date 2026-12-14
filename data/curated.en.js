@@ -807,7 +807,7 @@ window.CURATED_EN = {
     "Rapporteurs publish joint draft report (267 amendments): ‘Made in Europe’ and low-carbon thresholds up to 50% by 2036; maritime manufacturing included; strategic materials extended to construction plastics; higher EU content for wind, solar, heat pumps and nuclear",
     "Joint committee vote (Legislative Train schedule)",
     "Press report (MLex): committee vote postponed to 14 December, over 5,000 amendments",
-    "Plenary vote and EP negotiating position (week of 14 December, to be confirmed; OEIL forecast 14/12)"
+    "Plenary vote and EP negotiating position (date open; OEIL has withdrawn the earlier 14 December forecast)"
    ],
    "outlook": "EP and Council positions are both expected around end-2026, with trilogues in 2027; member states are clearly divided over the ‘Made in Europe’ concept.",
    "src": [
@@ -1853,8 +1853,12 @@ window.CURATED_EN = {
     "body": "Environment Council"
    },
    {
-    "label": "Environment Council expected to agree a general approach",
-    "body": "Environment Council"
+    "label": "Member States fail to agree a Council position (media reports)",
+    "body": "Coreper"
+   },
+   {
+    "label": "Presidency tries again for a general approach (media reports)",
+    "body": "Council"
    }
   ],
   "tracking": {
@@ -1865,16 +1869,18 @@ window.CURATED_EN = {
     "Rapporteur publishes draft report (proposing further major changes)",
     "EESC adopts opinion (rapporteur Matteo Borsani)",
     "Committee of the Regions adopts opinion on the Automotive Package",
-    "Expected plenary vote (Legislative Train); OEIL forecast 2026-12-14"
+    "Expected plenary vote (Legislative Train); OEIL now lists 2026-12-15",
+    "Press report (electrive): Member States still had no Council position on 9 December; the Presidency will try again on 16 December"
    ],
-   "outlook": "ENVI voted on 2026-11-04; the Council is expected to agree a general approach on 2026-12-11, followed by trilogues.",
+   "outlook": "ENVI voted on 2026-11-04 and the plenary is set for 2026-12-15; Member States failed to agree a Council position on 12-09 and the Presidency will try again on 12-16, followed by trilogues.",
    "src": [
     null,
     null,
     null,
     null,
     null,
-    null
+    null,
+    "electrive (press)"
    ]
   }
  },
@@ -2687,7 +2693,8 @@ window.CURATED_EN = {
   "impact": [
    "From 2027, UK-built EVs using imported Asian cells or packs exported to the EU (and EU-built EVs exported to the UK) may lose tariff-free access and pay the 10% car tariff",
    "Exact final thresholds are in TCA Annex 3 (commonly understood as about 45% maximum non-originating content for vehicles plus an originating battery; to be verified)",
-   "Cell and pack production in the UK or EU becomes much more valuable"
+   "Cell and pack production in the UK or EU becomes much more valuable",
+   "7 Dec 2026 press report (electrive): the Commission has put forward a concrete proposal to avoid 10% EV tariffs between the UK and EU from 1 January 2027; no formal decision yet, to be verified"
   ],
   "bi": {
    "levelNote": "Battery origin decides whether the vehicle trades tariff-free between the UK and EU",
