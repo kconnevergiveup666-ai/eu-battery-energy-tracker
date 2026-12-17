@@ -7087,6 +7087,714 @@ window.CURATED = [
     ],
     "outlook": "13 个州设有储能采购目标；伊利诺伊、弗吉尼亚 2026 年新设或提高目标"
    }
+  },
+  /* ================= 土耳其 · 巴西 · 墨西哥 · 加拿大 ================= */
+  {
+   "id": "tr-ev-duty",
+   "oeil": "",
+   "jurisdiction": "tr",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "对中国产电动车加征的额外关税及进口许可要求",
+    "status": "adopted",
+    "url": "https://turkishminute.com/2026/09/15/wto-panel-finds-turkeys-taxes-import-curbs-on-chinese-evs-violate-trade-rules/",
+    "statusNote": "WTO 专家组 2026 年 7 月裁定措施违规，报告审议已推迟，双方据报道在谈判和解",
+    "basis": "总统关税决定；WTO 争端 DS629"
+   },
+   "nameZh": "土耳其对中国电动车的额外关税与进口许可",
+   "shortZh": "土耳其对华电动车关税",
+   "category": "tr",
+   "relevance": "core",
+   "tags": [
+    "关税",
+    "电动车",
+    "WTO 争端"
+   ],
+   "summaryZh": "土耳其 2024 年起对中国产电动车在 10% 普通关税之上加征 40% 额外关税，并对进口电动车设置售后服务网络等进口许可条件；燃油车和混动车额外关税 2025 年 1 月起由 40% 提高到 50%。据报道，2025 年 9 月额外关税改为针对欧盟和自贸伙伴以外来源的乘用车，按完税价格 30% 或每辆最低 8,500 美元征收（待核实）。中国诉诸 WTO（DS629），专家组 2026 年 7 月 28 日发布报告，认定额外关税超出土耳其约束税率、进口许可对中国车构成歧视；报告审议已推迟，双方据报道在谈判和解。",
+   "impactZh": [
+    "中国品牌电动车在土耳其的价格优势大幅缩小，2025–2026 年销量明显下滑",
+    "WTO 裁决和中土和解谈判可能带来关税下调，需跟踪",
+    "土耳其通过“投资换豁免”引导中国车企在当地设厂"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接影响中国车载电池需求",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-06-08",
+     "kind": "apply",
+     "label": "对中国产车辆加征 40% 额外关税（据报道）",
+     "verified": false
+    },
+    {
+     "date": "2025-01-01",
+     "kind": "amend",
+     "label": "燃油车和混动车额外关税提高到 50%"
+    },
+    {
+     "date": "2026-07-28",
+     "kind": "info",
+     "label": "WTO 专家组报告认定措施违规（DS629）"
+    },
+    {
+     "date": "2026-10-27",
+     "kind": "review",
+     "label": "WTO 争端解决机构推迟审议报告",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "土耳其官方公报 / 贸易部",
+    "url": "https://turkishminute.com/2026/09/15/wto-panel-finds-turkeys-taxes-import-curbs-on-chinese-evs-violate-trade-rules/",
+    "items": [
+     {
+      "date": "2024-06-08",
+      "lane": "tr",
+      "text": "对中国产车辆加征 40% 额外关税（据报道）",
+      "verified": false
+     },
+     {
+      "date": "2025-01-01",
+      "lane": "tr",
+      "text": "燃油车和混动车额外关税提高到 50%"
+     },
+     {
+      "date": "2026-07-28",
+      "lane": "tr",
+      "text": "WTO 专家组报告认定措施违规（DS629）"
+     },
+     {
+      "date": "2026-10-27",
+      "lane": "tr",
+      "text": "WTO 争端解决机构推迟审议报告",
+      "verified": false
+     }
+    ],
+    "outlook": "WTO 专家组 2026 年 7 月裁定措施违规，报告审议已推迟，双方据报道在谈判和解"
+   }
+  },
+  {
+   "id": "tr-invest-exempt",
+   "oeil": "",
+   "jurisdiction": "tr",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "投资激励证书与进口关税豁免（比亚迪马尼萨项目）",
+    "status": "adopted",
+    "url": "https://www.turkishminute.com/2026/06/11/turkey-suspends-byd-tax-exemptions-over-stalled-1-billion-factory-plan-report/",
+    "statusNote": "2026 年初因工厂停滞暂停对比亚迪的关税豁免，并警告可能追回",
+    "basis": "投资换关税豁免"
+   },
+   "nameZh": "土耳其以投资换关税豁免：比亚迪马尼萨工厂案例",
+   "shortZh": "土耳其投资换豁免",
+   "category": "tr",
+   "relevance": "core",
+   "tags": [
+    "本地生产",
+    "投资激励",
+    "关税豁免"
+   ],
+   "summaryZh": "2024 年 7 月比亚迪与土耳其签约在马尼萨投资约 10 亿美元建设年产 15 万辆的工厂，作为交换获得额外关税和相关进口税费豁免。2026 年比亚迪表示搁置该项目、优先建设匈牙利塞格德工厂，土耳其据报道自 2026 年初暂停对其关税豁免，并警告若不履行投资须退还已享受的优惠。这一案例说明“投资换豁免”的承诺具有约束力。",
+   "impactZh": [
+    "在土耳其以投资承诺换取关税豁免，须按期履约，否则面临追缴",
+    "其他中国车企若考虑在土耳其设厂，可参照比亚迪条款评估风险"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "当地电池配套需求取决于整车厂落地",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-07-08",
+     "kind": "adopt",
+     "label": "比亚迪与土耳其签署马尼萨工厂投资协议"
+    },
+    {
+     "date": "2026-01-01",
+     "kind": "amend",
+     "label": "据报道暂停对比亚迪的关税豁免",
+     "verified": false
+    },
+    {
+     "date": "2026-06-10",
+     "kind": "info",
+     "label": "比亚迪表示搁置土耳其工厂，优先匈牙利"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "土耳其官方公报 / 贸易部",
+    "url": "https://www.turkishminute.com/2026/06/11/turkey-suspends-byd-tax-exemptions-over-stalled-1-billion-factory-plan-report/",
+    "items": [
+     {
+      "date": "2024-07-08",
+      "lane": "tr",
+      "text": "比亚迪与土耳其签署马尼萨工厂投资协议"
+     },
+     {
+      "date": "2026-01-01",
+      "lane": "tr",
+      "text": "据报道暂停对比亚迪的关税豁免",
+      "verified": false
+     },
+     {
+      "date": "2026-06-10",
+      "lane": "tr",
+      "text": "比亚迪表示搁置土耳其工厂，优先匈牙利"
+     }
+    ],
+    "outlook": "2026 年初因工厂停滞暂停对比亚迪的关税豁免，并警告可能追回"
+   }
+  },
+  {
+   "id": "br-ev-tariff",
+   "oeil": "",
+   "jurisdiction": "br",
+   "ptype": "trade",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "外贸委员会（Gecex）电动车和混动车进口关税逐步恢复决议",
+    "status": "adopted",
+    "url": "https://eixos.com.br/politica/governo-renova-cota-de-importacao-de-veiculos-eletricos-e-anfavea-promete-ir-a-justica/",
+    "statusNote": "整车 2026 年 7 月起 35%；CKD 散件 2026 年底前 14%，2027 年 1 月起 35%；零关税散件配额延至 2026 年底",
+    "basis": "2024 年起逐年提高，鼓励本地组装"
+   },
+   "nameZh": "巴西电动车进口关税逐年恢复与散件配额",
+   "shortZh": "巴西电动车进口关税",
+   "category": "br",
+   "relevance": "core",
+   "tags": [
+    "关税",
+    "本地组装",
+    "CKD/SKD"
+   ],
+   "summaryZh": "巴西 2024 年 1 月起恢复电动车进口关税，纯电动车税率由 10% 逐年提高，2026 年 7 月 1 日起整车达到 35% 上限，混动车同步提高。为鼓励本地组装，CKD 散件税率 2026 年底前保持 14%，2027 年 1 月起升至 35%。外贸委员会 2026 年 6 月 23 日决定，自 7 月 1 日起再给予 6 个月、总额 4.63 亿美元的 CKD/SKD 零关税配额，主要惠及在卡马萨里建厂的比亚迪；巴西汽车制造商协会（Anfavea）表示将诉诸法院。",
+   "impactZh": [
+    "整车出口巴西的税负已达 35%，本地组装成为主流",
+    "2027 年起散件税率也将升至 35%，须加快零部件本地化",
+    "配额政策反复，需跟踪 2027 年是否再延长"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "本地组装带动电池包在巴西组装需求",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "评估在巴西组装电池包"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-01-01",
+     "kind": "apply",
+     "label": "电动车进口关税恢复征收（纯电 10%）"
+    },
+    {
+     "date": "2026-06-23",
+     "kind": "adopt",
+     "label": "Gecex 续期 4.63 亿美元散件零关税配额（7–12 月）"
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "apply",
+     "label": "整车进口关税达到 35%"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "apply",
+     "label": "CKD 散件关税升至 35%"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "巴西外贸委员会（Gecex）/ 发展工贸部",
+    "url": "https://eixos.com.br/politica/governo-renova-cota-de-importacao-de-veiculos-eletricos-e-anfavea-promete-ir-a-justica/",
+    "items": [
+     {
+      "date": "2024-01-01",
+      "lane": "br",
+      "text": "电动车进口关税恢复征收（纯电 10%）"
+     },
+     {
+      "date": "2026-06-23",
+      "lane": "br",
+      "text": "Gecex 续期 4.63 亿美元散件零关税配额（7–12 月）"
+     },
+     {
+      "date": "2026-07-01",
+      "lane": "br",
+      "text": "整车进口关税达到 35%"
+     }
+    ],
+    "outlook": "整车 2026 年 7 月起 35%；CKD 散件 2026 年底前 14%，2027 年 1 月起 35%；零关税散件配额延至 2026 年底"
+   }
+  },
+  {
+   "id": "br-mover",
+   "oeil": "",
+   "jurisdiction": "br",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-act",
+    "ref": "第 14.902/2024 号法律（绿色出行与创新计划，Mover）",
+    "status": "adopted",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm",
+    "statusNote": "2024–2028 年激励总额约 193 亿雷亚尔，2026 年上限 39 亿",
+    "basis": "汽车产业政策：研发和生产激励、按能效差别征收工业产品税（IPI）"
+   },
+   "nameZh": "巴西 Mover 计划：汽车研发激励与“绿色 IPI”",
+   "shortZh": "巴西 Mover 计划",
+   "category": "br",
+   "relevance": "core",
+   "tags": [
+    "研发激励",
+    "能效",
+    "工业产品税"
+   ],
+   "summaryZh": "2024 年 6 月 27 日生效的第 14.902/2024 号法律设立 Mover 计划，取代 Rota 2030：获资格的车企在巴西的研发和生产投入可换取财政抵扣，2024–2028 年总额约 193 亿雷亚尔（2026 年上限 39 亿）；工业产品税（IPI）按能效、排放、可回收性等指标差别征收（“绿色 IPI”），并对新车设置强制能效、碳排放和安全要求。",
+   "impactZh": [
+    "在巴西设厂和研发的车企可获财政抵扣，进口车无此待遇",
+    "电动车和高能效车型的 IPI 税率较低"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接带动本地电池配套",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-06-27",
+     "kind": "force",
+     "label": "第 14.902/2024 号法律生效"
+    },
+    {
+     "date": "2028-12-31",
+     "kind": "deadline",
+     "label": "当前激励期结束"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "巴西外贸委员会（Gecex）/ 发展工贸部",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm",
+    "items": [
+     {
+      "date": "2024-06-27",
+      "lane": "br",
+      "text": "第 14.902/2024 号法律生效"
+     }
+    ],
+    "outlook": "2024–2028 年激励总额约 193 亿雷亚尔，2026 年上限 39 亿"
+   }
+  },
+  {
+   "id": "mx-tariff-2026",
+   "oeil": "",
+   "jurisdiction": "mx",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《进出口一般税法》修订（1,463 个税目，2026-01-01 生效）",
+    "status": "adopted",
+    "url": "https://mexiconewsdaily.com/news/congress-approves-tariffs-goods-china/",
+    "statusNote": "轻型车 50%；零部件税率因税目而异（各方报道不一，待核实）",
+    "basis": "对无自贸协定国家（含中国）提高关税"
+   },
+   "nameZh": "墨西哥对中国等非自贸伙伴提高关税（整车 50%）",
+   "shortZh": "墨西哥 2026 年关税上调",
+   "category": "mx",
+   "relevance": "core",
+   "tags": [
+    "关税",
+    "整车",
+    "零部件"
+   ],
+   "summaryZh": "墨西哥参议院 2025 年 12 月 10 日通过关税法修订，涉及 1,463 个税目，2026 年 1 月 1 日起对来自无自贸协定国家（含中国）的轻型车征收 50% 关税，汽车零部件、钢铁、纺织等也大幅提高。墨西哥曾是中国品牌汽车增长最快的海外市场之一。美国同时对墨西哥开展“产能过剩”301 调查，并在《美墨加协定》复审中要求排除含中国核心部件的产品。",
+   "impactZh": [
+    "中国整车出口墨西哥的成本大幅提高",
+    "在墨西哥组装再出口美国的路径同时受墨西哥关税和美国原产地审查双重限制"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "电池和零部件进口税率提高",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "核对电池和储能产品所属税目的新税率"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-12-10",
+     "kind": "adopt",
+     "label": "参议院通过关税法修订"
+    },
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "新关税生效（轻型车 50%）"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "info",
+     "label": "美国认定墨西哥“结构性产能过剩”可诉（301 条款）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "墨西哥联邦官方公报 / 经济部",
+    "url": "https://mexiconewsdaily.com/news/congress-approves-tariffs-goods-china/",
+    "items": [
+     {
+      "date": "2025-12-10",
+      "lane": "mx",
+      "text": "参议院通过关税法修订"
+     },
+     {
+      "date": "2026-01-01",
+      "lane": "mx",
+      "text": "新关税生效（轻型车 50%）"
+     },
+     {
+      "date": "2026-12-11",
+      "lane": "mx",
+      "text": "美国认定墨西哥“结构性产能过剩”可诉（301 条款）"
+     }
+    ],
+    "outlook": "轻型车 50%；零部件税率因税目而异（各方报道不一，待核实）"
+   }
+  },
+  {
+   "id": "mx-usmca",
+   "oeil": "",
+   "jurisdiction": "mx",
+   "ptype": "trade",
+   "local": true,
+   "act": {
+    "kind": "nat-trade",
+    "ref": "《美墨加协定》（USMCA）汽车原产地规则及 2026 年联合复审",
+    "status": "adopted",
+    "url": "https://www.bcg.com/publications/2026/usmca-2-0-a-turning-point-for-north-americas-autos",
+    "statusNote": "联合复审 2026-07-01 启动，美方要求排除含中国核心部件的产品；美国国际贸易委员会须在 2027-07-01 前提交原产地规则调查报告",
+    "basis": "区域价值成分 75%、核心零部件（含先进电池）原产、劳动价值成分 40%–45%"
+   },
+   "nameZh": "《美墨加协定》汽车原产地规则与 2026 年复审",
+   "shortZh": "美墨加协定原产地规则",
+   "category": "mx",
+   "relevance": "core",
+   "tags": [
+    "原产地规则",
+    "北美",
+    "动力电池"
+   ],
+   "summaryZh": "《美墨加协定》要求乘用车区域价值成分达到 75%，发动机、变速箱和先进电池等核心零部件须为原产，40%–45% 的价值由时薪不低于 16 美元的工人生产，整车厂采购的钢铝 70% 须为北美原产。协定 2026 年 7 月 1 日开始联合复审，美方提出取消以中国核心部件为基础的成品的优惠待遇，汽车原产地规则是焦点之一。",
+   "impactZh": [
+    "在墨西哥用中国电芯组装的电池包难以满足先进电池原产要求",
+    "复审可能进一步收紧对中国零部件的限制"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "先进电池须为北美原产才能享受优惠",
+    "segments": [],
+    "compliance": [],
+    "access": [
+     "中国电芯在北美供应链中的份额受限"
+    ],
+    "support": [],
+    "actions": [
+     "跟踪复审对电池原产地规则的修改"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2020-07-01",
+     "kind": "force",
+     "label": "《美墨加协定》生效"
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "review",
+     "label": "联合复审启动"
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "deadline",
+     "label": "美国国际贸易委员会原产地规则调查报告截止"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "墨西哥联邦官方公报 / 经济部",
+    "url": "https://www.bcg.com/publications/2026/usmca-2-0-a-turning-point-for-north-americas-autos",
+    "items": [
+     {
+      "date": "2020-07-01",
+      "lane": "mx",
+      "text": "《美墨加协定》生效"
+     },
+     {
+      "date": "2026-07-01",
+      "lane": "mx",
+      "text": "联合复审启动"
+     }
+    ],
+    "outlook": "联合复审 2026-07-01 启动，美方要求排除含中国核心部件的产品；美国国际贸易委员会须在 2027-07-01 前提交原产地规则调查报告"
+   }
+  },
+  {
+   "id": "ca-ev-quota",
+   "oeil": "",
+   "jurisdiction": "ca",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "《进口管制清单修订令（2026-1）》SOR/2026-32 及《对华附加税令（2024）》修订",
+    "status": "adopted",
+    "url": "https://www.gazette.gc.ca/rp-pr/p2/2026/2026-03-11/html/sor-dors32-eng.html",
+    "statusNote": "2026-03-01 起每年 4.9 万辆配额内按 6.1% 征税，取消 100% 附加税；三年后复审",
+    "basis": "中加 2026 年 1 月达成的电动车与油菜籽关税安排"
+   },
+   "nameZh": "加拿大对中国电动车：100% 附加税改为配额制",
+   "shortZh": "加拿大中国电动车配额",
+   "category": "ca",
+   "relevance": "core",
+   "tags": [
+    "关税配额",
+    "电动车",
+    "中加关系"
+   ],
+   "summaryZh": "加拿大 2024 年 10 月 1 日起对中国产电动车加征 100% 附加税。2026 年 1 月中加达成安排：加方以配额代替附加税，中方下调加拿大油菜籽关税。SOR/2026-32 于 2026 年 3 月 1 日生效，取消 100% 附加税，并将中国电动车纳入进口管制清单，首个配额年（2026 年 3 月至 2027 年 2 月）4.9 万辆按 6.1% 最惠国税率进口，分两个半年期发放，此后据政府公报每年增长 6.5%（待核实）。全球事务部 2026 年 4 月就配额分配方式征求意见。",
+   "impactZh": [
+    "中国电动车重新进入加拿大，但数量受配额限制",
+    "配额分配规则决定各品牌份额",
+    "美国贸易代表批评该安排，可能影响《美墨加协定》复审"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接带动车载电池出口",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-10-01",
+     "kind": "apply",
+     "label": "对中国电动车加征 100% 附加税"
+    },
+    {
+     "date": "2026-01-16",
+     "kind": "adopt",
+     "label": "中加宣布电动车与油菜籽关税安排"
+    },
+    {
+     "date": "2026-03-01",
+     "kind": "force",
+     "label": "SOR/2026-32 生效，配额制取代附加税"
+    },
+    {
+     "date": "2027-02-28",
+     "kind": "deadline",
+     "label": "首个配额年结束"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "加拿大政府公报 / 全球事务部",
+    "url": "https://www.gazette.gc.ca/rp-pr/p2/2026/2026-03-11/html/sor-dors32-eng.html",
+    "items": [
+     {
+      "date": "2024-10-01",
+      "lane": "ca",
+      "text": "对中国电动车加征 100% 附加税"
+     },
+     {
+      "date": "2026-01-16",
+      "lane": "ca",
+      "text": "中加宣布电动车与油菜籽关税安排"
+     },
+     {
+      "date": "2026-03-01",
+      "lane": "ca",
+      "text": "SOR/2026-32 生效，配额制取代附加税"
+     }
+    ],
+    "outlook": "2026-03-01 起每年 4.9 万辆配额内按 6.1% 征税，取消 100% 附加税；三年后复审"
+   }
+  },
+  {
+   "id": "ca-evas",
+   "oeil": "",
+   "jurisdiction": "ca",
+   "ptype": "product",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "《电动车可得性标准》（EVAS）废止提案与新排放标准",
+    "status": "draft",
+    "url": "https://www.mccarthy.ca/en/insights/blogs/canadian-era-perspectives/changing-lanes-canada-proposes-to-replace-its-zev-sales-mandate-with-technology-neutral-emission-standards",
+    "statusNote": "2026-08-15 公布废止 EVAS 的修订草案，改为技术中性的排放标准（2035 年电动车占比约 75%、2040 年 90%）",
+    "basis": "《乘用车和轻型卡车温室气体排放条例》修订"
+   },
+   "nameZh": "加拿大放弃电动车销售强制令，改为技术中性排放标准",
+   "shortZh": "加拿大电动车强制令调整",
+   "category": "ca",
+   "relevance": "core",
+   "tags": [
+    "零排放车",
+    "排放标准"
+   ],
+   "summaryZh": "加拿大原定 2026 车型年新车 20% 须为零排放车（EVAS）。2025 年 9 月政府暂停 2026 年目标，2026 年 2 月的汽车产业战略提出改为技术中性的温室气体排放标准，2026 年 8 月 15 日公布废止 EVAS 的修订草案，长期目标约为 2035 年电动车销量占比 75%、2040 年 90%。",
+   "impactZh": [
+    "短期电动车需求压力下降",
+    "长期目标仍保留，电池需求预期放缓而非取消"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "加拿大动力电池需求预期放缓",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-09-05",
+     "kind": "amend",
+     "label": "暂停 2026 年零排放车目标"
+    },
+    {
+     "date": "2026-08-15",
+     "kind": "consult",
+     "label": "公布废止 EVAS 的修订草案"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "加拿大政府公报 / 全球事务部",
+    "url": "https://www.mccarthy.ca/en/insights/blogs/canadian-era-perspectives/changing-lanes-canada-proposes-to-replace-its-zev-sales-mandate-with-technology-neutral-emission-standards",
+    "items": [
+     {
+      "date": "2025-09-05",
+      "lane": "ca",
+      "text": "暂停 2026 年零排放车目标"
+     },
+     {
+      "date": "2026-08-15",
+      "lane": "ca",
+      "text": "公布废止 EVAS 的修订草案"
+     }
+    ],
+    "outlook": "2026-08-15 公布废止 EVAS 的修订草案，改为技术中性的排放标准（2035 年电动车占比约 75%、2040 年 90%）"
+   }
+  },
+  {
+   "id": "ca-ica-minerals",
+   "oeil": "",
+   "jurisdiction": "ca",
+   "ptype": "invest",
+   "local": false,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "《加拿大投资法》关键矿产领域国有企业投资政策（2022）",
+    "status": "adopted",
+    "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2022/10/canada-strengthens-guidelines-to-protect-critical-minerals-sectors-from-foreign-state-owned-enterprises.html",
+    "statusNote": "外国国有或受国家影响企业对关键矿产的投资仅在特殊情况下获批",
+    "basis": "国家安全审查"
+   },
+   "nameZh": "加拿大限制外国国有企业投资关键矿产",
+   "shortZh": "加拿大关键矿产投资审查",
+   "category": "ca",
+   "relevance": "core",
+   "tags": [
+    "外资审查",
+    "关键矿产",
+    "锂"
+   ],
+   "summaryZh": "加拿大 2022 年 10 月 28 日发布政策：外国国有企业或受国家影响的投资者对加拿大关键矿产（含锂、镍、钴、石墨）的收购和投资，仅在“特殊情况下”获得批准，且国家安全审查适用于任何规模的交易。政府随后于 2022 年 11 月命令三家中国企业剥离在加锂矿公司的持股。",
+   "impactZh": [
+    "中国企业基本无法投资加拿大锂、镍等关键矿产",
+    "以承购协议代替股权投资也可能受到审查"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接影响电池原料来源",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2022-10-28",
+     "kind": "adopt",
+     "label": "发布关键矿产国有企业投资政策"
+    },
+    {
+     "date": "2022-11-02",
+     "kind": "info",
+     "label": "命令三家中国企业剥离锂矿持股"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "加拿大政府公报 / 全球事务部",
+    "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2022/10/canada-strengthens-guidelines-to-protect-critical-minerals-sectors-from-foreign-state-owned-enterprises.html",
+    "items": [
+     {
+      "date": "2022-10-28",
+      "lane": "ca",
+      "text": "发布关键矿产国有企业投资政策"
+     },
+     {
+      "date": "2022-11-02",
+      "lane": "ca",
+      "text": "命令三家中国企业剥离锂矿持股"
+     }
+    ],
+    "outlook": "外国国有或受国家影响企业对关键矿产的投资仅在特殊情况下获批"
+   }
   }
 ];
 
@@ -7106,5 +7814,9 @@ window.CATEGORIES = {
   id:        { zh: "印度尼西亚", color: "id" },
   vn:        { zh: "越南", color: "vn" },
   th:        { zh: "泰国", color: "th" },
-  us:        { zh: "美国", color: "us" }
+  us:        { zh: "美国", color: "us" },
+  tr:        { zh: "土耳其", color: "tr" },
+  br:        { zh: "巴西", color: "br" },
+  mx:        { zh: "墨西哥", color: "mx" },
+  ca:        { zh: "加拿大", color: "ca" }
 };

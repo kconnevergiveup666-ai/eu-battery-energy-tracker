@@ -21,7 +21,11 @@ window.CURATED_EN = {
   "id": "Indonesia",
   "vn": "Vietnam",
   "th": "Thailand",
-  "us": "United States"
+  "us": "United States",
+  "tr": "Türkiye",
+  "br": "Brazil",
+  "mx": "Mexico",
+  "ca": "Canada"
  },
  "batteries": {
   "name": "Batteries and Waste Batteries Regulation",
@@ -5094,6 +5098,381 @@ window.CURATED_EN = {
    "ref": "State storage procurement targets and market mechanisms",
    "statusNote": "13 states have storage procurement targets; Illinois and Virginia set or raised targets in 2026",
    "basis": "State legislation and utility commission orders"
+  }
+ },
+ "tr-ev-duty": {
+  "name": "Türkiye's additional duty and import licensing on Chinese EVs",
+  "short": "Türkiye duty on Chinese EVs",
+  "tags": [
+   "Tariffs",
+   "EVs",
+   "WTO dispute"
+  ],
+  "summary": "Since 2024 Türkiye has added a 40% duty on Chinese-made EVs on top of the 10% standard tariff, and attached import-licence conditions such as an after-sales service network; for combustion and hybrid cars the extra duty rose from 40% to 50% in January 2025. In September 2025 the extra duty was reportedly recast to cover cars from outside the EU and FTA partners, at 30% of customs value or at least USD 8,500 per vehicle (to be verified). China took the case to the WTO (DS629); the panel report of 28 July 2026 found the duty exceeded Türkiye's bound rates and the licensing discriminated against Chinese cars. Adoption has been postponed while the two sides reportedly negotiate a settlement.",
+  "impact": [
+   "Chinese EV brands lost much of their price edge in Türkiye, and sales fell sharply in 2025–2026",
+   "The WTO ruling and settlement talks could bring lower duties",
+   "Türkiye uses 'investment for exemption' to steer Chinese carmakers into local plants"
+  ],
+  "bi": {
+   "levelNote": "Indirect effect on Chinese EV battery demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "40% additional duty on Chinese-made vehicles applies (reported)",
+   "Extra duty on combustion and hybrid cars rises to 50%",
+   "WTO panel finds the measures inconsistent (DS629)",
+   "WTO Dispute Settlement Body postpones consideration"
+  ],
+  "tracking": {
+   "source": "Turkish Official Gazette / Ministry of Trade",
+   "items": [
+    "40% additional duty on Chinese-made vehicles applies (reported)",
+    "Extra duty on combustion and hybrid cars rises to 50%",
+    "WTO panel finds the measures inconsistent (DS629)",
+    "WTO Dispute Settlement Body postpones consideration"
+   ],
+   "outlook": "A WTO panel ruled the measures unlawful in July 2026; adoption postponed while the sides reportedly negotiate"
+  },
+  "act": {
+   "ref": "Additional duty and import-licensing rules on Chinese-made EVs",
+   "statusNote": "A WTO panel ruled the measures unlawful in July 2026; adoption postponed while the sides reportedly negotiate",
+   "basis": "Presidential tariff decisions; WTO dispute DS629"
+  }
+ },
+ "tr-invest-exempt": {
+  "name": "Türkiye's investment-for-exemption deals: the BYD Manisa case",
+  "short": "Türkiye investment exemption",
+  "tags": [
+   "Local production",
+   "Investment incentive",
+   "Duty exemption"
+  ],
+  "summary": "In July 2024 BYD agreed to invest about USD 1 billion in a 150,000-unit plant in Manisa, in exchange for exemption from the additional duty and related import levies. In 2026 BYD put the project on hold to prioritise its Szeged plant in Hungary; Türkiye reportedly suspended the exemptions from early 2026 and warned that benefits must be repaid if the investment is not made. The case shows that investment-for-exemption commitments are enforced.",
+  "impact": [
+   "Duty exemptions tied to investment pledges must be honoured on time or clawed back",
+   "Other Chinese carmakers weighing Turkish plants can use BYD's terms to gauge risk"
+  ],
+  "bi": {
+   "levelNote": "Local battery demand depends on vehicle plants going ahead",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "BYD signs the Manisa plant investment agreement",
+   "Exemptions for BYD reportedly suspended",
+   "BYD says the Turkish plant is on hold, prioritising Hungary"
+  ],
+  "tracking": {
+   "source": "Turkish Official Gazette / Ministry of Trade",
+   "items": [
+    "BYD signs the Manisa plant investment agreement",
+    "Exemptions for BYD reportedly suspended",
+    "BYD says the Turkish plant is on hold, prioritising Hungary"
+   ],
+   "outlook": "Exemptions for BYD suspended from early 2026 as the plant stalled, with a repayment warning"
+  },
+  "act": {
+   "ref": "Investment incentive certificate and duty exemption (BYD Manisa project)",
+   "statusNote": "Exemptions for BYD suspended from early 2026 as the plant stalled, with a repayment warning",
+   "basis": "Duty exemption in exchange for investment"
+  }
+ },
+ "br-ev-tariff": {
+  "name": "Brazil's phased EV import duty and kit quotas",
+  "short": "Brazil EV import duty",
+  "tags": [
+   "Tariffs",
+   "Local assembly",
+   "CKD/SKD"
+  ],
+  "summary": "Brazil reinstated EV import duties from January 2024, raising the BEV rate from 10% each year until built-up vehicles reached the 35% ceiling on 1 July 2026, with hybrids rising in step. To favour local assembly, CKD kits stay at 14% until end-2026 and rise to 35% from January 2027. On 23 June 2026 Gecex granted another six-month, USD 463 million duty-free quota for CKD/SKD kits from 1 July, mainly benefiting BYD's Camaçari plant; the carmakers' association Anfavea said it would go to court.",
+  "impact": [
+   "Built-up EVs now pay 35%, making local assembly the norm",
+   "Kit duty also rises to 35% from 2027, so parts localisation must speed up",
+   "Quota policy keeps shifting; watch whether it is renewed for 2027"
+  ],
+  "bi": {
+   "levelNote": "Local assembly creates demand for pack assembly in Brazil",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess pack assembly in Brazil"
+   ]
+  },
+  "milestones": [
+   "EV import duty reinstated (10% for BEVs)",
+   "Gecex renews USD 463m duty-free kit quota (July–December)",
+   "Built-up vehicle duty reaches 35%",
+   "CKD kit duty rises to 35%"
+  ],
+  "tracking": {
+   "source": "Gecex / MDIC (Brazil)",
+   "items": [
+    "EV import duty reinstated (10% for BEVs)",
+    "Gecex renews USD 463m duty-free kit quota (July–December)",
+    "Built-up vehicle duty reaches 35%"
+   ],
+   "outlook": "Built-up vehicles 35% since July 2026; CKD kits 14% to end-2026 then 35% from January 2027; duty-free kit quota extended to end-2026"
+  },
+  "act": {
+   "ref": "Gecex resolutions phasing import duties back on electric and hybrid vehicles",
+   "statusNote": "Built-up vehicles 35% since July 2026; CKD kits 14% to end-2026 then 35% from January 2027; duty-free kit quota extended to end-2026",
+   "basis": "Rising yearly since 2024 to encourage local assembly"
+  }
+ },
+ "br-mover": {
+  "name": "Brazil's Mover programme: auto R&D incentives and 'green IPI'",
+  "short": "Brazil Mover programme",
+  "tags": [
+   "R&D incentive",
+   "Efficiency",
+   "IPI tax"
+  ],
+  "summary": "Law 14.902/2024, in force since 27 June 2024, created Mover to replace Rota 2030: qualifying carmakers earn financial credits for R&D and production in Brazil, totalling about BRL 19.3bn in 2024–2028 (BRL 3.9bn cap in 2026). The IPI tax varies by efficiency, emissions and recyclability ('green IPI'), and new vehicles face mandatory efficiency, CO2 and safety requirements.",
+  "impact": [
+   "Carmakers producing and doing R&D in Brazil earn credits that importers cannot",
+   "EVs and efficient models pay lower IPI"
+  ],
+  "bi": {
+   "levelNote": "Indirect pull for local battery supply",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Law 14.902/2024 in force",
+   "Current incentive period ends"
+  ],
+  "tracking": {
+   "source": "Gecex / MDIC (Brazil)",
+   "items": [
+    "Law 14.902/2024 in force"
+   ],
+   "outlook": "About BRL 19.3bn in incentives for 2024–2028, capped at BRL 3.9bn in 2026"
+  },
+  "act": {
+   "ref": "Law 14.902/2024 (Green Mobility and Innovation Programme, Mover)",
+   "statusNote": "About BRL 19.3bn in incentives for 2024–2028, capped at BRL 3.9bn in 2026",
+   "basis": "Auto industry policy: R&D and production incentives, IPI rates by efficiency"
+  }
+ },
+ "mx-tariff-2026": {
+  "name": "Mexico's higher tariffs on China and other non-FTA partners (50% on cars)",
+  "short": "Mexico 2026 tariff increase",
+  "tags": [
+   "Tariffs",
+   "Vehicles",
+   "Parts"
+  ],
+  "summary": "Mexico's Senate passed a tariff amendment on 10 December 2025 covering 1,463 lines; from 1 January 2026 light vehicles from non-FTA countries, including China, pay 50%, with steep increases on auto parts, steel and textiles too. Mexico had been one of the fastest-growing overseas markets for Chinese car brands. The US is also running an excess-capacity Section 301 case on Mexico and, in the USMCA review, seeks to strip preferences from goods with Chinese core content.",
+  "impact": [
+   "Chinese vehicle exports to Mexico cost much more",
+   "Assembling in Mexico for the US is squeezed by both Mexican duties and US origin scrutiny"
+  ],
+  "bi": {
+   "levelNote": "Higher duties on batteries and parts",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check new rates for battery and storage tariff lines"
+   ]
+  },
+  "milestones": [
+   "Senate passes the tariff amendment",
+   "New tariffs apply (50% on light vehicles)",
+   "US finds Mexico's 'structural excess capacity' actionable (Section 301)"
+  ],
+  "tracking": {
+   "source": "Diario Oficial / Secretaría de Economía",
+   "items": [
+    "Senate passes the tariff amendment",
+    "New tariffs apply (50% on light vehicles)",
+    "US finds Mexico's 'structural excess capacity' actionable (Section 301)"
+   ],
+   "outlook": "Light vehicles 50%; parts rates vary by line (reports differ, to be verified)"
+  },
+  "act": {
+   "ref": "Amendment to the General Import and Export Tax Law (1,463 tariff lines, from 1 Jan 2026)",
+   "statusNote": "Light vehicles 50%; parts rates vary by line (reports differ, to be verified)",
+   "basis": "Higher duties on countries without a trade agreement, including China"
+  }
+ },
+ "mx-usmca": {
+  "name": "USMCA auto rules of origin and the 2026 review",
+  "short": "USMCA rules of origin",
+  "tags": [
+   "Rules of origin",
+   "North America",
+   "EV batteries"
+  ],
+  "summary": "USMCA requires 75% regional value content for cars, originating core parts including engines, transmissions and advanced batteries, 40–45% of value from workers earning at least USD 16 an hour, and 70% North American steel and aluminium purchases. The joint review began on 1 July 2026; the US is pressing to remove preferences from finished goods built on Chinese core parts, and auto rules of origin are a central issue.",
+  "impact": [
+   "Packs assembled in Mexico with Chinese cells struggle to meet advanced-battery origin rules",
+   "The review may tighten limits on Chinese parts further"
+  ],
+  "bi": {
+   "levelNote": "Advanced batteries must originate in North America for preferences",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Chinese cells' share in North American supply chains is limited"
+   ],
+   "support": [],
+   "actions": [
+    "Track review changes to battery origin rules"
+   ]
+  },
+  "milestones": [
+   "USMCA enters into force",
+   "Joint review begins",
+   "USITC rules-of-origin report due"
+  ],
+  "tracking": {
+   "source": "Diario Oficial / Secretaría de Economía",
+   "items": [
+    "USMCA enters into force",
+    "Joint review begins"
+   ],
+   "outlook": "Joint review opened 1 Jul 2026, with the US seeking to exclude goods with Chinese core content; the USITC reports on rules of origin by 1 Jul 2027"
+  },
+  "act": {
+   "ref": "USMCA automotive rules of origin and the 2026 joint review",
+   "statusNote": "Joint review opened 1 Jul 2026, with the US seeking to exclude goods with Chinese core content; the USITC reports on rules of origin by 1 Jul 2027",
+   "basis": "75% regional value content, originating core parts (including advanced batteries), 40–45% labour value content"
+  }
+ },
+ "ca-ev-quota": {
+  "name": "Canada on Chinese EVs: 100% surtax replaced by a quota",
+  "short": "Canada Chinese EV quota",
+  "tags": [
+   "Tariff quota",
+   "EVs",
+   "China–Canada"
+  ],
+  "summary": "Canada imposed a 100% surtax on Chinese-made EVs from 1 October 2024. In January 2026 the two countries agreed that Canada would replace the surtax with a quota while China cut duties on Canadian canola. SOR/2026-32, in force on 1 March 2026, repealed the 100% surtax and added Chinese EVs to the Import Control List: in the first quota year (March 2026 to February 2027) 49,000 vehicles enter at the 6.1% MFN rate in two six-month periods, growing 6.5% a year according to the Gazette (to be verified). Global Affairs Canada consulted on quota allocation in April 2026.",
+  "impact": [
+   "Chinese EVs can re-enter Canada, but volumes are capped",
+   "Allocation rules decide each brand's share",
+   "USTR criticised the deal, which may colour the USMCA review"
+  ],
+  "bi": {
+   "levelNote": "Indirect lift for EV battery exports",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "100% surtax on Chinese EVs applies",
+   "China and Canada announce the EV and canola arrangement",
+   "SOR/2026-32 in force; quota replaces surtax",
+   "End of first quota year"
+  ],
+  "tracking": {
+   "source": "Canada Gazette / Global Affairs Canada",
+   "items": [
+    "100% surtax on Chinese EVs applies",
+    "China and Canada announce the EV and canola arrangement",
+    "SOR/2026-32 in force; quota replaces surtax"
+   ],
+   "outlook": "From 1 Mar 2026 a 49,000-vehicle annual quota at 6.1% replaces the 100% surtax; review after three years"
+  },
+  "act": {
+   "ref": "Order Amending the Import Control List (2026-1), SOR/2026-32, and amendment of the China Surtax Order (2024)",
+   "statusNote": "From 1 Mar 2026 a 49,000-vehicle annual quota at 6.1% replaces the 100% surtax; review after three years",
+   "basis": "China–Canada EV and canola arrangement of January 2026"
+  }
+ },
+ "ca-evas": {
+  "name": "Canada drops its EV sales mandate for technology-neutral emission standards",
+  "short": "Canada EV mandate change",
+  "tags": [
+   "Zero-emission vehicles",
+   "Emission standards"
+  ],
+  "summary": "Canada's EVAS required 20% of new light vehicles to be zero-emission in model year 2026. The government paused the 2026 target in September 2025; its February 2026 auto strategy proposed technology-neutral GHG standards instead, and draft amendments repealing EVAS were published on 15 August 2026, with long-run goals of about 75% EV sales by 2035 and 90% by 2040.",
+  "impact": [
+   "Near-term pressure for EV sales eases",
+   "Long-run goals remain, so battery demand slows rather than disappears"
+  ],
+  "bi": {
+   "levelNote": "Canadian EV battery demand expectations slow",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "2026 ZEV target paused",
+   "Draft amendments repealing EVAS published"
+  ],
+  "tracking": {
+   "source": "Canada Gazette / Global Affairs Canada",
+   "items": [
+    "2026 ZEV target paused",
+    "Draft amendments repealing EVAS published"
+   ],
+   "outlook": "Draft amendments published 15 Aug 2026 repeal EVAS in favour of technology-neutral standards (about 75% EVs by 2035, 90% by 2040)"
+  },
+  "act": {
+   "ref": "Proposed repeal of the Electric Vehicle Availability Standard (EVAS) and new emission standards",
+   "statusNote": "Draft amendments published 15 Aug 2026 repeal EVAS in favour of technology-neutral standards (about 75% EVs by 2035, 90% by 2040)",
+   "basis": "Amendments to the Passenger Automobile and Light Truck GHG Emission Regulations"
+  }
+ },
+ "ca-ica-minerals": {
+  "name": "Canada's limits on state-owned investment in critical minerals",
+  "short": "Canada critical minerals review",
+  "tags": [
+   "FDI screening",
+   "Critical minerals",
+   "Lithium"
+  ],
+  "summary": "Canada's policy of 28 October 2022 says acquisitions and investments by foreign state-owned or state-influenced investors in Canadian critical minerals, including lithium, nickel, cobalt and graphite, will be approved only 'on an exceptional basis', with national security review applying to deals of any size. In November 2022 the government ordered three Chinese firms to divest stakes in Canadian lithium companies.",
+  "impact": [
+   "Chinese firms can hardly invest in Canadian lithium, nickel and other critical minerals",
+   "Offtake deals used instead of equity may also be scrutinised"
+  ],
+  "bi": {
+   "levelNote": "Indirect effect on battery raw-material sourcing",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Critical minerals SOE investment policy issued",
+   "Three Chinese firms ordered to divest lithium stakes"
+  ],
+  "tracking": {
+   "source": "Canada Gazette / Global Affairs Canada",
+   "items": [
+    "Critical minerals SOE investment policy issued",
+    "Three Chinese firms ordered to divest lithium stakes"
+   ],
+   "outlook": "Investments by foreign state-owned or state-influenced firms in critical minerals approved only in exceptional cases"
+  },
+  "act": {
+   "ref": "Investment Canada Act policy on state-owned investment in critical minerals (2022)",
+   "statusNote": "Investments by foreign state-owned or state-influenced firms in critical minerals approved only in exceptional cases",
+   "basis": "National security review"
   }
  }
 };

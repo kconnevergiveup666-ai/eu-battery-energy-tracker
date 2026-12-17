@@ -4521,5 +4521,300 @@ window.IMPACTS_EN = {
    "actions": [],
    "level": "none"
   }
+ },
+ "tr-ev-duty": {
+  "chain": "Extra duty and licensing → Chinese EV imports fall → investment-for-exemption deals, with pressure to adjust after the WTO ruling",
+  "auto": {
+   "levelNote": "Directly sets the cost of selling Chinese EVs in Türkiye",
+   "segments": [],
+   "compliance": [
+    "Meet import-licence after-sales network requirements"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the China–Türkiye settlement and any duty changes"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "tr-invest-exempt": {
+  "chain": "Investment pledge for exemption → stalled project brings suspension and clawback risk → localisation pledges must match capacity plans",
+  "auto": {
+   "levelNote": "Investment pledges are directly tied to duty exemptions",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess delivery risk and exit costs of a Turkish plant"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "br-ev-tariff": {
+  "chain": "Duties phased back → imports shift to local assembly → 2027 kit duty rise pushes parts localisation",
+  "auto": {
+   "levelNote": "Sets the cost of shipping vehicles and kits to Brazil",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Plan localisation for the 2027 kit duty rise",
+    "Track duty-free quota allocation"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "br-mover": {
+  "chain": "Mover credits and green IPI → local producers gain a cost edge → together with import duties this drives localisation",
+  "auto": {
+   "levelNote": "Sets incentives for producing in Brazil",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Apply for Mover status and plan R&D spending in Brazil"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "mx-tariff-2026": {
+  "chain": "Mexico raises duties on non-FTA partners → Chinese vehicles and parts cost more → with US scrutiny, Mexico's role as a springboard to the US weakens",
+  "auto": {
+   "levelNote": "50% duty on vehicles",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess local production in Mexico or other Latin American markets"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "Storage duties depend on tariff line",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "mx-usmca": {
+  "chain": "Rules require North American core parts → Chinese cells and parts excluded → the review may tighten further",
+  "auto": {
+   "levelNote": "Decides whether Mexican-built vehicles enter the US duty-free",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Calculate regional value content of Mexican-built models"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Mineral and material sourcing affects battery origin",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  }
+ },
+ "ca-ev-quota": {
+  "chain": "100% surtax replaced by a 49,000 quota → limited return of Chinese EVs → allocation and US pressure shape what follows",
+  "auto": {
+   "levelNote": "Sets how many Chinese EVs can enter Canada",
+   "segments": [],
+   "compliance": [
+    "Obtain import permits under the Import Control List"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Secure quota allocations and plan Canadian models and channels"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "ca-evas": {
+  "chain": "Sales mandate replaced by emission standards → less near-term EV pressure → slower battery and materials investment",
+  "auto": {
+   "levelNote": "Carmakers no longer face annual sales quotas",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the final emission standards"
+   ],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "ca-ica-minerals": {
+  "chain": "Tighter critical-minerals screening → Chinese firms exit Canadian lithium → North American battery raw materials decouple from China",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Chinese mining and materials firms are blocked from Canadian critical minerals",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "State-linked investment approved only exceptionally"
+   ],
+   "support": [],
+   "actions": [
+    "Assess non-equity cooperation"
+   ],
+   "level": "high"
+  }
  }
 };

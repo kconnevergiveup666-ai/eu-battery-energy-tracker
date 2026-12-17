@@ -4768,5 +4768,300 @@ window.IMPACTS = {
    "support": [],
    "actions": []
   }
+ },
+ "tr-ev-duty": {
+  "chain": "额外关税和进口许可 → 中国电动车进口下降 → 以投资设厂换取豁免，WTO 裁决带来调整压力",
+  "auto": {
+   "level": "high",
+   "levelNote": "直接决定中国电动车进入土耳其的成本",
+   "segments": [],
+   "compliance": [
+    "满足进口许可的售后服务网络要求"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "跟踪中土和解结果和关税调整"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "tr-invest-exempt": {
+  "chain": "投资承诺换关税豁免 → 项目停滞导致豁免暂停和追缴风险 → 本地化承诺须与产能规划匹配",
+  "auto": {
+   "level": "high",
+   "levelNote": "投资承诺与关税豁免直接挂钩",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估在土设厂的履约风险和退出成本"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "br-ev-tariff": {
+  "chain": "进口关税逐年恢复 → 整车进口转为本地组装 → 2027 年散件税率提高推动零部件本地化",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定整车和散件进入巴西的成本",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "规划 2027 年散件税率上升后的本地化路线",
+    "跟踪零关税配额分配"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "br-mover": {
+  "chain": "Mover 研发和生产激励 + 绿色 IPI → 本地生产车企获得成本优势 → 与进口关税共同推动本地化",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定在巴西本地生产的激励力度",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "申请 Mover 资格，规划在巴研发投入"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "mx-tariff-2026": {
+  "chain": "墨西哥对非自贸伙伴加税 → 中国整车和零部件进口成本上升 → 叠加美国审查，墨西哥作为对美跳板的作用减弱",
+  "auto": {
+   "level": "high",
+   "levelNote": "整车 50% 关税",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估在墨本地生产或转向其他拉美市场"
+   ]
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "储能产品税率视税目而定",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "mx-usmca": {
+  "chain": "原产地规则要求核心零部件北美原产 → 中国电芯和零部件被排除 → 复审可能进一步收紧",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定在墨生产车辆能否免税进入美国",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "核算在墨车型的区域价值成分"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "关键矿物和材料来源影响电池原产认定",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "ca-ev-quota": {
+  "chain": "100% 附加税改为 4.9 万辆配额 → 中国电动车有限重返加拿大 → 配额分配和美方压力决定后续空间",
+  "auto": {
+   "level": "high",
+   "levelNote": "中国电动车在加拿大的准入数量",
+   "segments": [],
+   "compliance": [
+    "按进口管制清单申领进口许可"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "参与配额分配，规划在加车型和渠道"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "ca-evas": {
+  "chain": "销售强制令改为排放标准 → 短期电动车需求压力下降 → 电池和材料投资节奏放缓",
+  "auto": {
+   "level": "medium",
+   "levelNote": "车企不再受年度销售比例约束",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "跟踪最终排放标准"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "ca-ica-minerals": {
+  "chain": "关键矿产外资审查收紧 → 中国企业退出加拿大锂矿 → 北美电池原料供应链与中国隔离",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "中国矿业和材料企业投资加拿大关键矿产受阻",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "国有或受国家影响企业的投资仅特殊情况获批"
+   ],
+   "support": [],
+   "actions": [
+    "评估以非股权合作参与"
+   ]
+  }
  }
 };
