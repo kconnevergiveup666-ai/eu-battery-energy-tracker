@@ -406,6 +406,7 @@ window.CURATED = [
   },
   {
     id: "crma",
+    local: true,
     oeil: "2023/0079(COD)",
     nameZh: "关键原材料法案（CRMA）",
     shortZh: "关键原材料法",
@@ -899,6 +900,7 @@ window.CURATED = [
   /* ================= 工业与制造 ================= */
   {
     id: "nzia",
+    local: true,
     oeil: "2023/0081(COD)",
     nameZh: "净零工业法案（NZIA）",
     shortZh: "净零工业法",
@@ -949,6 +951,7 @@ window.CURATED = [
   },
   {
     id: "iaa",
+    local: true,
     oeil: "2026/0068(COD)",
     parent: "nzia",
     nameZh: "工业加速法案（IAA）",
@@ -2088,6 +2091,7 @@ window.CURATED = [
   },
   {
     id: "co2-revision-2035",
+    local: true,
     oeil: "2025/0420(COD)",
     parent: "co2-cars",
     nameZh: "轻型车 CO2 标准修订与车辆标签（汽车一揽子）",
@@ -2834,6 +2838,8 @@ window.CURATED = [
    "id": "uk-zev",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "product",
+   "local": false,
    "act": {
     "kind": "uk-si",
     "ref": "SI 2023/1394（VETS Order）",
@@ -2944,6 +2950,8 @@ window.CURATED = [
    "id": "uk-ecg",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "incentive",
+   "local": true,
    "act": {
     "kind": "uk-scheme",
     "ref": "Electric Car Grant（OZEV）",
@@ -3013,6 +3021,8 @@ window.CURATED = [
    "id": "uk-roo",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "trade",
+   "local": true,
    "act": {
     "kind": "uk-trade",
     "ref": "TCA 伙伴关系理事会第 1/2023 号决定",
@@ -3091,6 +3101,8 @@ window.CURATED = [
    "id": "uk-cbam",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "trade",
+   "local": false,
    "act": {
     "kind": "uk-act",
     "ref": "英国 CBAM（HMRC）",
@@ -3184,6 +3196,8 @@ window.CURATED = [
    "id": "uk-ets-link",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "trade",
+   "local": false,
    "act": {
     "kind": "uk-trade",
     "ref": "英欧碳市场挂钩协定",
@@ -3249,6 +3263,8 @@ window.CURATED = [
    "id": "uk-batteries",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "env",
+   "local": false,
    "act": {
     "kind": "uk-si",
     "ref": "SI 2008/2164 · SI 2009/890",
@@ -3344,6 +3360,8 @@ window.CURATED = [
    "id": "uk-dpr",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "product",
+   "local": false,
    "parent": "uk-batteries",
    "act": {
     "kind": "uk-consult",
@@ -3403,6 +3421,8 @@ window.CURATED = [
    "id": "uk-product-reg",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "product",
+   "local": false,
    "act": {
     "kind": "uk-act",
     "ref": "Product Regulation and Metrology Act 2025 (c. 20)",
@@ -3460,6 +3480,8 @@ window.CURATED = [
    "id": "uk-minerals",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "minerals",
+   "local": false,
    "act": {
     "kind": "uk-policy",
     "ref": "Vision 2035: Critical Minerals Strategy",
@@ -3534,6 +3556,8 @@ window.CURATED = [
    "id": "uk-drive35",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "incentive",
+   "local": true,
    "act": {
     "kind": "uk-scheme",
     "ref": "DRIVE35（工业战略·先进制造业计划）",
@@ -3611,6 +3635,8 @@ window.CURATED = [
    "id": "uk-esa",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "product",
+   "local": false,
    "act": {
     "kind": "uk-si",
     "ref": "Energy Smart Appliances Regulations（草案）",
@@ -3687,6 +3713,8 @@ window.CURATED = [
    "id": "uk-ldes",
    "oeil": "",
    "jurisdiction": "uk",
+   "ptype": "energy",
+   "local": false,
    "act": {
     "kind": "uk-scheme",
     "ref": "LDES cap and floor（Ofgem）",
@@ -3734,6 +3762,2391 @@ window.CURATED = [
      "label": "政府与 Ofgem 发布技术决策文件"
     }
    ]
+  },
+  /* ================= 印度 · 印尼 · 越南 · 泰国 ================= */
+  {
+   "id": "in-pli-acc",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "PLI-ACC 计划（重工业部）",
+    "status": "adopted",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287137",
+    "statusNote": "已授予 40 GWh；截至 2026 年 7 月尚无企业申领激励",
+    "basis": "内阁 2021 年 5 月批准，预算 18,100 亿卢比的十分之一级（₹18,100 crore）"
+   },
+   "nameZh": "印度先进化学电池（ACC）生产挂钩激励计划",
+   "shortZh": "印度 PLI-ACC 电池激励",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "电芯制造",
+    "生产激励",
+    "本地增值"
+   ],
+   "summaryZh": "印度 2021 年 5 月批准、预算 ₹18,100 crore 的电芯生产激励计划，目标在印度建成 50 GWh 先进化学电池产能。激励按企业投标的每 kWh 补贴额和实际销售中的本地增值比例发放；企业须在约定日起 2 年内达到 25% 本地增值（母工厂层面），5 年内达到 60%。目前已向 4 家企业授予 40 GWh（Ola 20 GWh、Reliance 两家共 15 GWh、ACC Energy Storage 5 GWh）。据重工业部 2026 年 7 月在议会的书面答复，尚无企业申领激励，已投资 ₹5,180 crore；延迟投产按日扣减履约保证金。",
+   "impactZh": [
+    "本地增值门槛（25% → 60%）意味着电芯材料和设备也要逐步在印度采购或生产",
+    "补贴企业进度普遍落后，印度电芯产能短期仍依赖进口，中国电芯仍有出口窗口",
+    "第二轮授予的 10 GWh 自 2025-07-01 起计算 7 年期限"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "直接针对电芯制造，决定在印电芯产能与补贴",
+    "segments": [
+     "电芯制造",
+     "设备",
+     "技术许可"
+    ],
+    "compliance": [],
+    "access": [
+     "中国电芯企业难以作为受益方直接参与，但可通过技术许可、设备和材料供应参与印度项目"
+    ],
+    "support": [],
+    "actions": [
+     "评估与印度受益企业的技术合作和设备、材料供应机会",
+     "跟踪受益企业投产和本地增值核查进度"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2021-05-12",
+     "kind": "adopt",
+     "label": "内阁批准 PLI-ACC 计划（₹18,100 crore，50 GWh）"
+    },
+    {
+     "date": "2025-07-01",
+     "kind": "apply",
+     "label": "第二轮（10 GWh）约定起始日，7 年计划期开始"
+    },
+    {
+     "date": "2026-07-21",
+     "kind": "info",
+     "label": "议会答复：尚无企业申领激励，投资 ₹5,180 crore"
+    },
+    {
+     "date": "2029-12-31",
+     "kind": "deadline",
+     "label": "第一轮受益企业 5 年绩效期结束"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287137",
+    "items": [
+     {
+      "date": "2021-05-12",
+      "lane": "in",
+      "text": "内阁批准 PLI-ACC 计划（₹18,100 crore，50 GWh）"
+     },
+     {
+      "date": "2025-07-01",
+      "lane": "in",
+      "text": "第二轮（10 GWh）约定起始日，7 年计划期开始"
+     },
+     {
+      "date": "2026-07-21",
+      "lane": "in",
+      "text": "议会答复：尚无企业申领激励，投资 ₹5,180 crore"
+     }
+    ],
+    "outlook": "已授予 40 GWh；截至 2026 年 7 月尚无企业申领激励"
+   }
+  },
+  {
+   "id": "in-pm-edrive",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "PM E-DRIVE 计划（重工业部）",
+    "status": "adopted",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154408",
+    "statusNote": "期限延长至 2028-03-31；电动两轮、三轮车补贴 2026-03-31 已结束",
+    "basis": "2024-09-29 通知，预算 ₹10,900 crore，资金用完即止"
+   },
+   "nameZh": "印度 PM E-DRIVE 电动车补贴计划（含分阶段制造要求）",
+   "shortZh": "印度 PM E-DRIVE",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "购车补贴",
+    "电动大巴",
+    "电动卡车",
+    "分阶段制造"
+   ],
+   "summaryZh": "PM E-DRIVE 是印度现行的电动车需求补贴计划，2024 年 9 月 29 日通知，预算 ₹10,900 crore，覆盖电动两轮、三轮、大巴、卡车、救护车和充电设施。领取补贴的车型须通过重工业部指定检测机构的“分阶段制造计划”（PMP）认证，即电池、电机、控制器等关键部件须按时间表在印度生产。2025 年 8 月政府将计划延长至 2028 年 3 月 31 日，主要用于电动卡车、大巴和检测设备；电动两轮、三轮车补贴仍于 2026 年 3 月 31 日结束。计划资金用完即提前关闭。",
+   "impactZh": [
+    "进口整车和进口电池包的车型拿不到补贴，PMP 实际是补贴版的本地化要求",
+    "电动大巴（14,028 辆、₹4,391 crore）和电动卡车是 2026–2028 年剩余的主要补贴方向",
+    "2026 年 9 月起电动大巴、卡车的本地化要求据报道进一步提高（含驱动电机），待核实"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "电池包须本地组装才能让整车拿到补贴",
+    "segments": [],
+    "compliance": [],
+    "access": [
+     "向印度车企出口电芯仍可行，出口整包则难以满足 PMP"
+    ],
+    "support": [],
+    "actions": [
+     "与印度车企或电池包企业合作在印组装电池包"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-09-29",
+     "kind": "adopt",
+     "label": "PM E-DRIVE 计划通知（₹10,900 crore）"
+    },
+    {
+     "date": "2026-03-31",
+     "kind": "deadline",
+     "label": "电动两轮、三轮车补贴结束"
+    },
+    {
+     "date": "2028-03-31",
+     "kind": "deadline",
+     "label": "计划结束（电动卡车、大巴、检测机构部分）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154408",
+    "items": [
+     {
+      "date": "2024-09-29",
+      "lane": "in",
+      "text": "PM E-DRIVE 计划通知（₹10,900 crore）"
+     },
+     {
+      "date": "2026-03-31",
+      "lane": "in",
+      "text": "电动两轮、三轮车补贴结束"
+     }
+    ],
+    "outlook": "期限延长至 2028-03-31；电动两轮、三轮车补贴 2026-03-31 已结束"
+   }
+  },
+  {
+   "id": "in-spmepci",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "trade",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "SPMEPCI 实施指南（重工业部，2025-06）",
+    "status": "adopted",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2133258",
+    "statusNote": "据议会 2026-07-24 答复，尚未收到申请",
+    "basis": "2024 年 3 月内阁批准的电动乘用车制造促进计划"
+   },
+   "nameZh": "印度电动乘用车制造促进计划（SPMEPCI：投资换低关税进口）",
+   "shortZh": "印度 SPMEPCI",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "进口关税",
+    "投资承诺",
+    "本地增值",
+    "电动乘用车"
+   ],
+   "summaryZh": "获批企业承诺 3 年内在印度投资至少 ₹4,150 crore（约 5 亿美元）建设电动乘用车工厂，即可在 5 年内每年以 15% 关税（正常为 70%–110%）进口最多 8,000 辆到岸价不低于 3.5 万美元的电动乘用车；减免的关税总额以 ₹6,484 crore 和实际投资额中较低者为上限。本地增值须在 3 年内达到 25%、5 年内达到 50%，未达标将没收银行保函。据重工业部 2026 年 7 月在议会的答复，计划尚未收到任何申请；政府表示可能在印欧自贸协定后调整方案。",
+   "impactZh": [
+    "这是“投资换市场准入”的典型做法：低关税进口只是过渡，最终须在印生产",
+    "中国车企在印投资仍须通过外资审查（见 Press Note 3），实际参与难度大",
+    "3.5 万美元到岸价门槛主要面向高端车型"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接：配套工厂可能带来电池本地化需求",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-06-02",
+     "kind": "adopt",
+     "label": "重工业部发布 SPMEPCI 实施指南"
+    },
+    {
+     "date": "2026-03-15",
+     "kind": "deadline",
+     "label": "申请窗口原定截止（可重新开放），待核实",
+     "verified": false
+    },
+    {
+     "date": "2026-07-24",
+     "kind": "info",
+     "label": "议会答复：尚未收到申请"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2133258",
+    "items": [
+     {
+      "date": "2025-06-02",
+      "lane": "in",
+      "text": "重工业部发布 SPMEPCI 实施指南"
+     },
+     {
+      "date": "2026-03-15",
+      "lane": "in",
+      "text": "申请窗口原定截止（可重新开放），待核实",
+      "verified": false
+     },
+     {
+      "date": "2026-07-24",
+      "lane": "in",
+      "text": "议会答复：尚未收到申请"
+     }
+    ],
+    "outlook": "据议会 2026-07-24 答复，尚未收到申请"
+   }
+  },
+  {
+   "id": "in-bess-vgf",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "energy",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "储能可行性缺口资助（VGF）计划（电力部）",
+    "status": "adopted",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332486",
+    "statusNote": "电池储能须满足最低 40% 国内含量（DCR）",
+    "basis": "内阁 2026-11-04 批准，₹14,500 crore，2026-27 至 2030-31 财年"
+   },
+   "nameZh": "印度电网级储能可行性缺口资助计划（92 GWh，40% 国内含量）",
+   "shortZh": "印度储能 VGF",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "储能",
+    "电池储能",
+    "国内含量",
+    "竞价"
+   ],
+   "summaryZh": "印度内阁 2026 年 11 月 4 日批准 ₹14,500 crore 的储能可行性缺口资助计划，支持尚未投运的 92 GWh 储能：电池储能 30 GWh、抽水蓄能 60 GWh、其他新型储能 2 GWh，总投资约 ₹97,600 crore，目标满足 2031-32 年 411 GWh 的电网储能需求。容量通过电价竞价分配，配电公司可获资助。获资助的电池储能项目须满足最低 40% 的国内含量要求（DCR），以带动本国储能制造、减少进口依赖。",
+   "impactZh": [
+    "30 GWh 获资助电池储能是印度近年最大的储能需求来源之一",
+    "40% 国内含量意味着系统集成、电池包乃至电芯须部分在印生产，整套进口难以中标",
+    "此前一轮 VGF 据报道要求 20% 国内含量，新计划门槛明显提高"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "电芯可能须部分本地化才能满足 40% 门槛",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "测算 40% 国内含量下电芯、电池包和系统的本地化组合"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-11-04",
+     "kind": "adopt",
+     "label": "内阁批准 ₹14,500 crore 储能 VGF（92 GWh）"
+    },
+    {
+     "date": "2031-03-31",
+     "kind": "deadline",
+     "label": "资助期结束（2030-31 财年末）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332486",
+    "items": [
+     {
+      "date": "2026-11-04",
+      "lane": "in",
+      "text": "内阁批准 ₹14,500 crore 储能 VGF（92 GWh）"
+     }
+    ],
+    "outlook": "电池储能须满足最低 40% 国内含量（DCR）"
+   }
+  },
+  {
+   "id": "in-pn3",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "invest",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "Press Note 3（2020）及 Press Note 2（2026）",
+    "status": "adopted",
+    "url": "https://www.newsonair.gov.in/cabinet-eases-fdi-norms-for-countries-sharing-land-border-with-india",
+    "statusNote": "2026-03-10 内阁放宽；中国实体投资仍须事先审批",
+    "basis": "印度外商直接投资政策第 3.1.1 段"
+   },
+   "nameZh": "印度对陆地邻国（含中国）投资的审批要求（Press Note 3）",
+   "shortZh": "印度 Press Note 3",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "外资审查",
+    "中国投资",
+    "事先审批"
+   ],
+   "summaryZh": "2020 年 4 月起，来自与印度陆地接壤国家（中国、巴基斯坦、孟加拉国、尼泊尔、不丹、缅甸、阿富汗）的投资，或实际受益人位于这些国家的投资，无论行业和金额都须经印度政府事先批准，审批周期长且结果不确定。2026 年 3 月 10 日内阁放宽：来自这些国家、不具控制权、不超过 10% 的实际受益所有权可走自动路径；部分制造业领域的申请须在 60 天内作出决定（DPIIT 以 Press Note 2（2026 年系列）落实）。在中国、香港注册的实体投资仍须事先批准。",
+   "impactZh": [
+    "中国企业在印设厂、合资或增资仍须逐案审批，是进入印度的首要门槛",
+    "全球基金中中国持股不超过 10% 且无控制权的，可走自动路径",
+    "放宽适用的具体制造业领域以 DPIIT 通知为准，电池是否在列待核实"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "在印设厂或合资须先过审批",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "选择以技术许可或少数股权合作方式进入，降低审批风险"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2020-04-17",
+     "kind": "adopt",
+     "label": "Press Note 3（2020）发布"
+    },
+    {
+     "date": "2026-03-10",
+     "kind": "amend",
+     "label": "内阁放宽：≤10% 非控制性受益所有权走自动路径"
+    },
+    {
+     "date": "2026-03-15",
+     "kind": "amend",
+     "label": "DPIIT 发布 Press Note 2（2026 年系列）落实"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://www.newsonair.gov.in/cabinet-eases-fdi-norms-for-countries-sharing-land-border-with-india",
+    "items": [
+     {
+      "date": "2020-04-17",
+      "lane": "in",
+      "text": "Press Note 3（2020）发布"
+     },
+     {
+      "date": "2026-03-10",
+      "lane": "in",
+      "text": "内阁放宽：≤10% 非控制性受益所有权走自动路径"
+     },
+     {
+      "date": "2026-03-15",
+      "lane": "in",
+      "text": "DPIIT 发布 Press Note 2（2026 年系列）落实"
+     }
+    ],
+    "outlook": "2026-03-10 内阁放宽；中国实体投资仍须事先审批"
+   }
+  },
+  {
+   "id": "in-customs",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "trade",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "2026-27 财年预算关税调整",
+    "status": "adopted",
+    "url": "https://www.pv-magazine-india.com/2026/02/02/indias-union-budget-2026-27-removes-import-duties-on-solar-glass-inputs-lithium-battery-cell-machinery-and-critical-minerals-processing-equipment/",
+    "statusNote": "锂电池制造设备免关税扩展到储能电芯",
+    "basis": "《海关关税法》及财政部关税通知"
+   },
+   "nameZh": "印度电池与电动车相关进口关税（2026-27 预算）",
+   "shortZh": "印度电池进口关税",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "进口关税",
+    "生产设备",
+    "电芯"
+   ],
+   "summaryZh": "印度以关税结构鼓励本地制造：制造锂电池所需的生产设备免征基本关税，2026 年 2 月 1 日公布的 2026-27 财年预算把这一豁免从电动车电池扩展到储能电池用电芯的生产设备，同时取消部分关键矿产加工设备的关税。对本地电动车生产使用的锂电池电芯和零部件的优惠关税据报道延长至 2028 年 3 月 31 日，待核实。整车进口关税仍维持高位（一般为 70%–110%）。",
+   "impactZh": [
+    "进口设备在印建电芯厂的成本下降，有利于中国设备商和技术方",
+    "成品电池和整车进口仍面临较高关税"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "设备免税利好在印建厂，成品进口仍受关税约束",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "向印度电芯项目推广生产设备和整线方案"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-02-01",
+     "kind": "adopt",
+     "label": "2026-27 财年预算公布关税调整"
+    },
+    {
+     "date": "2028-03-31",
+     "kind": "deadline",
+     "label": "电动车用锂电池电芯优惠关税据报道到期，待核实",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://www.pv-magazine-india.com/2026/02/02/indias-union-budget-2026-27-removes-import-duties-on-solar-glass-inputs-lithium-battery-cell-machinery-and-critical-minerals-processing-equipment/",
+    "items": [
+     {
+      "date": "2026-02-01",
+      "lane": "in",
+      "text": "2026-27 财年预算公布关税调整"
+     }
+    ],
+    "outlook": "锂电池制造设备免关税扩展到储能电芯"
+   }
+  },
+  {
+   "id": "in-bwmr",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "env",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "《电池废物管理规则（2022）》及修订",
+    "status": "adopted",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+    "statusNote": "2025 年修订要求电池标注 EPR 注册号二维码",
+    "basis": "《环境保护法（1986）》授权，环境部制定"
+   },
+   "nameZh": "印度电池废物管理规则（生产者责任与再生料比例）",
+   "shortZh": "印度电池 EPR 规则",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "生产者责任延伸",
+    "回收",
+    "再生料",
+    "进口商义务"
+   ],
+   "summaryZh": "印度 2022 年 8 月发布《电池废物管理规则》，覆盖便携式、电动车、工业和汽车电池。生产者（包括进口商）须在中央污染控制委员会的 EPR 平台注册，按年度目标收集、回收或翻新废电池，只认可注册回收企业出具的证书；未完成目标须缴纳环境补偿金。规则还规定新电池须含最低比例的国内回收材料，电动车电池从 2027-28 财年的 5% 逐步提高到 2030-31 财年的 20%。2025 年修订要求电池或设备上以条形码或二维码标注 EPR 注册号。",
+   "impactZh": [
+    "向印度出口电池或含电池产品的企业通过进口商承担 EPR 义务",
+    "再生料须来自印度国内回收，2027-28 财年起实际要求在印回收或采购印度再生材料"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "进口电池须注册 EPR 并满足再生料比例",
+    "segments": [],
+    "compliance": [
+     "在 EPR 平台注册并完成年度回收目标",
+     "2027-28 财年起电动车电池含 5% 国内再生料"
+    ],
+    "access": [],
+    "support": [],
+    "actions": [
+     "与印度注册回收企业签订证书采购协议"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2022-08-24",
+     "kind": "adopt",
+     "label": "《电池废物管理规则（2022）》发布"
+    },
+    {
+     "date": "2027-04-01",
+     "kind": "apply",
+     "label": "电动车电池最低国内再生料 5% 开始适用（2027-28 财年）"
+    },
+    {
+     "date": "2030-04-01",
+     "kind": "apply",
+     "label": "电动车电池再生料比例提高到 20%（2030-31 财年）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+    "items": [
+     {
+      "date": "2022-08-24",
+      "lane": "in",
+      "text": "《电池废物管理规则（2022）》发布"
+     }
+    ],
+    "outlook": "2025 年修订要求电池标注 EPR 注册号二维码"
+   }
+  },
+  {
+   "id": "in-ais156",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "product",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "AIS-156 / AIS-038 Rev 2（道路运输部）",
+    "status": "adopted",
+    "url": "https://morth.nic.in/sites/default/files/ASI/AIS%20156_Amend%202.pdf",
+    "statusNote": "2022-12-01、2023-03-31 两阶段强制实施",
+    "basis": "《中央机动车规则》授权的汽车行业标准"
+   },
+   "nameZh": "印度电动车动力电池安全标准（AIS-156 / AIS-038 Rev 2）",
+   "shortZh": "印度电池安全标准 AIS-156",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "电池安全",
+    "型式认证",
+    "热扩散"
+   ],
+   "summaryZh": "2022 年电动两轮车起火事故后，印度道路运输部修订电动车动力电池安全标准 AIS-156（L 类两三轮车）和 AIS-038 Rev 2（M、N 类乘用和商用车），增加对电芯、电池管理系统、电池包设计、车载充电机和热扩散的要求，并要求可追溯性。修订分两阶段强制实施：2022 年 12 月 1 日和 2023 年 3 月 31 日。车型须经 ARAI、ICAT 等检测机构认证。",
+   "impactZh": [
+    "出口印度的电池包和电芯须配合车企完成 ARAI/ICAT 认证测试",
+    "对热扩散和 BMS 的要求与 UN R100 接近，可复用部分测试"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "动力电池须满足印度认证要求",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "准备 AIS-156/038 测试报告和可追溯数据"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2022-12-01",
+     "kind": "apply",
+     "label": "AIS-156 / AIS-038 Rev 2 修订第一阶段实施"
+    },
+    {
+     "date": "2023-03-31",
+     "kind": "apply",
+     "label": "第二阶段实施"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://morth.nic.in/sites/default/files/ASI/AIS%20156_Amend%202.pdf",
+    "items": [
+     {
+      "date": "2022-12-01",
+      "lane": "in",
+      "text": "AIS-156 / AIS-038 Rev 2 修订第一阶段实施"
+     },
+     {
+      "date": "2023-03-31",
+      "lane": "in",
+      "text": "第二阶段实施"
+     }
+    ],
+    "outlook": "2022-12-01、2023-03-31 两阶段强制实施"
+   }
+  },
+  {
+   "id": "in-repm",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "minerals",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "稀土永磁体制造促进计划（重工业部）",
+    "status": "adopted",
+    "url": "https://www.tribuneindia.com/news/business/cabinet-approves-rs-7280-crore-rare-earth-permanent-magnets-scheme-to-enhance-self-reliance-promote-repm-ecosystem",
+    "statusNote": "2026 年 3 月发布全球招标，投标截止多次推迟；授予结果尚未公布",
+    "basis": "内阁 2025-11-26 批准，₹7,280 crore"
+   },
+   "nameZh": "印度稀土永磁体制造激励计划",
+   "shortZh": "印度稀土永磁激励",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "稀土永磁",
+    "关键矿产",
+    "供应链安全"
+   ],
+   "summaryZh": "为减少对中国稀土永磁体的依赖，印度内阁 2025 年 11 月 26 日批准 ₹7,280 crore 的稀土永磁体制造计划，目标形成每年 6,000 吨的一体化产能（从氧化物到成品磁体），通过全球竞标选择最多 5 家企业，包括 ₹750 crore 资本补贴和 ₹6,450 crore 销售挂钩激励，周期 7 年（2 年建设、5 年激励）。重工业部 2026 年 3 月 20 日发布招标文件，投标截止日期多次推迟至 2026 年 8 月；授予结果尚未公布。",
+   "impactZh": [
+    "印度电机和电动车供应链将逐步引入本地磁体，减少对中国进口依赖",
+    "受益企业可能需要海外分离和加工技术，但技术来源受中国出口管制限制"
+   ],
+   "batteryImpact": {
+    "level": "none",
+    "levelNote": "无直接影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-11-26",
+     "kind": "adopt",
+     "label": "内阁批准 ₹7,280 crore 稀土永磁计划"
+    },
+    {
+     "date": "2026-03-20",
+     "kind": "info",
+     "label": "重工业部发布全球招标文件"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://www.tribuneindia.com/news/business/cabinet-approves-rs-7280-crore-rare-earth-permanent-magnets-scheme-to-enhance-self-reliance-promote-repm-ecosystem",
+    "items": [
+     {
+      "date": "2025-11-26",
+      "lane": "in",
+      "text": "内阁批准 ₹7,280 crore 稀土永磁计划"
+     },
+     {
+      "date": "2026-03-20",
+      "lane": "in",
+      "text": "重工业部发布全球招标文件"
+     }
+    ],
+    "outlook": "2026 年 3 月发布全球招标，投标截止多次推迟；授予结果尚未公布"
+   }
+  },
+  {
+   "id": "in-pli-auto",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "汽车和零部件 PLI 计划（PLI-Auto）",
+    "status": "adopted",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287137",
+    "statusNote": "截至 2026-03-31 已发放激励 ₹2,386 crore",
+    "basis": "2021-09-23 批准，₹25,938 crore"
+   },
+   "nameZh": "印度汽车与零部件生产挂钩激励计划（PLI-Auto）",
+   "shortZh": "印度 PLI-Auto",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "先进汽车技术",
+    "生产激励",
+    "本地增值 50%"
+   ],
+   "summaryZh": "印度 2021 年 9 月 23 日批准、预算 ₹25,938 crore 的汽车和零部件生产激励计划，面向“先进汽车技术”产品（包括电动车和电动车零部件），按销售额增量发放激励，前提是产品达到至少 50% 的国内增值。据重工业部 2026 年 7 月的议会答复，截至 2026 年 3 月 31 日，计划带动投资 ₹44,326 crore，已发放激励 ₹2,386 crore，涉及 225 个生产单元。",
+   "impactZh": [
+    "50% 国内增值门槛把电动车关键部件生产留在印度",
+    "与 PM E-DRIVE 的 PMP 一起，构成印度电动车本地化的两大工具"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "电池包等部件可计入激励产品",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2021-09-23",
+     "kind": "adopt",
+     "label": "内阁批准 PLI-Auto（₹25,938 crore）"
+    },
+    {
+     "date": "2026-07-21",
+     "kind": "info",
+     "label": "议会答复：投资 ₹44,326 crore，发放 ₹2,386 crore"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "PIB / 印度政府",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287137",
+    "items": [
+     {
+      "date": "2021-09-23",
+      "lane": "in",
+      "text": "内阁批准 PLI-Auto（₹25,938 crore）"
+     },
+     {
+      "date": "2026-07-21",
+      "lane": "in",
+      "text": "议会答复：投资 ₹44,326 crore，发放 ₹2,386 crore"
+     }
+    ],
+    "outlook": "截至 2026-03-31 已发放激励 ₹2,386 crore"
+   }
+  },
+  {
+   "id": "id-tkdn-ev",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "总统条例 2019 年第 55 号（经 2023 年第 79 号修订）",
+    "status": "adopted",
+    "url": "https://jdih.kemenkeu.go.id/download/2426f667-7c15-4afb-8a52-4efc01da5e9b/2023perpres079.pdf",
+    "statusNote": "四轮电动车本地含量 2027 年起须达 60%，2030 年起 80%",
+    "basis": "关于加快电池电动车发展的总统条例"
+   },
+   "nameZh": "印尼电动车本地含量（TKDN）要求",
+   "shortZh": "印尼电动车 TKDN",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "本地含量",
+    "TKDN",
+    "电动车",
+    "电池"
+   ],
+   "summaryZh": "印尼要求电动车及其零部件制造商优先使用本地成分，并按车型设定最低本地含量（TKDN）：四轮及以上电池电动车 2022–2026 年 40%，2027–2029 年 60%，2030 年起 80%；两轮和三轮电动车 2026 年前 40%，2027–2029 年 60%，2030 年起 80%。达到 TKDN 门槛是享受增值税、奢侈品销售税等财政激励的前提。电池在整车本地含量中占比高，使用印尼产电池是车企提高 TKDN 的主要途径。",
+   "impactZh": [
+    "2027 年门槛升到 60%，仅本地组装难以达标，电池和电驱须本地化",
+    "印尼镍资源和在建电池项目使“在印尼生产电池”成为满足 TKDN 的核心路径"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "电池是提高整车 TKDN 的关键",
+    "segments": [],
+    "compliance": [],
+    "access": [
+     "进口电池包会拉低整车 TKDN，2027 年后难以满足 60%"
+    ],
+    "support": [
+     "在印尼生产电芯、电池包可获车企长期订单"
+    ],
+    "actions": [
+     "评估在印尼设立电池包或电芯工厂的时间表（2027 年前）"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2023-12-08",
+     "kind": "amend",
+     "label": "总统条例 2023 年第 79 号修订 TKDN 时间表"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "apply",
+     "label": "四轮电动车最低 TKDN 提高到 60%"
+    },
+    {
+     "date": "2030-01-01",
+     "kind": "apply",
+     "label": "最低 TKDN 提高到 80%"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://jdih.kemenkeu.go.id/download/2426f667-7c15-4afb-8a52-4efc01da5e9b/2023perpres079.pdf",
+    "items": [
+     {
+      "date": "2023-12-08",
+      "lane": "id",
+      "text": "总统条例 2023 年第 79 号修订 TKDN 时间表"
+     }
+    ],
+    "outlook": "四轮电动车本地含量 2027 年起须达 60%，2030 年起 80%"
+   }
+  },
+  {
+   "id": "id-cbu",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "trade",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "总统条例 2023 年第 79 号第 19A 条及投资部实施条例",
+    "status": "adopted",
+    "url": "https://en.antaranews.com/news/379465/indonesia-to-end-incentives-for-imported-cbu-bevs-in-2026",
+    "statusNote": "整车进口激励 2025-12-31 结束；2026–2027 年须按进口数量 1:1 本地生产",
+    "basis": "整车进口激励须以本地生产承诺和保函为条件"
+   },
+   "nameZh": "印尼电动车整车进口激励与 1:1 本地生产承诺",
+   "shortZh": "印尼整车进口 1:1 承诺",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "整车进口",
+    "生产承诺",
+    "保函"
+   ],
+   "summaryZh": "根据总统条例 2023 年第 79 号第 19A 条，承诺在印尼生产电动车的企业可在过渡期内免关税、免奢侈品销售税进口整车（CBU），条件是承诺在规定时间内按 TKDN 要求生产一定数量，并提交与激励金额相当的保函；未履约须按未完成比例退还激励。该激励于 2025 年 12 月 31 日结束，享受激励的 6 家企业（包括比亚迪、吉利、VinFast 等）须在 2026 年 1 月 1 日至 2027 年 12 月 31 日期间在印尼生产与进口配额相同数量的电动车。2026 年起进口整车恢复正常关税和税负。",
+   "impactZh": [
+    "已享受激励的中国车企须在 2027 年底前完成同等数量本地生产，否则保函被没收",
+    "新进入者无法再以免税整车进口试水市场"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "本地生产要求带动电池本地配套",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-12-31",
+     "kind": "deadline",
+     "label": "电动车整车进口激励结束"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "deadline",
+     "label": "1:1 本地生产承诺履约期限"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://en.antaranews.com/news/379465/indonesia-to-end-incentives-for-imported-cbu-bevs-in-2026",
+    "items": [
+     {
+      "date": "2025-12-31",
+      "lane": "id",
+      "text": "电动车整车进口激励结束"
+     }
+    ],
+    "outlook": "整车进口激励 2025-12-31 结束；2026–2027 年须按进口数量 1:1 本地生产"
+   }
+  },
+  {
+   "id": "id-ev-tax",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "财政部条例（增值税政府承担 PPN DTP）",
+    "status": "draft",
+    "url": "https://indonesiabusinesspost.com/6597/energy-and-resources/indonesia-prepares-new-ev-tax-incentives-and-motorcycle-subsidies-starting-june-2026",
+    "statusNote": "2025 年激励已到期；2026 年新方案多次推迟，截至 2026 年 10 月尚未发布",
+    "basis": "与 TKDN 挂钩的电动车增值税激励"
+   },
+   "nameZh": "印尼电动车增值税激励（与本地含量挂钩）",
+   "shortZh": "印尼电动车增值税激励",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "增值税",
+    "TKDN",
+    "镍基电池"
+   ],
+   "summaryZh": "印尼此前对本地生产、TKDN 达到 40% 的纯电动车给予部分增值税由政府承担（PPN DTP）的优惠，2025 年的优惠已到期。政府计划推出新方案：按本地含量给予 40%–100% 不等的增值税减免，最高档优先给予使用镍基电池的纯电动车，不含混动，设 10 万辆配额。方案原定 2026 年中实施，多次推迟；据报道截至 2026 年 10 月实施条例尚未发布，待核实。",
+   "impactZh": [
+    "新方案把税收优惠与镍基电池挂钩，对磷酸铁锂车型不利",
+    "实施时间不确定，影响印尼电动车定价和销量"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "镍基电池可能获得最高档优惠，影响电池路线选择",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "跟踪财政部条例，评估磷酸铁锂与三元在印尼的成本差"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-12-31",
+     "kind": "deadline",
+     "label": "2025 年电动车增值税优惠到期"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://indonesiabusinesspost.com/6597/energy-and-resources/indonesia-prepares-new-ev-tax-incentives-and-motorcycle-subsidies-starting-june-2026",
+    "items": [
+     {
+      "date": "2025-12-31",
+      "lane": "id",
+      "text": "2025 年电动车增值税优惠到期"
+     }
+    ],
+    "outlook": "2025 年激励已到期；2026 年新方案多次推迟，截至 2026 年 10 月尚未发布"
+   }
+  },
+  {
+   "id": "id-nickel-ban",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "minerals",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "能矿部条例 2019 年第 11 号；《矿产和煤炭法》（2020 年第 3 号）",
+    "status": "adopted",
+    "url": "https://www.esdm.go.id/",
+    "statusNote": "2020-01-01 起禁止镍原矿出口，仍在执行",
+    "basis": "原矿出口禁令与国内冶炼义务"
+   },
+   "nameZh": "印尼镍矿出口禁令（下游化政策）",
+   "shortZh": "印尼镍矿出口禁令",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "镍",
+    "出口禁令",
+    "下游化",
+    "冶炼"
+   ],
+   "summaryZh": "印尼自 2020 年 1 月 1 日起禁止出口镍原矿，要求镍矿在国内冶炼加工后才能出口，这是印尼“下游化”政策的核心。禁令吸引了大量中国资本在苏拉威西、北马鲁古等地建设镍铁（NPI）、高冰镍和湿法冶炼（HPAL）项目，使印尼成为全球最大的镍供应国和电池级镍中间品基地。政府表示将把同样做法扩展到铝土矿等其他矿产。",
+   "impactZh": [
+    "镍资源只能在印尼就地加工，中国电池材料企业须在印尼布局冶炼",
+    "印尼对镍产业链的政策调整（配额、特许权使用费、出口收汇）直接影响全球镍价"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "三元电池原料成本受印尼政策影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2020-01-01",
+     "kind": "apply",
+     "label": "镍原矿出口禁令生效"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://www.esdm.go.id/",
+    "items": [
+     {
+      "date": "2020-01-01",
+      "lane": "id",
+      "text": "镍原矿出口禁令生效"
+     }
+    ],
+    "outlook": "2020-01-01 起禁止镍原矿出口，仍在执行"
+   }
+  },
+  {
+   "id": "id-rkab",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "minerals",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "采矿工作计划与预算（RKAB）审批",
+    "status": "adopted",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2787275-indonesia-to-cut-nickel-mining-quota-in-2026",
+    "statusNote": "2026 年镍矿配额大幅削减，审批改为一年一批",
+    "basis": "能矿部对矿山年度产量的审批制度"
+   },
+   "nameZh": "印尼镍矿开采配额（RKAB）收紧",
+   "shortZh": "印尼镍矿配额 RKAB",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "镍",
+    "开采配额",
+    "供应收紧"
+   ],
+   "summaryZh": "印尼通过 RKAB 审批控制矿山年度产量。2026 年政府把镍矿配额设定在约 2.6–2.7 亿湿吨，比 2025 年的 3.79 亿湿吨减少约三成，并把 RKAB 从三年一批改为一年一批，同时调整矿石基准价（HPM）公式。配额低于冶炼厂需求，部分冶炼厂开工率下降、转而进口菲律宾矿石。据报道 2026 年下半年配额有所上调，2027 年配额将进一步下调，待核实。",
+   "impactZh": [
+    "镍矿供应收紧推高在印尼冶炼企业的原料成本",
+    "配额审批改为一年一批，项目原料保障的不确定性上升"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接影响三元材料成本",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "2026 年 RKAB 配额（约 2.6–2.7 亿湿吨）执行，改为年度审批"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2787275-indonesia-to-cut-nickel-mining-quota-in-2026",
+    "items": [
+     {
+      "date": "2026-01-01",
+      "lane": "id",
+      "text": "2026 年 RKAB 配额（约 2.6–2.7 亿湿吨）执行，改为年度审批"
+     }
+    ],
+    "outlook": "2026 年镍矿配额大幅削减，审批改为一年一批"
+   }
+  },
+  {
+   "id": "id-royalty",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "minerals",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "政府条例 2025 年第 19 号",
+    "status": "adopted",
+    "url": "https://research.bcasekuritas.co.id/bca-vista/indonesia-finalized-new-royalty-tariffs-for-minerba-under-pp-no-182025-192025",
+    "statusNote": "2025-04-26 起镍矿特许权使用费改为 14%–19% 累进；2026 年 5 月就再次上调征求意见",
+    "basis": "矿产非税收入（特许权使用费）费率"
+   },
+   "nameZh": "印尼镍矿特许权使用费上调（累进费率）",
+   "shortZh": "印尼镍特许权使用费",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "镍",
+    "特许权使用费",
+    "税费"
+   ],
+   "summaryZh": "政府条例 2025 年第 19 号于 2025 年 4 月 26 日生效，把镍矿特许权使用费由固定 10% 改为随镍参考价格（HMA）浮动的累进费率，约 14%–19%；镍铁、镍锍等加工产品的费率也相应上调。2026 年 5 月政府就修订条例举行公众咨询，拟把档位由 5 档增至 6 档，并在部分价格区间上调 1–2 个百分点，尚未定稿。",
+   "impactZh": [
+    "矿石和中间品成本上升，压缩在印尼冶炼项目利润",
+    "税费随镍价浮动，项目收益对价格更敏感"
+   ],
+   "batteryImpact": {
+    "level": "none",
+    "levelNote": "无直接影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-04-26",
+     "kind": "apply",
+     "label": "政府条例 2025 年第 19 号生效（镍矿 14%–19%）"
+    },
+    {
+     "date": "2026-05-08",
+     "kind": "consult",
+     "label": "修订条例公众咨询（拟增至 6 档）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://research.bcasekuritas.co.id/bca-vista/indonesia-finalized-new-royalty-tariffs-for-minerba-under-pp-no-182025-192025",
+    "items": [
+     {
+      "date": "2025-04-26",
+      "lane": "id",
+      "text": "政府条例 2025 年第 19 号生效（镍矿 14%–19%）"
+     },
+     {
+      "date": "2026-05-08",
+      "lane": "id",
+      "text": "修订条例公众咨询（拟增至 6 档）"
+     }
+    ],
+    "outlook": "2025-04-26 起镍矿特许权使用费改为 14%–19% 累进；2026 年 5 月就再次上调征求意见"
+   }
+  },
+  {
+   "id": "id-dhe",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "invest",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "政府条例 2025 年第 8 号及 2026 年第 21 号",
+    "status": "adopted",
+    "url": "https://www.legal500.com/intelligence/indonesia/international-law/new-implementation-of-foreign-export-proceeds-government-regulation-no-21-of-2026-on-the-third-amendment-to-government-regulation-no-36-of-2023-on-foreign-exchange-from-export-proceeds-from-natural-resources-business-management-andor-processing-activities",
+    "statusNote": "2025-03-01 起 100% 出口收汇须在境内留存 12 个月；2026 年再修订",
+    "basis": "自然资源出口外汇收入留存制度"
+   },
+   "nameZh": "印尼自然资源出口收汇 100% 境内留存",
+   "shortZh": "印尼出口收汇留存",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "外汇管制",
+    "出口收汇",
+    "镍产品"
+   ],
+   "summaryZh": "政府条例 2025 年第 8 号要求矿产（含镍加工产品）、种植园、林业和渔业的出口企业自 2025 年 3 月 1 日起，把 100% 的出口外汇收入存入印尼境内专户至少 12 个月（此前为 30%、3 个月）。2026 年政府两次修订：政府条例 2026 年第 2 号把存放限于国有银行，并限制换汇比例；政府条例 2026 年第 21 号自 2026 年 6 月 1 日起适用，对符合条件的双边贸易安排出口市场给予 30%、3 个月的例外。",
+   "impactZh": [
+    "在印尼的镍冶炼和材料项目大部分出口收入被锁定一年，营运资金压力上升",
+    "项目融资和分红安排须重新设计"
+   ],
+   "batteryImpact": {
+    "level": "none",
+    "levelNote": "无直接影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-03-01",
+     "kind": "apply",
+     "label": "100% 出口收汇留存 12 个月开始适用"
+    },
+    {
+     "date": "2026-06-01",
+     "kind": "amend",
+     "label": "政府条例 2026 年第 21 号适用（双边安排市场 30% 例外）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://www.legal500.com/intelligence/indonesia/international-law/new-implementation-of-foreign-export-proceeds-government-regulation-no-21-of-2026-on-the-third-amendment-to-government-regulation-no-36-of-2023-on-foreign-exchange-from-export-proceeds-from-natural-resources-business-management-andor-processing-activities",
+    "items": [
+     {
+      "date": "2025-03-01",
+      "lane": "id",
+      "text": "100% 出口收汇留存 12 个月开始适用"
+     },
+     {
+      "date": "2026-06-01",
+      "lane": "id",
+      "text": "政府条例 2026 年第 21 号适用（双边安排市场 30% 例外）"
+     }
+    ],
+    "outlook": "2025-03-01 起 100% 出口收汇须在境内留存 12 个月；2026 年再修订"
+   }
+  },
+  {
+   "id": "id-eu-cepa",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-trade",
+    "ref": "印尼—欧盟全面经济伙伴关系协定（IEU-CEPA）",
+    "status": "draft",
+    "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia_en",
+    "statusNote": "谈判已于 2025 年结束；签署目标 2026 年第四季度，生效目标 2027-01-01，待核实",
+    "basis": "双边自由贸易协定"
+   },
+   "nameZh": "印尼—欧盟全面经济伙伴关系协定（IEU-CEPA）",
+   "shortZh": "印尼—欧盟 CEPA",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "自贸协定",
+    "原产地规则",
+    "镍",
+    "电动车"
+   ],
+   "summaryZh": "印尼与欧盟 2025 年结束全面经济伙伴关系协定谈判。协定将降低双方大部分商品关税，并涉及原材料贸易和投资。对欧盟而言，获得印尼镍等关键原材料是重要目标；对在印尼投资的企业而言，满足原产地规则的电池材料、电池和电动车出口欧盟可享受关税优惠。印尼官员表示目标在 2026 年第四季度签署、2027 年 1 月 1 日生效，签署情况待核实。",
+   "impactZh": [
+    "在印尼生产、满足原产地规则的电池材料和电池出口欧盟可能享受关税优惠",
+    "原产地规则对中国原料和中间品的容忍度决定实际受益程度"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "印尼产电池出口欧盟的关税条件可能改善",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2027-01-01",
+     "kind": "apply",
+     "label": "目标生效日期（待核实）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia_en",
+    "items": [],
+    "outlook": "谈判已于 2025 年结束；签署目标 2026 年第四季度，生效目标 2027-01-01，待核实"
+   }
+  },
+  {
+   "id": "id-solar-100gw",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "100 GW 光伏计划总统条例（草案）",
+    "status": "draft",
+    "url": "https://ecobiz.asia/indonesia-finalizes-draft-presidential-regulation-for-100-gwp-solar-power-programme/",
+    "statusNote": "能矿部长 2026-12-10 签署条例草案，待总统签发",
+    "basis": "政府村级光伏加储能计划"
+   },
+   "nameZh": "印尼 100 GW 光伏计划（含村级光储）",
+   "shortZh": "印尼 100 GW 光伏计划",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "光伏",
+    "储能",
+    "村级合作社",
+    "电网"
+   ],
+   "summaryZh": "印尼政府计划到 2029 年前后建设约 100 GW 光伏：约 80 GW 为配套电池储能的分布式村级光伏（由“红白合作社”运营，据报道配套约 320 GWh 电池），约 20 GW 为集中式光伏。能矿部 2026 年 12 月 10 日表示部长已签署计划的总统条例草案，待总统签发。独立储能的监管框架仍不完善。",
+   "impactZh": [
+    "若落地，将是东南亚规模最大的光储需求之一",
+    "资金来源、本地含量要求和招标方式尚不明确"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "潜在储能电芯需求巨大",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "info",
+     "label": "能矿部长签署 100 GW 光伏计划条例草案"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印尼政府（JDIH / ESDM）",
+    "url": "https://ecobiz.asia/indonesia-finalizes-draft-presidential-regulation-for-100-gwp-solar-power-programme/",
+    "items": [
+     {
+      "date": "2026-12-10",
+      "lane": "id",
+      "text": "能矿部长签署 100 GW 光伏计划条例草案"
+     }
+    ],
+    "outlook": "能矿部长 2026-12-10 签署条例草案，待总统签发"
+   }
+  },
+  {
+   "id": "vn-auto-parts",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "trade",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "政府第 26/2023/NĐ-CP 号议定（汽车零部件优惠关税）",
+    "status": "adopted",
+    "url": "https://thuvienphapluat.vn/van-ban/EN/Xuat-nhap-khau/Decree-26-2023-ND-CP-Schedule-of-Preferential-Export-Import-Tariffs/570099/tieng-anh.aspx",
+    "statusNote": "对符合产量条件的本地汽车制造商零部件进口 0% 关税，适用至 2027-12-31",
+    "basis": "进出口税则及汽车零部件 0% 关税计划"
+   },
+   "nameZh": "越南汽车零部件进口 0% 关税计划（本地生产条件）",
+   "shortZh": "越南汽车零部件 0% 关税",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "进口关税",
+    "本地组装",
+    "零部件"
+   ],
+   "summaryZh": "越南对在本国生产、组装汽车的企业进口国内尚不能生产的零部件给予 0% 进口关税（税目 98.49），条件是企业达到规定的最低产量等要求，该计划适用至 2027 年 12 月 31 日。财政部已起草修订，拟延长至 2032 年，尚未通过。整车进口关税较高，越南以零部件关税优惠鼓励本地组装（CKD）。",
+   "impactZh": [
+    "在越组装电动车可降低零部件进口成本，但须满足产量门槛",
+    "2027 年后是否延长影响在越组装项目的长期成本"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "电池包作为零部件进口的税负受此影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2027-12-31",
+     "kind": "deadline",
+     "label": "汽车零部件 0% 关税计划到期（拟延至 2032 年，未定）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://thuvienphapluat.vn/van-ban/EN/Xuat-nhap-khau/Decree-26-2023-ND-CP-Schedule-of-Preferential-Export-Import-Tariffs/570099/tieng-anh.aspx",
+    "items": [],
+    "outlook": "对符合产量条件的本地汽车制造商零部件进口 0% 关税，适用至 2027-12-31"
+   }
+  },
+  {
+   "id": "vn-reg-fee",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "incentive",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "政府第 51/2025/NĐ-CP、第 202/2026/NĐ-CP 号议定",
+    "status": "adopted",
+    "url": "https://english.luatvietnam.vn/legal-updates/first-time-registration-fee-for-evs-remains-at-0-through-2030-892-109466-article.html",
+    "statusNote": "纯电动汽车首次登记费 0% 延长至 2030-12-31",
+    "basis": "车辆首次登记费（前置费）"
+   },
+   "nameZh": "越南纯电动汽车首次登记费减免",
+   "shortZh": "越南电动车登记费减免",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "登记费",
+    "购车激励",
+    "纯电动"
+   ],
+   "summaryZh": "越南对纯电动汽车首次登记免收登记费（燃油车一般为车价的 10%–12%）。第 51/2025/NĐ-CP 号议定把 0% 费率延长至 2027 年 2 月 28 日；2026 年 6 月 8 日发布的第 202/2026/NĐ-CP 号议定于 2027 年 3 月 1 日生效，继续实行 0% 至 2030 年 12 月 31 日。该优惠不区分进口和本地生产。",
+   "impactZh": [
+    "2030 年前电动车在越南的购置成本优势持续",
+    "不区分进口与本地生产，对中国品牌进口车型同样适用"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接带动动力电池需求",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2027-03-01",
+     "kind": "apply",
+     "label": "第 202/2026 号议定生效"
+    },
+    {
+     "date": "2030-12-31",
+     "kind": "deadline",
+     "label": "电动车 0% 登记费到期"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://english.luatvietnam.vn/legal-updates/first-time-registration-fee-for-evs-remains-at-0-through-2030-892-109466-article.html",
+    "items": [],
+    "outlook": "纯电动汽车首次登记费 0% 延长至 2030-12-31"
+   }
+  },
+  {
+   "id": "vn-sct",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "incentive",
+   "local": false,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《特别消费税法》（经第 03/2022/QH15 号法律修订）",
+    "status": "adopted",
+    "url": "https://vietnamnews.vn/economy/1693384/evs-buyers-enjoy-zero-per-cent-registration-fee-till-2027.html",
+    "statusNote": "9 座及以下电动车 3% 至 2027-02-28，之后按计划提高到 11%",
+    "basis": "对电动汽车按座位数设定较低特别消费税率"
+   },
+   "nameZh": "越南电动汽车特别消费税",
+   "shortZh": "越南电动车消费税",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "特别消费税",
+    "电动车",
+    "税率上调"
+   ],
+   "summaryZh": "越南对 9 座及以下纯电动汽车征收 3% 的特别消费税（燃油车按排量为 35%–150%），适用至 2027 年 2 月 28 日；按现行法律，2027 年 3 月 1 日起提高到 11%。财政部据报道提议把现行低税率延长到 2030 年，待核实。",
+   "impactZh": [
+    "2027 年 3 月税率可能由 3% 升至 11%，影响电动车价格",
+    "与燃油车相比电动车仍有明显税负优势"
+   ],
+   "batteryImpact": {
+    "level": "none",
+    "levelNote": "无直接影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2027-03-01",
+     "kind": "apply",
+     "label": "9 座及以下电动车特别消费税由 3% 提高到 11%（如无延长）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://vietnamnews.vn/economy/1693384/evs-buyers-enjoy-zero-per-cent-registration-fee-till-2027.html",
+    "items": [],
+    "outlook": "9 座及以下电动车 3% 至 2027-02-28，之后按计划提高到 11%"
+   }
+  },
+  {
+   "id": "vn-hanoi",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "env",
+   "local": false,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "政府总理第 20/CT-TTg 号指示",
+    "status": "adopted",
+    "url": "https://marketresearchvietnam.com/insights/articles/hanois-2026-petrol-motorbike-ban-inside-the-vietnam-electric-motorbike-transition",
+    "statusNote": "要求河内 2026-07-01 起在一环内限制燃油摩托车，具体执行待核实",
+    "basis": "治理城市空气污染的紧急措施"
+   },
+   "nameZh": "越南河内燃油摩托车限行（第 20/CT-TTg 号指示）",
+   "shortZh": "河内燃油摩托限行",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "电动两轮车",
+    "城市限行",
+    "空气污染"
+   ],
+   "summaryZh": "越南政府总理 2025 年 7 月发布第 20/CT-TTg 号指示，要求河内自 2026 年 7 月 1 日起在一环以内限制燃油摩托车通行，并逐步扩大到二环等区域、限制私人燃油汽车。越南是全球摩托车保有量最大的国家之一，此举将带动电动两轮车和换电需求。实际执行范围和进度据报道有所调整，待核实。",
+   "impactZh": [
+    "电动两轮车和小型动力电池需求有望快速增长",
+    "换电和充电基础设施需求增加"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "带动两轮车电池需求",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-07-01",
+     "kind": "apply",
+     "label": "河内一环内限制燃油摩托车（指示目标日期）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://marketresearchvietnam.com/insights/articles/hanois-2026-petrol-motorbike-ban-inside-the-vietnam-electric-motorbike-transition",
+    "items": [
+     {
+      "date": "2026-07-01",
+      "lane": "vn",
+      "text": "河内一环内限制燃油摩托车（指示目标日期）"
+     }
+    ],
+    "outlook": "要求河内 2026-07-01 起在一环内限制燃油摩托车，具体执行待核实"
+   }
+  },
+  {
+   "id": "vn-pdp8",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "政府总理第 768/QĐ-TTg 号决定（修订版第八个电力规划）",
+    "status": "adopted",
+    "url": "https://www.energy-storage.news/vietnams-path-from-zero-bess-deployments-to-meeting-ambitious-2030-energy-storage-targets/",
+    "statusNote": "2030 年储能目标 10–16.3 GW；集中式光伏须配 10%、2 小时储能",
+    "basis": "国家电力发展规划"
+   },
+   "nameZh": "越南修订版第八个电力规划（储能目标）",
+   "shortZh": "越南电力规划 PDP8",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "储能",
+    "电力规划",
+    "光伏配储"
+   ],
+   "summaryZh": "越南 2025 年 4 月以第 768/QĐ-TTg 号决定批准修订版第八个电力规划，把 2030 年电池储能目标从原规划的 300 MW 提高到 10,000–16,300 MW，并要求集中式光伏项目配套不低于装机 10%、时长至少 2 小时的储能。截至 2025 年初越南已投运储能不足 100 MW，多个项目进展缓慢。",
+   "impactZh": [
+    "2030 年前越南储能需求可达十几吉瓦",
+    "光伏配储要求带来稳定的储能系统需求"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "储能电芯需求增长",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-04-15",
+     "kind": "adopt",
+     "label": "第 768/QĐ-TTg 号决定批准修订版 PDP8"
+    },
+    {
+     "date": "2030-12-31",
+     "kind": "deadline",
+     "label": "储能装机目标 10–16.3 GW"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://www.energy-storage.news/vietnams-path-from-zero-bess-deployments-to-meeting-ambitious-2030-energy-storage-targets/",
+    "items": [
+     {
+      "date": "2025-04-15",
+      "lane": "vn",
+      "text": "第 768/QĐ-TTg 号决定批准修订版 PDP8"
+     }
+    ],
+    "outlook": "2030 年储能目标 10–16.3 GW；集中式光伏须配 10%、2 小时储能"
+   }
+  },
+  {
+   "id": "vn-bess-tariff",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "工贸部第 62/2025/TT-BCT 号通知",
+    "status": "adopted",
+    "url": "https://arcusenergyasia.com/resources/regulations/circular-62",
+    "statusNote": "2026-01-26 生效，独立储能实行容量加电量两部制电价",
+    "basis": "独立储能电站电价确定方法"
+   },
+   "nameZh": "越南独立储能两部制电价（第 62/2025 号通知）",
+   "shortZh": "越南储能两部制电价",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "独立储能",
+    "两部制电价",
+    "收益机制"
+   ],
+   "summaryZh": "工贸部第 62/2025/TT-BCT 号通知于 2026 年 1 月 26 日生效，规定接入 110 kV 及以上电网、10 MW 以上独立电池储能电站的电价方法，采用容量电价加电量电价的两部制结构，使越南成为东盟中较早为独立储能建立正式收益机制的国家。电价每年审批，调度和辅助服务机制仍不完善。",
+   "impactZh": [
+    "独立储能有了可测算的收益来源，项目融资可行性提高",
+    "电价每年审批带来不确定性"
+   ],
+   "batteryImpact": {
+    "level": "none",
+    "levelNote": "无直接影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-01-26",
+     "kind": "apply",
+     "label": "第 62/2025/TT-BCT 号通知生效"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://arcusenergyasia.com/resources/regulations/circular-62",
+    "items": [
+     {
+      "date": "2026-01-26",
+      "lane": "vn",
+      "text": "第 62/2025/TT-BCT 号通知生效"
+     }
+    ],
+    "outlook": "2026-01-26 生效，独立储能实行容量加电量两部制电价"
+   }
+  },
+  {
+   "id": "vn-dppa",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "政府第 57/2025/NĐ-CP、58/2025/NĐ-CP 号议定",
+    "status": "adopted",
+    "url": "https://www.vietnam-briefing.com/news/vietnam-renewable-energy-decree-57.html/",
+    "statusNote": "2025-03-03 起实行直购电；2026 年 6 月据报道修订放宽余电上网比例，待核实",
+    "basis": "直购电（DPPA）和屋顶光伏自发自用机制"
+   },
+   "nameZh": "越南直购电与屋顶光伏自用机制",
+   "shortZh": "越南直购电 DPPA",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "直购电",
+    "屋顶光伏",
+    "工商业储能"
+   ],
+   "summaryZh": "第 57/2025/NĐ-CP 号议定（2025 年 3 月 3 日）建立完整的直购电机制，允许可再生能源发电企业通过专线或国家电网直接向大用户售电，取代此前的试点。第 58/2025/NĐ-CP 号议定规范屋顶光伏自发自用，余电上网比例上限 20%。据报道 2026 年 6 月 26 日的第 243/2026/NĐ-CP 号议定修订两项议定，把余电上网上限提高到 50%，待核实。机制有利于工业园区光伏加储能项目。",
+   "impactZh": [
+    "工业园区外资工厂（含中国企业）可直接采购绿电",
+    "屋顶光伏配储需求增加"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "在越工厂可用绿电降低碳足迹",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-03-03",
+     "kind": "adopt",
+     "label": "第 57/2025/NĐ-CP 号议定发布"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://www.vietnam-briefing.com/news/vietnam-renewable-energy-decree-57.html/",
+    "items": [
+     {
+      "date": "2025-03-03",
+      "lane": "vn",
+      "text": "第 57/2025/NĐ-CP 号议定发布"
+     }
+    ],
+    "outlook": "2025-03-03 起实行直购电；2026 年 6 月据报道修订放宽余电上网比例，待核实"
+   }
+  },
+  {
+   "id": "vn-epr",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "env",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "政府第 08/2022/NĐ-CP 号议定（经第 05/2025/NĐ-CP 号修订）",
+    "status": "adopted",
+    "url": "https://kpmg.com/vn/en/home/insights/2025/02/key-amendments-to-vietnam-environment-protection-regulations.html",
+    "statusNote": "电池、蓄电池生产和进口企业须履行回收义务或缴纳回收资助",
+    "basis": "《环境保护法（2020）》生产者责任延伸"
+   },
+   "nameZh": "越南生产者责任延伸（含电池回收义务）",
+   "shortZh": "越南电池 EPR",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "生产者责任延伸",
+    "电池回收",
+    "进口商义务"
+   ],
+   "summaryZh": "根据《环境保护法（2020）》和第 08/2022/NĐ-CP 号议定，在越南生产或进口电池、蓄电池等产品的企业须按法定回收率组织回收，或向越南环境保护基金缴纳回收资助，电池类义务自 2024 年起适用。第 05/2025/NĐ-CP 号议定于 2025 年 1 月修订生产者责任延伸规定，调整豁免范围和申报程序。",
+   "impactZh": [
+    "向越南出口电池和含电池产品须由进口商履行回收义务",
+    "在越生产电池的企业须建立回收或缴费安排"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "电池进口和生产须履行 EPR",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-01-01",
+     "kind": "apply",
+     "label": "电池类产品回收义务开始适用"
+    },
+    {
+     "date": "2025-01-06",
+     "kind": "amend",
+     "label": "第 05/2025/NĐ-CP 号议定修订"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://kpmg.com/vn/en/home/insights/2025/02/key-amendments-to-vietnam-environment-protection-regulations.html",
+    "items": [
+     {
+      "date": "2024-01-01",
+      "lane": "vn",
+      "text": "电池类产品回收义务开始适用"
+     },
+     {
+      "date": "2025-01-06",
+      "lane": "vn",
+      "text": "第 05/2025/NĐ-CP 号议定修订"
+     }
+    ],
+    "outlook": "电池、蓄电池生产和进口企业须履行回收义务或缴纳回收资助"
+   }
+  },
+  {
+   "id": "vn-rare-earth",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "minerals",
+   "local": true,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《地质与矿产法》修订（2025 年 12 月通过）",
+    "status": "adopted",
+    "url": "https://e.vnexpress.net/news/news/environment/vietnam-bans-raw-rare-earth-export-in-new-mineral-law-4992790.html",
+    "statusNote": "2026-01-01 起禁止稀土原矿出口",
+    "basis": "稀土列为国家严格管控的战略矿产"
+   },
+   "nameZh": "越南禁止稀土原矿出口",
+   "shortZh": "越南稀土原矿出口禁令",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "稀土",
+    "出口禁令",
+    "下游加工"
+   ],
+   "summaryZh": "越南国会 2025 年 12 月 11 日通过《地质与矿产法》修订，2026 年 1 月 1 日起禁止出口稀土原矿，并把稀土置于国家严格管控之下，鼓励在国内分离和深加工。工贸部起草的配套议定拟只允许出口分离氧化物、金属、合金、合金粉末和永磁体等形式，尚未定稿。越南稀土储量居全球前列，政策意在发展本国稀土加工。",
+   "impactZh": [
+    "从越南采购稀土原料须转向采购加工产品或在越投资分离",
+    "越南可能成为稀土加工的新竞争者"
+   ],
+   "batteryImpact": {
+    "level": "none",
+    "levelNote": "无直接影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-12-11",
+     "kind": "adopt",
+     "label": "国会通过《地质与矿产法》修订"
+    },
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "稀土原矿出口禁令生效"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://e.vnexpress.net/news/news/environment/vietnam-bans-raw-rare-earth-export-in-new-mineral-law-4992790.html",
+    "items": [
+     {
+      "date": "2025-12-11",
+      "lane": "vn",
+      "text": "国会通过《地质与矿产法》修订"
+     },
+     {
+      "date": "2026-01-01",
+      "lane": "vn",
+      "text": "稀土原矿出口禁令生效"
+     }
+    ],
+    "outlook": "2026-01-01 起禁止稀土原矿出口"
+   }
+  },
+  {
+   "id": "vn-isf",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "invest",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "政府第 182/2024/NĐ-CP 号议定（投资支持基金）",
+    "status": "adopted",
+    "url": "https://investmentpolicy.unctad.org/investment-policy-monitor/measures/4900/viet-nam-enacts-decree-establishing-investment-support-fund-for-high-tech-enterprises-products",
+    "statusNote": "高科技项目资本 ≥12 万亿越南盾或年收入 ≥20 万亿越南盾可申请",
+    "basis": "全球最低税实施后的投资补贴工具"
+   },
+   "nameZh": "越南投资支持基金（高科技项目现金补贴）",
+   "shortZh": "越南投资支持基金",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "投资补贴",
+    "高科技",
+    "全球最低税"
+   ],
+   "summaryZh": "越南实施全球最低税后，于 2024 年 12 月 31 日以第 182/2024/NĐ-CP 号议定设立投资支持基金，以现金形式补贴符合条件的高科技企业和项目的研发、人才、固定资产等支出。门槛较高：高科技项目一般须资本不低于 12 万亿越南盾（约 4.7 亿美元）或年收入不低于 20 万亿越南盾（约 7.9 亿美元）。目前公开资料主要针对半导体和人工智能，电池项目是否适用须个案确认。",
+   "impactZh": [
+    "大型电池或材料项目可争取现金补贴，部分抵消全球最低税影响",
+    "门槛高，主要适合大型投资"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "大型电芯项目可评估申请",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-12-31",
+     "kind": "adopt",
+     "label": "第 182/2024/NĐ-CP 号议定发布"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "越南政府（chinhphu.vn）",
+    "url": "https://investmentpolicy.unctad.org/investment-policy-monitor/measures/4900/viet-nam-enacts-decree-establishing-investment-support-fund-for-high-tech-enterprises-products",
+    "items": [
+     {
+      "date": "2024-12-31",
+      "lane": "vn",
+      "text": "第 182/2024/NĐ-CP 号议定发布"
+     }
+    ],
+    "outlook": "高科技项目资本 ≥12 万亿越南盾或年收入 ≥20 万亿越南盾可申请"
+   }
+  },
+  {
+   "id": "th-ev35",
+   "oeil": "",
+   "jurisdiction": "th",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "EV 3.5 电动车促进措施（国家电动车政策委员会）",
+    "status": "adopted",
+    "url": "https://www.boi.go.th/upload/content/PR168_2568EN.pdf",
+    "statusNote": "2026 年起须按进口量 2 倍本地生产，2027 年 3 倍；出口车按 1.5 辆计",
+    "basis": "2024–2027 年电动车补贴、减税与本地生产义务"
+   },
+   "nameZh": "泰国 EV 3.5 电动车补贴与本地生产义务",
+   "shortZh": "泰国 EV 3.5",
+   "category": "th",
+   "relevance": "core",
+   "tags": [
+    "购车补贴",
+    "本地生产义务",
+    "消费税",
+    "进口配额"
+   ],
+   "summaryZh": "EV 3.5 是泰国 2024–2027 年的电动车促进措施：对符合条件的纯电动车给予购车补贴、2% 消费税和整车进口关税减免（2024–2025 年最高减 40%），条件是车企在泰国本地生产电动车以“补偿”进口：2026 年须本地生产进口量的 2 倍，2027 年 3 倍。2025 年 11 月政策委员会调整：EV 3.5 本地生产车辆登记期限延至 2028 年 1 月；补贴发放与本地生产进度挂钩，产量不足将暂停发放；出口车辆按 1.5 辆计入本地生产义务；允许与其他企业合作完成义务。",
+   "impactZh": [
+    "中国车企（比亚迪、长城、上汽、广汽埃安、长安等）已在泰设厂，须按 2 倍、3 倍完成本地生产",
+    "出口按 1.5 倍计，推动泰国成为面向东盟、澳洲等市场的出口基地",
+    "补贴与产量挂钩，产能过剩时价格战压力加大"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "本地整车生产带动电池本地化（见电芯计入规则）",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-01-01",
+     "kind": "apply",
+     "label": "EV 3.5 开始实施"
+    },
+    {
+     "date": "2025-11-25",
+     "kind": "amend",
+     "label": "政策委员会调整 EV 3/3.5（出口按 1.5 倍、补贴与产量挂钩）"
+    },
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "本地生产须达进口量 2 倍"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "apply",
+     "label": "本地生产须达进口量 3 倍"
+    },
+    {
+     "date": "2028-01-31",
+     "kind": "deadline",
+     "label": "EV 3.5 本地生产车辆登记截止"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "泰国 BOI / 政府",
+    "url": "https://www.boi.go.th/upload/content/PR168_2568EN.pdf",
+    "items": [
+     {
+      "date": "2024-01-01",
+      "lane": "th",
+      "text": "EV 3.5 开始实施"
+     },
+     {
+      "date": "2025-11-25",
+      "lane": "th",
+      "text": "政策委员会调整 EV 3/3.5（出口按 1.5 倍、补贴与产量挂钩）"
+     },
+     {
+      "date": "2026-01-01",
+      "lane": "th",
+      "text": "本地生产须达进口量 2 倍"
+     }
+    ],
+    "outlook": "2026 年起须按进口量 2 倍本地生产，2027 年 3 倍；出口车按 1.5 辆计"
+   }
+  },
+  {
+   "id": "th-cells",
+   "oeil": "",
+   "jurisdiction": "th",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "国家电动车政策委员会关于进口电芯计入本地含量的决议",
+    "status": "adopted",
+    "url": "https://www.boi.go.th/upload/content/PR168_2568EN.pdf",
+    "statusNote": "进口电芯计入本地含量延至 2026-06-30，2026 年起上限降至出厂价 10%",
+    "basis": "EV 3 / EV 3.5 本地含量要求的配套规则"
+   },
+   "nameZh": "泰国进口电芯计入本地含量的过渡规则",
+   "shortZh": "泰国电芯本地化规则",
+   "category": "th",
+   "relevance": "core",
+   "tags": [
+    "电芯",
+    "本地含量",
+    "过渡期"
+   ],
+   "summaryZh": "泰国电动车补贴要求车辆满足本地含量，此前允许把进口电芯计入本地含量作为过渡。2025 年 11 月 25 日政策委员会决定把这一安排延长 6 个月至 2026 年 6 月 30 日，但自 2026 年 1 月 1 日起可计入的进口电芯价值上限从车辆出厂价的 15% 降至 10%，申请企业须提交明确的本地采购计划。过渡期结束后，车企须使用泰国本地生产的电芯才能满足相关要求，后续安排以政策委员会和消费税厅的正式文件为准。",
+   "impactZh": [
+    "2026 年下半年起在泰车企对本地电芯的需求明显上升",
+    "已在泰投资电芯的中国电池企业（如欣旺达）获得优势"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "直接决定在泰电芯需求",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [
+     "BOI 统计电池电芯和电池包投资占电动车产业链获批投资最大份额（26.4 亿美元）"
+    ],
+    "actions": [
+     "评估在泰电芯产能能否覆盖车企 2026 年后的需求"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "可计入的进口电芯价值上限降至出厂价 10%"
+    },
+    {
+     "date": "2026-06-30",
+     "kind": "deadline",
+     "label": "进口电芯计入本地含量的过渡期结束"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "泰国 BOI / 政府",
+    "url": "https://www.boi.go.th/upload/content/PR168_2568EN.pdf",
+    "items": [
+     {
+      "date": "2026-01-01",
+      "lane": "th",
+      "text": "可计入的进口电芯价值上限降至出厂价 10%"
+     },
+     {
+      "date": "2026-06-30",
+      "lane": "th",
+      "text": "进口电芯计入本地含量的过渡期结束"
+     }
+    ],
+    "outlook": "进口电芯计入本地含量延至 2026-06-30，2026 年起上限降至出厂价 10%"
+   }
+  },
+  {
+   "id": "th-excise",
+   "oeil": "",
+   "jurisdiction": "th",
+   "ptype": "trade",
+   "local": true,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "车辆消费税结构调整（原则同意）",
+    "status": "draft",
+    "url": "https://www.boi.go.th/upload/content/PR153_2569EN.pdf",
+    "statusNote": "按本地增值分四档征收消费税，具体税率待公布",
+    "basis": "国家电动车政策委员会 2026-09-10 会议"
+   },
+   "nameZh": "泰国车辆消费税按本地增值分档改革",
+   "shortZh": "泰国消费税分档改革",
+   "category": "th",
+   "relevance": "core",
+   "tags": [
+    "消费税",
+    "本地增值",
+    "进口车"
+   ],
+   "summaryZh": "2026 年 1–7 月纯电、混动和插混车型占泰国新车销量的 55%。2026 年 9 月 10 日，国家电动车政策委员会原则同意全面调整车辆消费税：税率与车企在泰国创造的经济价值（资本投资、本地组装、本地供应链和高技能就业）挂钩，分为四档。没有本地工厂的进口商税率更高；已有泰国工厂的车企可进口部分车型试水市场，进口数量按其上一年在泰创造的价值确定；本地组装车辆享受较低税率，关键电子部件深度本地化的车型税率最低。具体税率和实施时间待财政部公布。",
+   "impactZh": [
+    "没有泰国工厂的品牌进口成本将上升",
+    "关键电子部件（电池、电驱、电控）本地化程度决定最低税率",
+    "混动和插混同样纳入，体现泰国“多技术路线”定位"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "电池本地化有助车企进入最低税档",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-09-10",
+     "kind": "adopt",
+     "label": "国家电动车政策委员会原则同意消费税分档改革"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "泰国 BOI / 政府",
+    "url": "https://www.boi.go.th/upload/content/PR153_2569EN.pdf",
+    "items": [
+     {
+      "date": "2026-09-10",
+      "lane": "th",
+      "text": "国家电动车政策委员会原则同意消费税分档改革"
+     }
+    ],
+    "outlook": "按本地增值分四档征收消费税，具体税率待公布"
+   }
+  },
+  {
+   "id": "th-boi",
+   "oeil": "",
+   "jurisdiction": "th",
+   "ptype": "invest",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "BOI 电池及电动车产业链投资促进",
+    "status": "adopted",
+    "url": "https://www.boi.go.th/upload/content/PR153_2569EN.pdf",
+    "statusNote": "截至 2026-08-31 电动车产业链获批 189 个项目、45.9 亿美元，电池电芯和电池包占 26.4 亿美元",
+    "basis": "《投资促进法》下的税收优惠和非税优惠"
+   },
+   "nameZh": "泰国 BOI 电池与电动车产业链投资优惠",
+   "shortZh": "泰国 BOI 电池投资优惠",
+   "category": "th",
+   "relevance": "core",
+   "tags": [
+    "投资优惠",
+    "企业所得税减免",
+    "电芯",
+    "储能"
+   ],
+   "summaryZh": "泰国投资促进委员会（BOI）对电池、电动车及关键零部件项目给予企业所得税减免、机器和原料进口关税减免以及外籍人员、土地等非税优惠；电芯等高附加值环节可获最高档优惠（据报道企业所得税最长免征 8 年，待核实）。据 BOI 2026 年 9 月发布的数据，截至 2026 年 8 月 31 日电动车产业链累计获批 189 个项目、45.9 亿美元，其中电池电芯和电池包 26.4 亿美元，纯电动车组装 11.7 亿美元，核心零部件 3.8 亿美元。",
+   "impactZh": [
+    "泰国对中国电池和整车投资持开放态度，审批相对透明",
+    "电芯和电池包已成为 BOI 获批投资最大的环节"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "在泰电芯、电池包投资可获最高档优惠",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "结合 EV 3.5 电芯规则评估在泰电芯项目"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-08-31",
+     "kind": "info",
+     "label": "BOI 统计：电动车产业链获批 45.9 亿美元"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "泰国 BOI / 政府",
+    "url": "https://www.boi.go.th/upload/content/PR153_2569EN.pdf",
+    "items": [
+     {
+      "date": "2026-08-31",
+      "lane": "th",
+      "text": "BOI 统计：电动车产业链获批 45.9 亿美元"
+     }
+    ],
+    "outlook": "截至 2026-08-31 电动车产业链获批 189 个项目、45.9 亿美元，电池电芯和电池包占 26.4 亿美元"
+   }
+  },
+  {
+   "id": "th-acfta",
+   "oeil": "",
+   "jurisdiction": "th",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-trade",
+    "ref": "中国—东盟自由贸易协定（ACFTA）",
+    "status": "adopted",
+    "url": "https://asean.org/our-communities/economic-community/integration-with-global-markets/asean-china-economic-relation/",
+    "statusNote": "满足原产地规则的中国产电动车进口泰国适用零关税",
+    "basis": "区域自由贸易协定，原产地证书 Form E"
+   },
+   "nameZh": "中国—东盟自贸协定下电动车进口泰国零关税",
+   "shortZh": "中国—东盟自贸协定（泰国）",
+   "category": "th",
+   "relevance": "core",
+   "tags": [
+    "自贸协定",
+    "零关税",
+    "原产地规则"
+   ],
+   "summaryZh": "根据中国—东盟自由贸易协定，满足原产地规则（区域价值成分一般不低于 40%）并持 Form E 原产地证书的中国产纯电动车进口泰国可适用零关税，这是中国品牌电动车迅速进入泰国市场的基础。泰国在此基础上用 EV 3.0/3.5 的本地生产义务和即将调整的消费税结构，引导车企从进口转向本地生产。",
+   "impactZh": [
+    "关税本身不是障碍，进入泰国的约束主要来自本地生产义务和消费税",
+    "泰国产电动车出口其他东盟国家也可享受区域内零关税"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "电池进口同样可适用优惠关税",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2010-01-01",
+     "kind": "apply",
+     "label": "中国—东盟自贸区全面建成，大部分商品零关税"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "泰国 BOI / 政府",
+    "url": "https://asean.org/our-communities/economic-community/integration-with-global-markets/asean-china-economic-relation/",
+    "items": [
+     {
+      "date": "2010-01-01",
+      "lane": "th",
+      "text": "中国—东盟自贸区全面建成，大部分商品零关税"
+     }
+    ],
+    "outlook": "满足原产地规则的中国产电动车进口泰国适用零关税"
+   }
+  },
+  {
+   "id": "th-pdp",
+   "oeil": "",
+   "jurisdiction": "th",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "泰国电力发展规划（PDP）草案",
+    "status": "draft",
+    "url": "https://www.eppo.go.th/",
+    "statusNote": "草案规划到 2037 年约 10.5–14.5 GW 电池储能；尚未获内阁批准",
+    "basis": "能源政策与规划办公室编制的长期电力规划"
+   },
+   "nameZh": "泰国电力发展规划草案（储能目标）",
+   "shortZh": "泰国电力规划 PDP",
+   "category": "th",
+   "relevance": "core",
+   "tags": [
+    "储能",
+    "电力规划",
+    "可再生能源"
+   ],
+   "summaryZh": "泰国新一轮电力发展规划草案计划大幅增加可再生能源和电池储能，据不同版本报道，到 2037 年规划电池储能约 10,485 MW/26,010 MWh 至约 14,500 MW。规划尚待国家能源政策委员会和内阁批准，发布时间多次推迟。泰国目前尚无完整的独立储能监管框架，储能收益主要依靠与泰国电力局签订的购电协议。",
+   "impactZh": [
+    "规划获批后将带来十吉瓦级储能需求",
+    "收益机制不完善，近期需求集中在光伏配储项目"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "泰国 BOI / 政府",
+    "url": "https://www.eppo.go.th/",
+    "items": [],
+    "outlook": "草案规划到 2037 年约 10.5–14.5 GW 电池储能；尚未获内阁批准"
+   }
+  },
+  {
+   "id": "th-dppa",
+   "oeil": "",
+   "jurisdiction": "th",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "直接购电（Direct PPA）扩大试点",
+    "status": "draft",
+    "url": "https://www.nationthailand.com/news/policy/40070398",
+    "statusNote": "2026-07-15 原则同意从数据中心扩大到其他需要绿电的行业，实施细则待定",
+    "basis": "国家能源政策委员会决议，经第三方电网接入"
+   },
+   "nameZh": "泰国直接购电（Direct PPA）扩大",
+   "shortZh": "泰国直购电",
+   "category": "th",
+   "relevance": "core",
+   "tags": [
+    "直购电",
+    "绿电",
+    "工业用户"
+   ],
+   "summaryZh": "泰国国家能源政策委员会 2026 年 7 月 15 日原则同意，把经第三方电网接入的直接购电机制从最初的数据中心扩大到其他需要清洁电力的行业。实施仍取决于监管和电网接入规则的完善。对在泰出口型制造企业而言，直购绿电有助于降低产品碳足迹，满足欧盟电池法等碳足迹要求。",
+   "impactZh": [
+    "在泰电池和整车工厂可更方便采购绿电",
+    "有助于满足欧盟碳足迹声明等出口要求"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "降低在泰电池生产碳足迹",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-07-15",
+     "kind": "adopt",
+     "label": "国家能源政策委员会原则同意扩大直购电"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "泰国 BOI / 政府",
+    "url": "https://www.nationthailand.com/news/policy/40070398",
+    "items": [
+     {
+      "date": "2026-07-15",
+      "lane": "th",
+      "text": "国家能源政策委员会原则同意扩大直购电"
+     }
+    ],
+    "outlook": "2026-07-15 原则同意从数据中心扩大到其他需要绿电的行业，实施细则待定"
+   }
   }
 ];
 
@@ -3748,5 +6161,9 @@ window.CATEGORIES = {
   transport: { zh: "交通与充电",         color: "transport" },
   carbon:    { zh: "碳定价与贸易",       color: "carbon" },
   digital:   { zh: "网络安全与人工智能", color: "digital" },
-  uk:        { zh: "英国",               color: "uk" }
+  uk:        { zh: "英国",               color: "uk" },
+  in:        { zh: "印度", color: "in" },
+  id:        { zh: "印度尼西亚", color: "id" },
+  vn:        { zh: "越南", color: "vn" },
+  th:        { zh: "泰国", color: "th" }
 };

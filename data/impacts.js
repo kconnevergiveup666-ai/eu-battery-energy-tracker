@@ -3227,5 +3227,1161 @@ window.IMPACTS = {
    "support": [],
    "actions": []
   }
+ },
+ "in-pli-acc": {
+  "chain": "电芯补贴与本地增值挂钩 → 受益企业须逐步在印采购材料和设备 → 中国企业的机会从卖电芯转向卖技术、设备和材料",
+  "auto": {
+   "level": "medium",
+   "levelNote": "影响印度电动车电池本地供应的时间表",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "规划在印车型电池采购时，评估本地电芯何时可用"
+   ]
+  },
+  "storage": {
+   "level": "medium",
+   "levelNote": "同一计划覆盖储能用电芯",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "结合储能 VGF 的本地含量要求评估在印供应方案"
+   ]
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "60% 本地增值将带动正负极、电解液等材料在印采购",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估在印设立材料工厂或与本地企业合资"
+   ]
+  }
+ },
+ "in-pm-edrive": {
+  "chain": "补贴与 PMP 本地化认证挂钩 → 车企须在印生产电池包和电机等部件 → 中国企业更多以零部件、技术和合资形式参与",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定在印电动车型能否获得补贴",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "中国品牌须本地化关键部件才能参与电动大巴、卡车补贴"
+   ],
+   "support": [],
+   "actions": [
+    "按 PMP 清单测算本地化成本",
+    "跟踪补贴资金余额（资金用完即止）"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接带动电池包本地组装",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "in-spmepci": {
+  "chain": "投资承诺换取低关税进口 → 5 年内本地增值须达 50% → 进口车只是过渡，长期须在印设厂",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定高端电动车进入印度的关税和投资条件",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "不参加计划的进口电动车仍按 70%–110% 缴纳关税"
+   ],
+   "support": [],
+   "actions": [
+    "结合外资审查可行性评估是否申请或等待方案调整"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "in-bess-vgf": {
+  "chain": "储能补贴与 40% 国内含量挂钩 → 开发商优先采购本地组装系统 → 中国储能企业须在印组装或合资",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "直接决定能否参与印度获资助的储能项目",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "整套进口的储能系统难以满足 DCR"
+   ],
+   "support": [
+    "与印度系统集成商或开发商合作可分享 30 GWh 需求"
+   ],
+   "actions": [
+    "在印设立电池包和系统集成产线",
+    "跟踪国内含量计算口径和首批招标文件"
+   ]
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "in-pn3": {
+  "chain": "中国资本须事先审批 → 直接设厂难度大 → 技术许可、少数股权和设备供应成为主要进入方式",
+  "auto": {
+   "level": "high",
+   "levelNote": "中国车企在印投资须逐案审批",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "与印度伙伴合资前预留审批时间"
+   ]
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "在印组装储能须先过审批",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "结合储能 VGF 的国内含量要求设计合作结构"
+   ]
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "材料工厂投资同样适用",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "in-customs": {
+  "chain": "设备免税、成品高关税 → 在印生产比进口更划算 → 设备和技术出口机会增加",
+  "auto": {
+   "level": "medium",
+   "levelNote": "整车进口关税高，本地组装更有利",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "medium",
+   "levelNote": "储能电芯生产设备免税有利于在印生产储能电芯",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "关键矿产加工设备免税利好在印材料加工",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "in-bwmr": {
+  "chain": "进口商承担回收目标和再生料比例 → 回收须在印完成 → 电池回收与再生材料成为本地化新环节",
+  "auto": {
+   "level": "medium",
+   "levelNote": "整车中的动力电池同样适用",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "medium",
+   "levelNote": "工业电池（含储能）适用",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "带动印度本地回收和再生材料需求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估在印回收或黑粉加工合作"
+   ]
+  }
+ },
+ "in-ais156": {
+  "chain": "电池安全标准强制化 → 型式认证须附电池测试 → 供应商须配合本地检测",
+  "auto": {
+   "level": "medium",
+   "levelNote": "电动车型式认证的一部分",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "in-repm": {
+  "chain": "政府补贴本地磁体产能 → 印度电机企业逐步转向本地供应 → 中国磁体出口面临替代",
+  "auto": {
+   "level": "medium",
+   "levelNote": "影响驱动电机磁体供应",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "直接针对稀土磁体供应链",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "中国磁体出口印度的长期份额可能下降"
+   ],
+   "support": [],
+   "actions": [
+    "跟踪授予结果及受益企业的技术合作需求"
+   ]
+  }
+ },
+ "in-pli-auto": {
+  "chain": "激励与 50% 国内增值挂钩 → 车企和零部件商扩大在印生产 → 本地供应链加深",
+  "auto": {
+   "level": "high",
+   "levelNote": "电动车型须达 50% 国内增值才能获激励",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "按 50% 门槛规划在印零部件采购"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "id-tkdn-ev": {
+  "chain": "TKDN 门槛逐步提高 → 车企须使用印尼产电池和零部件 → 电池和材料须在印尼形成完整产业链",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定在印尼销售电动车能否享受税收激励",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "按 40% → 60% → 80% 路线规划本地采购"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "带动印尼镍基材料就地加工",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "id-cbu": {
+  "chain": "免税进口换本地生产承诺 → 2026–2027 年须按 1:1 生产 → 中国车企加速在印尼建厂",
+  "auto": {
+   "level": "high",
+   "levelNote": "直接约束已享受激励的车企",
+   "segments": [],
+   "compliance": [
+    "2026–2027 年按进口数量 1:1 在印尼生产并满足 TKDN"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "核对生产进度与保函金额，提前安排产能"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "id-ev-tax": {
+  "chain": "增值税优惠向镍基电池倾斜 → 车企倾向三元电池 → 带动印尼镍到电池的产业链",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定在印尼销售电动车的税负",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "利好印尼镍中间品和三元材料需求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "id-nickel-ban": {
+  "chain": "禁止原矿出口 → 冶炼和中间品在印尼完成 → 中国材料企业在印尼形成镍产业集群",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "镍中间品和前驱体供应的核心政策",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估在印尼冶炼和前驱体项目的政策风险"
+   ]
+  }
+ },
+ "id-rkab": {
+  "chain": "配额收紧 → 矿石短缺、价格上涨 → 冶炼利润承压，上游一体化价值提升",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "直接影响在印尼冶炼企业的矿石供应",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "锁定长期矿石供应，评估向上游矿山延伸"
+   ]
+  }
+ },
+ "id-royalty": {
+  "chain": "特许权使用费上调 → 矿石和中间品成本上升 → 电池级镍价格中枢抬升",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "直接增加在印尼镍项目成本",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "在项目模型中纳入累进费率和可能的再次上调"
+   ]
+  }
+ },
+ "id-dhe": {
+  "chain": "出口收汇须境内留存 → 项目现金流被锁定 → 融资成本上升",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "直接影响在印尼镍项目的现金流",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估留存资金的融资成本，利用存款质押融资等工具"
+   ]
+  }
+ },
+ "id-eu-cepa": {
+  "chain": "自贸协定降低关税 → 印尼产电池材料出口欧盟更具竞争力 → 在印尼布局可服务欧洲市场",
+  "auto": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "印尼镍中间品和前驱体出口欧盟可能受益",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "协定文本公布后核对电池材料原产地规则"
+   ]
+  }
+ },
+ "id-solar-100gw": {
+  "chain": "政府推动村级光储 → 大规模储能采购 → 本地含量和融资方式决定中国企业参与程度",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "直接带来光储系统需求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "跟踪总统条例和本地含量要求",
+    "与印尼国企和合作社体系建立联系"
+   ]
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-auto-parts": {
+  "chain": "零部件 0% 关税换本地组装 → 车企在越设厂组装 → 本地零部件配套逐步发展",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定在越组装的零部件成本",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "核对产量门槛，评估 CKD 组装方案"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-reg-fee": {
+  "chain": "登记费为零 → 电动车价格优势 → 越南电动车需求增长",
+  "auto": {
+   "level": "high",
+   "levelNote": "直接降低电动车购置成本",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "中国品牌进口和本地组装车型均可享受"
+   ],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-sct": {
+  "chain": "消费税优惠到期 → 电动车价格上升 → 需求增速可能放缓",
+  "auto": {
+   "level": "high",
+   "levelNote": "直接影响电动车售价",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "为 2027 年 3 月可能的税率上调预留定价空间"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-hanoi": {
+  "chain": "城市限行燃油摩托 → 电动两轮车替代 → 小型电池和换电需求上升",
+  "auto": {
+   "level": "medium",
+   "levelNote": "电动两轮车企业直接受益",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "间接（换电柜）",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-pdp8": {
+  "chain": "规划大幅提高储能目标 → 光伏配储和独立储能项目启动 → 储能系统进口和本地组装需求增加",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "越南储能市场的规划基础",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "跟踪独立储能电价和招标机制",
+    "与越南电力集团（EVN）及开发商建立合作"
+   ]
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-bess-tariff": {
+  "chain": "两部制电价落地 → 独立储能可融资 → 储能项目开工加快",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "决定越南独立储能项目经济性",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "按两部制电价测算项目收益，参与开发商招标"
+   ]
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-dppa": {
+  "chain": "直购电和自用光伏放开 → 工厂采购绿电 → 工商业储能和低碳生产需求上升",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "medium",
+   "levelNote": "带动工商业光储需求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "在越材料工厂可采购绿电",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-epr": {
+  "chain": "生产者承担回收义务 → 回收成本纳入产品价格 → 本地回收业逐步发展",
+  "auto": {
+   "level": "low",
+   "levelNote": "整车电池适用",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "储能电池适用",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "带动越南回收需求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "vn-rare-earth": {
+  "chain": "禁止原矿出口 → 加工须在越南完成 → 稀土加工投资机会与竞争并存",
+  "auto": {
+   "level": "low",
+   "levelNote": "间接影响电机磁体供应",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "影响稀土原料采购渠道",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估在越南合资建设分离产能"
+   ]
+  }
+ },
+ "vn-isf": {
+  "chain": "全球最低税削弱税收优惠 → 越南改用现金补贴 → 大型高科技项目获益",
+  "auto": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "大型材料项目可评估申请",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "th-ev35": {
+  "chain": "补贴换本地生产 → 中国车企在泰设厂 → 泰国成为东盟电动车生产和出口基地",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定在泰电动车补贴和进口配额",
+   "segments": [],
+   "compliance": [
+    "2026 年本地生产量须达进口量 2 倍，2027 年 3 倍"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "利用出口 1.5 倍计算规则规划泰国工厂的出口量"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "th-cells": {
+  "chain": "进口电芯计入比例下降并到期 → 车企须采购泰国本地电芯 → 中国电池企业在泰建厂",
+  "auto": {
+   "level": "high",
+   "levelNote": "影响整车能否满足补贴条件",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "提交本地电芯采购计划，锁定泰国本地供应商"
+   ]
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "在泰电芯产能也可供储能",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "在泰电芯厂带动材料需求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "th-excise": {
+  "chain": "消费税与本地增值挂钩 → 进口车税负上升、深度本地化车型受益 → 电池和电控本地化加速",
+  "auto": {
+   "level": "high",
+   "levelNote": "决定在泰销售车辆的消费税负担",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "跟踪财政部税率表，评估关键电子部件本地化投资"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "th-boi": {
+  "chain": "BOI 优惠吸引投资 → 中国电池和车企在泰集群 → 泰国形成东盟电池供应基地",
+  "auto": {
+   "level": "medium",
+   "levelNote": "整车和零部件项目同样适用",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "medium",
+   "levelNote": "储能电池项目在 BOI 统计中单列",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "材料项目可申请优惠",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "th-acfta": {
+  "chain": "零关税让中国电动车快速进入 → 泰国用生产义务和消费税引导本地化 → 泰国工厂服务东盟市场",
+  "auto": {
+   "level": "high",
+   "levelNote": "中国产电动车进入泰国的关税基础",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "储能产品可适用优惠关税",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "th-pdp": {
+  "chain": "PDP 提高储能目标 → 光伏配储和电网储能招标 → 在泰储能电芯和系统需求增加",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "泰国储能市场规模的依据",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "跟踪 PDP 批准和储能招标方式"
+   ]
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "th-dppa": {
+  "chain": "直购绿电放开 → 出口工厂降低碳足迹 → 满足欧盟等市场碳要求",
+  "auto": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "带动工商业光储",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
  }
 };

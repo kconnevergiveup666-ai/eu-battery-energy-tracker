@@ -2980,5 +2980,1161 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": []
   }
+ },
+ "in-pli-acc": {
+  "chain": "Cell subsidies tied to value addition → awardees must source materials and equipment in India → the opportunity for Chinese firms shifts from selling cells to selling technology, equipment and materials",
+  "auto": {
+   "levelNote": "Shapes when Indian EV makers can source cells locally",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "When planning battery sourcing for India, assess when local cells become available"
+   ],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "The scheme also covers cells used for storage",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Combine with the storage VGF domestic-content rule when planning Indian supply"
+   ],
+   "level": "medium"
+  },
+  "upstream": {
+   "levelNote": "The 60% value-addition target pulls cathode, anode and electrolyte sourcing into India",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess a materials plant or joint venture in India"
+   ],
+   "level": "medium"
+  }
+ },
+ "in-pm-edrive": {
+  "chain": "Subsidies tied to PMP localisation → OEMs must make packs and motors in India → Chinese firms take part mainly via components, technology and joint ventures",
+  "auto": {
+   "levelNote": "Decides whether EV models in India get subsidies",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Chinese brands must localise key parts to join e-bus and e-truck subsidies"
+   ],
+   "support": [],
+   "actions": [
+    "Cost out localisation against the PMP list",
+    "Track remaining funds (the scheme closes when they run out)"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Indirectly drives local pack assembly",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "in-spmepci": {
+  "chain": "Investment pledge for low-duty imports → 50% value addition within five years → imports are a bridge to local production",
+  "auto": {
+   "levelNote": "Sets duty and investment terms for premium EVs entering India",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "EVs imported outside the scheme still pay 70–110% duty"
+   ],
+   "support": [],
+   "actions": [
+    "Weigh an application, or waiting for revisions, against FDI-approval feasibility"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "in-bess-vgf": {
+  "chain": "Storage subsidies tied to 40% domestic content → developers prefer locally assembled systems → Chinese storage firms must assemble locally or form JVs",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Decides access to India's funded storage projects",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Fully imported systems will rarely meet the DCR"
+   ],
+   "support": [
+    "Partnering Indian integrators or developers can tap the 30 GWh pipeline"
+   ],
+   "actions": [
+    "Set up pack and system integration lines in India",
+    "Track how domestic content is calculated and the first tender documents"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "in-pn3": {
+  "chain": "Chinese capital needs prior approval → direct plants are hard → licensing, minority stakes and equipment supply become the main routes",
+  "auto": {
+   "levelNote": "Chinese carmakers' investment needs case-by-case approval",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Allow for approval time before any Indian JV"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "Local storage assembly needs approval first",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Design partnership structures around the storage VGF domestic-content rule"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "Applies equally to materials plants",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "high"
+  }
+ },
+ "in-customs": {
+  "chain": "Duty-free equipment, high duty on finished goods → making in India beats importing → more room for equipment and technology exports",
+  "auto": {
+   "levelNote": "High vehicle duties favour local assembly",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "Duty-free storage-cell machinery helps local storage cell production",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "upstream": {
+   "levelNote": "Duty-free mineral processing equipment helps local processing",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  }
+ },
+ "in-bwmr": {
+  "chain": "Importers carry recycling and recycled-content targets → recycling must happen in India → recycling becomes another localisation step",
+  "auto": {
+   "levelNote": "Applies to traction batteries in vehicles",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "Industrial batteries, including storage, are covered",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "upstream": {
+   "levelNote": "Creates demand for local recycling and recovered materials",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess recycling or black-mass processing ventures in India"
+   ],
+   "level": "medium"
+  }
+ },
+ "in-ais156": {
+  "chain": "Mandatory battery safety standards → type approval needs battery tests → suppliers must support local testing",
+  "auto": {
+   "levelNote": "Part of EV type approval",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "in-repm": {
+  "chain": "Subsidised local magnet capacity → Indian motor makers shift to local supply → Chinese magnet exports face substitution",
+  "auto": {
+   "levelNote": "Affects traction-motor magnet supply",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Targets the rare earth magnet chain directly",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Chinese magnet exports to India may lose share over time"
+   ],
+   "support": [],
+   "actions": [
+    "Track the awards and awardees' technology needs"
+   ],
+   "level": "high"
+  }
+ },
+ "in-pli-auto": {
+  "chain": "Incentives tied to 50% value addition → OEMs and suppliers expand in India → local supply chain deepens",
+  "auto": {
+   "levelNote": "EV models need 50% value addition to qualify",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Plan Indian sourcing against the 50% threshold"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "id-tkdn-ev": {
+  "chain": "Rising TKDN thresholds → OEMs must use Indonesian batteries and parts → batteries and materials must form a full chain in Indonesia",
+  "auto": {
+   "levelNote": "Decides whether EVs sold in Indonesia get tax incentives",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Plan local sourcing for the 40% → 60% → 80% path"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Pulls nickel-based materials processing into Indonesia",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  }
+ },
+ "id-cbu": {
+  "chain": "Duty-free imports for a production pledge → 1:1 output due in 2026–2027 → Chinese carmakers speed up Indonesian plants",
+  "auto": {
+   "levelNote": "Directly binds carmakers that used the incentive",
+   "segments": [],
+   "compliance": [
+    "Produce in Indonesia 1:1 with imports in 2026–2027 at the required TKDN"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check output against guarantees and secure capacity early"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "id-ev-tax": {
+  "chain": "VAT relief favours nickel batteries → OEMs lean to NMC → strengthens Indonesia's nickel-to-battery chain",
+  "auto": {
+   "levelNote": "Sets the tax burden on EVs sold in Indonesia",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Supports demand for Indonesian nickel intermediates and NMC materials",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  }
+ },
+ "id-nickel-ban": {
+  "chain": "Ore export ban → smelting and intermediates done locally → Chinese materials firms cluster in Indonesia",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Core policy for nickel intermediates and precursor supply",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess policy risk on Indonesian smelting and precursor projects"
+   ],
+   "level": "high"
+  }
+ },
+ "id-rkab": {
+  "chain": "Quota cuts → ore shortage and higher prices → smelter margins squeezed, integration upstream gains value",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Directly affects ore supply for smelters in Indonesia",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Lock in long-term ore supply and consider moving upstream into mines"
+   ],
+   "level": "high"
+  }
+ },
+ "id-royalty": {
+  "chain": "Higher royalties → costlier ore and intermediates → higher floor for battery-grade nickel",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Directly raises costs for Indonesian nickel projects",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Build progressive rates and a possible further rise into project models"
+   ],
+   "level": "high"
+  }
+ },
+ "id-dhe": {
+  "chain": "Export proceeds retained onshore → project cash locked up → higher financing costs",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Directly hits cash flow of Indonesian nickel projects",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Cost the retained funds and use tools such as deposit-backed loans"
+   ],
+   "level": "high"
+  }
+ },
+ "id-eu-cepa": {
+  "chain": "FTA cuts tariffs → Indonesian battery materials compete better in the EU → Indonesian plants can serve Europe",
+  "auto": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "storage": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "Indonesian nickel intermediates and precursors to the EU may benefit",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check battery-material rules of origin once the text is published"
+   ],
+   "level": "medium"
+  }
+ },
+ "id-solar-100gw": {
+  "chain": "State-driven village solar-plus-storage → large storage procurement → local content and financing decide Chinese participation",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Direct solar-plus-storage demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the presidential regulation and local-content rules",
+    "Build ties with state firms and the cooperative network"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "vn-auto-parts": {
+  "chain": "0% parts duty for local assembly → OEMs assemble in Vietnam → local parts supply develops",
+  "auto": {
+   "levelNote": "Sets parts costs for local assembly in Vietnam",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check volume thresholds and assess CKD assembly"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "vn-reg-fee": {
+  "chain": "Zero registration fee → EV price edge → rising EV demand in Vietnam",
+  "auto": {
+   "levelNote": "Directly lowers EV purchase costs",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "Imported and locally assembled Chinese models both qualify"
+   ],
+   "actions": [],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "vn-sct": {
+  "chain": "Excise relief ends → EV prices rise → demand growth may slow",
+  "auto": {
+   "levelNote": "Directly affects EV prices",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Leave pricing room for a possible rise in March 2027"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "vn-hanoi": {
+  "chain": "Curbs on fuel motorbikes → shift to e-two-wheelers → more small batteries and swapping",
+  "auto": {
+   "levelNote": "E-two-wheeler makers benefit directly",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "Indirect (swap cabinets)",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "vn-pdp8": {
+  "chain": "Plan raises storage targets → solar-plus-storage and standalone projects start → more storage imports and local assembly",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "The planning basis for Vietnam's storage market",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track standalone storage pricing and procurement",
+    "Build ties with EVN and developers"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "vn-bess-tariff": {
+  "chain": "Two-part tariff in place → standalone storage becomes bankable → more projects start",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Sets the economics of Vietnamese standalone storage",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Model returns under the two-part tariff and bid for developer tenders"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "vn-dppa": {
+  "chain": "DPPA and self-consumption open up → factories buy green power → C&I storage and low-carbon production grow",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Drives C&I solar-plus-storage",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "upstream": {
+   "levelNote": "Materials plants in Vietnam can buy green power",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "vn-epr": {
+  "chain": "Producers carry recycling duties → recycling costs enter prices → local recycling grows",
+  "auto": {
+   "levelNote": "Applies to vehicle batteries",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "storage": {
+   "levelNote": "Applies to storage batteries",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "Creates local recycling demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "vn-rare-earth": {
+  "chain": "Raw ore export ban → processing must happen in Vietnam → both investment opportunity and new competition",
+  "auto": {
+   "levelNote": "Indirect effect on motor magnets",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Affects rare earth feedstock sourcing",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Consider a separation JV in Vietnam"
+   ],
+   "level": "medium"
+  }
+ },
+ "vn-isf": {
+  "chain": "Global minimum tax erodes tax holidays → Vietnam shifts to cash support → large high-tech projects benefit",
+  "auto": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "storage": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "Large materials projects may consider applying",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  }
+ },
+ "th-ev35": {
+  "chain": "Subsidies for local production → Chinese carmakers build in Thailand → Thailand becomes an ASEAN EV production and export hub",
+  "auto": {
+   "levelNote": "Sets EV subsidies and import room in Thailand",
+   "segments": [],
+   "compliance": [
+    "Local output must be 2x imports in 2026 and 3x in 2027"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Use the 1.5x export credit when planning Thai plant exports"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "th-cells": {
+  "chain": "Imported-cell allowance shrinks and expires → carmakers must buy Thai cells → Chinese battery makers build in Thailand",
+  "auto": {
+   "levelNote": "Affects whether vehicles qualify for incentives",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Submit a local cell sourcing plan and lock in Thai suppliers"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "Thai cell capacity can also serve storage",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "Thai cell plants pull materials demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  }
+ },
+ "th-excise": {
+  "chain": "Excise tied to local value → imports cost more, deeply localised models benefit → battery and electronics localisation speeds up",
+  "auto": {
+   "levelNote": "Sets excise on vehicles sold in Thailand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the rate schedule and assess localising critical electronics"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "th-boi": {
+  "chain": "BOI incentives attract investment → Chinese battery and car firms cluster in Thailand → Thailand becomes ASEAN's battery hub",
+  "auto": {
+   "levelNote": "Vehicle and component projects also qualify",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "Storage battery projects are counted separately by BOI",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "upstream": {
+   "levelNote": "Materials projects may apply",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  }
+ },
+ "th-acfta": {
+  "chain": "Zero tariffs let Chinese EVs in fast → Thailand uses obligations and excise to push localisation → Thai plants serve ASEAN",
+  "auto": {
+   "levelNote": "The tariff basis for Chinese EVs entering Thailand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "Storage products can use preferential rates",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "th-pdp": {
+  "chain": "PDP raises storage targets → solar-plus-storage and grid tenders → more demand for Thai storage cells and systems",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Sets the size of Thailand's storage market",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track PDP approval and storage procurement"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "th-dppa": {
+  "chain": "Direct green power opens → export plants cut footprints → meet EU and other carbon rules",
+  "auto": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "storage": {
+   "levelNote": "Supports C&I solar-plus-storage",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
  }
 };

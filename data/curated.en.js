@@ -16,7 +16,11 @@ window.CURATED_EN = {
   "transport": "Transport & charging",
   "carbon": "Carbon pricing & trade",
   "digital": "Cybersecurity & AI",
-  "uk": "United Kingdom"
+  "uk": "United Kingdom",
+  "in": "India",
+  "id": "Indonesia",
+  "vn": "Vietnam",
+  "th": "Thailand"
  },
  "batteries": {
   "name": "Batteries and Waste Batteries Regulation",
@@ -3153,6 +3157,1430 @@ window.CURATED_EN = {
    "ref": "LDES cap and floor (Ofgem)",
    "statusNote": "Decided October 2024; Technical Decision Document 11 Mar 2025; first window opened spring 2025; project assessment results to be verified",
    "basis": "Decision of DESNZ, delivered by Ofgem"
+  }
+ },
+ "in-pli-acc": {
+  "name": "India PLI scheme for Advanced Chemistry Cell (ACC) batteries",
+  "short": "India PLI-ACC",
+  "tags": [
+   "Cell manufacturing",
+   "Production incentive",
+   "Domestic value addition"
+  ],
+  "summary": "India's ₹18,100 crore cell incentive, approved in May 2021, targets 50 GWh of advanced chemistry cell capacity. Incentives are paid per kWh at the rate each firm bid, scaled by domestic value addition on actual sales; firms must reach 25% value addition (at mother-unit level) within 2 years of the appointed date and 60% within 5 years. 40 GWh has been awarded to four firms (Ola 20 GWh, two Reliance entities 15 GWh, ACC Energy Storage 5 GWh). A July 2026 written reply to Parliament says no firm has yet claimed any incentive, with ₹5,180 crore invested; late commissioning is penalised against the performance security.",
+  "impact": [
+   "The 25% → 60% value-addition thresholds push cell materials and equipment to be sourced or made in India over time",
+   "Awardees are well behind schedule, so India will still rely on imported cells for some years, leaving an export window for Chinese cells",
+   "The 10 GWh awarded in round 2 runs on a seven-year clock from 1 July 2025"
+  ],
+  "bi": {
+   "levelNote": "Targets cell manufacturing directly and sets who gets support for Indian cell capacity",
+   "segments": [
+    "Cell manufacturing",
+    "Equipment",
+    "Technology licensing"
+   ],
+   "compliance": [],
+   "access": [
+    "Chinese cell makers can hardly be beneficiaries directly but can join Indian projects through technology licensing, equipment and materials"
+   ],
+   "support": [],
+   "actions": [
+    "Assess technology, equipment and materials deals with Indian awardees",
+    "Track awardees' commissioning and value-addition audits"
+   ]
+  },
+  "milestones": [
+   "Cabinet approves the PLI-ACC scheme (₹18,100 crore, 50 GWh)",
+   "Round 2 (10 GWh) appointed date; seven-year scheme period starts",
+   "Parliament reply: no incentive claimed yet, ₹5,180 crore invested",
+   "Five-year performance period ends for round-1 awardees"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "Cabinet approves the PLI-ACC scheme (₹18,100 crore, 50 GWh)",
+    "Round 2 (10 GWh) appointed date; seven-year scheme period starts",
+    "Parliament reply: no incentive claimed yet, ₹5,180 crore invested"
+   ],
+   "outlook": "40 GWh awarded; no incentive claimed as of July 2026"
+  },
+  "act": {
+   "ref": "PLI scheme for ACC battery storage (Ministry of Heavy Industries)",
+   "statusNote": "40 GWh awarded; no incentive claimed as of July 2026",
+   "basis": "Approved by the Union Cabinet in May 2021, outlay ₹18,100 crore"
+  }
+ },
+ "in-pm-edrive": {
+  "name": "India PM E-DRIVE EV subsidy scheme (with phased manufacturing)",
+  "short": "India PM E-DRIVE",
+  "tags": [
+   "Purchase subsidy",
+   "E-buses",
+   "E-trucks",
+   "Phased manufacturing"
+  ],
+  "summary": "PM E-DRIVE is India's current EV demand subsidy, notified on 29 September 2024 with ₹10,900 crore for e-2Ws, e-3Ws, e-buses, e-trucks, e-ambulances and charging. Subsidised models must be certified under the Phased Manufacturing Programme (PMP) by MHI testing agencies, meaning key parts such as batteries, motors and controllers must be made in India on a set timeline. In August 2025 the scheme was extended to 31 March 2028, mainly for e-trucks, e-buses and testing equipment; subsidies for e-2Ws and e-3Ws still ended on 31 March 2026. The scheme closes early if funds run out.",
+  "impact": [
+   "Models using imported vehicles or packs get no subsidy, so PMP works as a localisation rule attached to subsidies",
+   "E-buses (14,028 units, ₹4,391 crore) and e-trucks are the main subsidy lines left for 2026–2028",
+   "Localisation rules for e-buses and e-trucks reportedly tightened from September 2026 (including traction motors) (to be verified)"
+  ],
+  "bi": {
+   "levelNote": "Packs must be assembled locally for vehicles to qualify",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Exporting cells to Indian OEMs still works; exporting complete packs rarely meets PMP"
+   ],
+   "support": [],
+   "actions": [
+    "Partner with Indian OEMs or pack makers to assemble packs in India"
+   ]
+  },
+  "milestones": [
+   "PM E-DRIVE notified (₹10,900 crore)",
+   "E-2W and e-3W subsidies end",
+   "Scheme ends (e-trucks, e-buses, testing agencies)"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "PM E-DRIVE notified (₹10,900 crore)",
+    "E-2W and e-3W subsidies end"
+   ],
+   "outlook": "Extended to 31 Mar 2028; e-2W and e-3W subsidies ended 31 Mar 2026"
+  },
+  "act": {
+   "ref": "PM E-DRIVE scheme (Ministry of Heavy Industries)",
+   "statusNote": "Extended to 31 Mar 2028; e-2W and e-3W subsidies ended 31 Mar 2026",
+   "basis": "Notified 29 Sep 2024, outlay ₹10,900 crore, fund-limited"
+  }
+ },
+ "in-spmepci": {
+  "name": "India SPMEPCI: lower import duty in exchange for EV car investment",
+  "short": "India SPMEPCI",
+  "tags": [
+   "Import duty",
+   "Investment commitment",
+   "Domestic value addition",
+   "Electric cars"
+  ],
+  "summary": "Approved firms that commit at least ₹4,150 crore (about USD 500 million) within three years to an Indian electric car plant may import up to 8,000 electric cars a year with a CIF value of at least USD 35,000 at 15% duty (normally 70–110%) for five years; total duty forgone is capped at the lower of ₹6,484 crore and the investment made. Domestic value addition must reach 25% within three years and 50% within five, backed by bank guarantees. A July 2026 parliamentary reply says no applications have been received; officials have said the scheme may be revised after the India–EU trade agreement.",
+  "impact": [
+   "A classic investment-for-access deal: low-duty imports are only a bridge to local production",
+   "Chinese carmakers would still need foreign-investment approval (see Press Note 3), which makes participation hard in practice",
+   "The USD 35,000 CIF floor targets premium models"
+  ],
+  "bi": {
+   "levelNote": "Indirect: plants under the scheme would need local batteries",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "MHI notifies the SPMEPCI guidelines",
+   "Application window originally due to close (may reopen) (to be verified)",
+   "Parliament reply: no applications received"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "MHI notifies the SPMEPCI guidelines",
+    "Application window originally due to close (may reopen) (to be verified)",
+    "Parliament reply: no applications received"
+   ],
+   "outlook": "No applications received, per a 24 Jul 2026 parliamentary reply"
+  },
+  "act": {
+   "ref": "SPMEPCI guidelines (MHI, June 2025)",
+   "statusNote": "No applications received, per a 24 Jul 2026 parliamentary reply",
+   "basis": "Scheme approved by the Cabinet in March 2024 to promote electric passenger car manufacturing"
+  }
+ },
+ "in-bess-vgf": {
+  "name": "India VGF scheme for grid-scale storage (92 GWh, 40% domestic content)",
+  "short": "India storage VGF",
+  "tags": [
+   "Energy storage",
+   "BESS",
+   "Domestic content",
+   "Tendering"
+  ],
+  "summary": "On 4 November 2026 India's Cabinet approved a ₹14,500 crore viability gap funding scheme for 92 GWh of new storage: 30 GWh of BESS, 60 GWh of pumped hydro and 2 GWh of other technologies, with total investment of about ₹97,600 crore, towards the 411 GWh of grid storage needed by 2031-32. Capacity is allocated through tariff-based bidding and distribution companies are eligible. Funded BESS projects must meet a minimum 40% domestic content requirement to build local manufacturing and cut import dependence.",
+  "impact": [
+   "The 30 GWh of funded BESS is one of India's largest storage demand pools for the coming years",
+   "40% domestic content means integration, packs and some cells must be made in India; fully imported systems will struggle to win",
+   "An earlier VGF round reportedly required 20% domestic content; the new scheme raises the bar"
+  ],
+  "bi": {
+   "levelNote": "Cells may need partial localisation to reach 40%",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Model the cell/pack/system localisation mix needed for 40%"
+   ]
+  },
+  "milestones": [
+   "Cabinet approves ₹14,500 crore storage VGF (92 GWh)",
+   "Funding period ends (end of FY2030-31)"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "Cabinet approves ₹14,500 crore storage VGF (92 GWh)"
+   ],
+   "outlook": "BESS projects must meet a minimum 40% domestic content requirement"
+  },
+  "act": {
+   "ref": "VGF scheme for grid-scale energy storage (Ministry of Power)",
+   "statusNote": "BESS projects must meet a minimum 40% domestic content requirement",
+   "basis": "Approved by the Cabinet on 4 Nov 2026; ₹14,500 crore for FY2026-27 to FY2030-31"
+  }
+ },
+ "in-pn3": {
+  "name": "India's approval rule for investment from land-border countries incl. China (Press Note 3)",
+  "short": "India Press Note 3",
+  "tags": [
+   "FDI screening",
+   "Chinese investment",
+   "Prior approval"
+  ],
+  "summary": "Since April 2020, investment from countries sharing a land border with India (China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar, Afghanistan), or whose beneficial owner is there, needs prior government approval in every sector and at any size, with long and uncertain reviews. On 10 March 2026 the Cabinet eased this: non-controlling beneficial ownership of up to 10% from these countries may use the automatic route, and proposals in certain manufacturing sectors are to be decided within 60 days (implemented by DPIIT Press Note 2, 2026 series). Entities registered in China or Hong Kong still need prior approval.",
+  "impact": [
+   "Chinese plants, joint ventures and capital increases in India still need case-by-case approval, the first hurdle to entering India",
+   "Global funds with up to 10% non-controlling Chinese ownership can use the automatic route",
+   "The manufacturing sectors covered by the faster track follow the DPIIT notice (whether batteries are included is to be verified)"
+  ],
+  "bi": {
+   "levelNote": "Plants or JVs in India need approval first",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Enter via licensing or minority stakes to reduce approval risk"
+   ]
+  },
+  "milestones": [
+   "Press Note 3 (2020) issued",
+   "Cabinet eases: ≤10% non-controlling beneficial ownership via automatic route",
+   "DPIIT issues Press Note 2 (2026 series)"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "Press Note 3 (2020) issued",
+    "Cabinet eases: ≤10% non-controlling beneficial ownership via automatic route",
+    "DPIIT issues Press Note 2 (2026 series)"
+   ],
+   "outlook": "Eased by the Cabinet on 10 Mar 2026; investment by Chinese entities still needs prior approval"
+  },
+  "act": {
+   "ref": "Press Note 3 (2020) and Press Note 2 (2026 series)",
+   "statusNote": "Eased by the Cabinet on 10 Mar 2026; investment by Chinese entities still needs prior approval",
+   "basis": "Para 3.1.1 of India's Consolidated FDI Policy"
+  }
+ },
+ "in-customs": {
+  "name": "India import duties on batteries and EVs (Budget 2026-27)",
+  "short": "India battery import duties",
+  "tags": [
+   "Import duty",
+   "Capital goods",
+   "Cells"
+  ],
+  "summary": "India uses tariffs to favour local manufacturing: capital goods for making lithium-ion cells are exempt from basic customs duty, and the Budget 2026-27 (1 February 2026) extended this exemption from EV batteries to machinery for storage cells, while removing duty on some critical-mineral processing equipment. Concessional duties on lithium-ion cells and parts used in domestic EV manufacture are reported to run until 31 March 2028 (to be verified). Duties on imported complete vehicles remain high (generally 70–110%).",
+  "impact": [
+   "Building cell plants in India with imported equipment gets cheaper, helping Chinese equipment and technology suppliers",
+   "Finished batteries and vehicles still face high duties"
+  ],
+  "bi": {
+   "levelNote": "Equipment exemption helps local plants; finished imports still face duty",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Offer equipment and turnkey lines to Indian cell projects"
+   ]
+  },
+  "milestones": [
+   "Budget 2026-27 announces customs changes",
+   "Concessional duty on EV Li-ion cells reportedly expires (to be verified)"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "Budget 2026-27 announces customs changes"
+   ],
+   "outlook": "Duty exemption on Li-ion cell machinery extended to storage cells"
+  },
+  "act": {
+   "ref": "Union Budget 2026-27 customs changes",
+   "statusNote": "Duty exemption on Li-ion cell machinery extended to storage cells",
+   "basis": "Customs Tariff Act and Finance Ministry notifications"
+  }
+ },
+ "in-bwmr": {
+  "name": "India Battery Waste Management Rules (EPR and recycled content)",
+  "short": "India battery EPR rules",
+  "tags": [
+   "EPR",
+   "Recycling",
+   "Recycled content",
+   "Importer obligations"
+  ],
+  "summary": "India's Battery Waste Management Rules (August 2022) cover portable, EV, industrial and automotive batteries. Producers, including importers, must register on the CPCB EPR portal and meet annual targets for collecting, recycling or refurbishing waste batteries, with only certificates from registered recyclers recognised; missed targets incur environmental compensation. The rules also set minimum domestically recovered content in new batteries, rising for EV batteries from 5% in FY2027-28 to 20% in FY2030-31. A 2025 amendment requires a barcode or QR code showing the EPR registration number on batteries or equipment.",
+  "impact": [
+   "Firms exporting batteries or battery-containing products to India carry EPR duties through their importer",
+   "Recycled content must come from domestic recovery, so from FY2027-28 firms must recycle in India or buy Indian recycled material"
+  ],
+  "bi": {
+   "levelNote": "Imported batteries need EPR registration and recycled content",
+   "segments": [],
+   "compliance": [
+    "Register on the EPR portal and meet annual targets",
+    "From FY2027-28, 5% domestic recycled content in EV batteries"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Sign certificate supply deals with registered Indian recyclers"
+   ]
+  },
+  "milestones": [
+   "Battery Waste Management Rules, 2022 published",
+   "Minimum 5% domestic recycled content for EV batteries applies (FY2027-28)",
+   "EV battery recycled content rises to 20% (FY2030-31)"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "Battery Waste Management Rules, 2022 published"
+   ],
+   "outlook": "2025 amendment requires a code showing the EPR registration number"
+  },
+  "act": {
+   "ref": "Battery Waste Management Rules, 2022 (as amended)",
+   "statusNote": "2025 amendment requires a code showing the EPR registration number",
+   "basis": "Made by MoEFCC under the Environment (Protection) Act, 1986"
+  }
+ },
+ "in-ais156": {
+  "name": "India EV traction battery safety standards (AIS-156 / AIS-038 Rev 2)",
+  "short": "India AIS-156",
+  "tags": [
+   "Battery safety",
+   "Type approval",
+   "Thermal propagation"
+  ],
+  "summary": "After e-scooter fires in 2022, India's road transport ministry amended EV traction battery standards AIS-156 (L-category two/three-wheelers) and AIS-038 Rev 2 (M and N category vehicles), adding requirements on cells, battery management systems, pack design, on-board chargers and thermal propagation, plus traceability. The amendments became mandatory in two phases, on 1 December 2022 and 31 March 2023, with vehicles certified by testing agencies such as ARAI and ICAT.",
+  "impact": [
+   "Packs and cells exported to India must support OEM certification at ARAI/ICAT",
+   "Thermal-propagation and BMS requirements are close to UN R100, so some tests can be reused"
+  ],
+  "bi": {
+   "levelNote": "Traction batteries must meet Indian certification",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Prepare AIS-156/038 test reports and traceability data"
+   ]
+  },
+  "milestones": [
+   "Phase 1 of AIS-156 / AIS-038 Rev 2 amendments applies",
+   "Phase 2 applies"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "Phase 1 of AIS-156 / AIS-038 Rev 2 amendments applies",
+    "Phase 2 applies"
+   ],
+   "outlook": "Mandatory in two phases from 1 Dec 2022 and 31 Mar 2023"
+  },
+  "act": {
+   "ref": "AIS-156 / AIS-038 Rev 2 (MoRTH)",
+   "statusNote": "Mandatory in two phases from 1 Dec 2022 and 31 Mar 2023",
+   "basis": "Automotive Industry Standards under the Central Motor Vehicles Rules"
+  }
+ },
+ "in-repm": {
+  "name": "India rare earth permanent magnet manufacturing scheme",
+  "short": "India REPM scheme",
+  "tags": [
+   "Rare earth magnets",
+   "Critical minerals",
+   "Supply security"
+  ],
+  "summary": "To cut reliance on Chinese magnets, India's Cabinet approved a ₹7,280 crore scheme on 26 November 2025 for 6,000 tonnes a year of integrated capacity (from oxides to finished magnets), awarded to up to five firms through global bidding, with ₹750 crore of capital subsidy and ₹6,450 crore of sales-linked incentives over seven years (two to build, five of incentives). MHI issued the RFP on 20 March 2026 and extended the bid deadline several times to August 2026; awards have not yet been published.",
+  "impact": [
+   "Indian motor and EV supply chains will gradually add local magnets and import less from China",
+   "Awardees may need foreign separation and processing technology, constrained by Chinese export controls"
+  ],
+  "bi": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Cabinet approves ₹7,280 crore REPM scheme",
+   "MHI issues global RFP"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "Cabinet approves ₹7,280 crore REPM scheme",
+    "MHI issues global RFP"
+   ],
+   "outlook": "Global RFP issued March 2026, bid deadline extended several times; awards not yet published"
+  },
+  "act": {
+   "ref": "Scheme to promote rare earth permanent magnet manufacturing (MHI)",
+   "statusNote": "Global RFP issued March 2026, bid deadline extended several times; awards not yet published",
+   "basis": "Approved by the Cabinet on 26 Nov 2025; ₹7,280 crore"
+  }
+ },
+ "in-pli-auto": {
+  "name": "India PLI scheme for automobiles and auto components (PLI-Auto)",
+  "short": "India PLI-Auto",
+  "tags": [
+   "Advanced automotive technology",
+   "Production incentive",
+   "50% value addition"
+  ],
+  "summary": "India's ₹25,938 crore production incentive for automobiles and components, approved on 23 September 2021, covers 'advanced automotive technology' products including EVs and EV components, paying on incremental sales provided products reach at least 50% domestic value addition. A July 2026 parliamentary reply says that by 31 March 2026 the scheme had drawn ₹44,326 crore of investment and paid ₹2,386 crore across 225 manufacturing units.",
+  "impact": [
+   "The 50% value-addition threshold keeps key EV parts production in India",
+   "Together with PM E-DRIVE's PMP, it is one of India's two main EV localisation tools"
+  ],
+  "bi": {
+   "levelNote": "Packs and similar parts can be eligible products",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Cabinet approves PLI-Auto (₹25,938 crore)",
+   "Parliament reply: ₹44,326 crore invested, ₹2,386 crore paid"
+  ],
+  "tracking": {
+   "source": "PIB / Government of India",
+   "items": [
+    "Cabinet approves PLI-Auto (₹25,938 crore)",
+    "Parliament reply: ₹44,326 crore invested, ₹2,386 crore paid"
+   ],
+   "outlook": "₹2,386 crore disbursed by 31 Mar 2026"
+  },
+  "act": {
+   "ref": "PLI scheme for automobiles and auto components (PLI-Auto)",
+   "statusNote": "₹2,386 crore disbursed by 31 Mar 2026",
+   "basis": "Approved 23 Sep 2021; ₹25,938 crore"
+  }
+ },
+ "id-tkdn-ev": {
+  "name": "Indonesia local content (TKDN) rules for EVs",
+  "short": "Indonesia EV TKDN",
+  "tags": [
+   "Local content",
+   "TKDN",
+   "EVs",
+   "Batteries"
+  ],
+  "summary": "Indonesia requires EV and EV component makers to prioritise local content and sets minimum local content (TKDN): for four-wheel and larger battery EVs 40% in 2022–2026, 60% in 2027–2029 and 80% from 2030; for two- and three-wheelers 40% until 2026, 60% in 2027–2029 and 80% from 2030. Meeting the TKDN threshold is a precondition for VAT and luxury-sales-tax incentives. Batteries weigh heavily in vehicle local content, so Indonesian-made batteries are the main way carmakers raise TKDN.",
+  "impact": [
+   "With the threshold rising to 60% in 2027, assembly alone will not suffice; batteries and drive units must be localised",
+   "Indonesia's nickel and battery projects make local battery production the core route to TKDN"
+  ],
+  "bi": {
+   "levelNote": "Batteries are key to vehicle TKDN",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Imported packs lower vehicle TKDN and make 60% hard after 2027"
+   ],
+   "support": [
+    "Local cell and pack production can win long-term OEM orders"
+   ],
+   "actions": [
+    "Time a pack or cell plant in Indonesia before 2027"
+   ]
+  },
+  "milestones": [
+   "Presidential Regulation 79/2023 revises the TKDN timeline",
+   "Minimum TKDN for four-wheel EVs rises to 60%",
+   "Minimum TKDN rises to 80%"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [
+    "Presidential Regulation 79/2023 revises the TKDN timeline"
+   ],
+   "outlook": "Four-wheel EVs need 60% local content from 2027 and 80% from 2030"
+  },
+  "act": {
+   "ref": "Presidential Regulation 55/2019 as amended by 79/2023",
+   "statusNote": "Four-wheel EVs need 60% local content from 2027 and 80% from 2030",
+   "basis": "Presidential regulation on accelerating battery electric vehicles"
+  }
+ },
+ "id-cbu": {
+  "name": "Indonesia CBU EV import incentive and 1:1 local production commitment",
+  "short": "Indonesia 1:1 CBU commitment",
+  "tags": [
+   "CBU imports",
+   "Production commitment",
+   "Bank guarantee"
+  ],
+  "summary": "Under Article 19A of Presidential Regulation 79/2023, firms committing to build EVs in Indonesia could import CBUs free of import duty and luxury sales tax during a transition, provided they committed to produce a set volume within a set time at the required TKDN and posted a guarantee equal to the incentive; shortfalls require repaying incentives in proportion. The incentive ended on 31 December 2025, and the six beneficiaries (including BYD, Geely and VinFast) must build in Indonesia, between 1 January 2026 and 31 December 2027, the same number of EVs they imported. From 2026 imported CBUs pay normal duties and taxes.",
+  "impact": [
+   "Chinese brands that used the incentive must build matching volumes by end-2027 or lose their guarantees",
+   "Newcomers can no longer test the market with duty-free CBUs"
+  ],
+  "bi": {
+   "levelNote": "Local production pulls local battery supply",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "CBU EV import incentive ends",
+   "Deadline to fulfil the 1:1 local production commitment"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [
+    "CBU EV import incentive ends"
+   ],
+   "outlook": "CBU import incentives ended 31 Dec 2025; 2026–2027 production must match imports 1:1"
+  },
+  "act": {
+   "ref": "Art. 19A of Presidential Regulation 79/2023 and investment ministry rules",
+   "statusNote": "CBU import incentives ended 31 Dec 2025; 2026–2027 production must match imports 1:1",
+   "basis": "CBU import incentives conditional on a local production commitment and guarantee"
+  }
+ },
+ "id-ev-tax": {
+  "name": "Indonesia EV VAT incentive (linked to local content)",
+  "short": "Indonesia EV VAT incentive",
+  "tags": [
+   "VAT",
+   "TKDN",
+   "Nickel-based batteries"
+  ],
+  "summary": "Indonesia previously covered part of the VAT (PPN DTP) on locally made battery EVs with at least 40% TKDN; the 2025 incentive has lapsed. The government plans a new package with VAT relief of 40–100% depending on local content, the top tier reserved for BEVs using nickel-based batteries, excluding hybrids, with a 100,000-unit quota. It was due in mid-2026 but has been delayed repeatedly; the implementing regulation was reportedly not issued as of October 2026, to be verified.",
+  "impact": [
+   "The new package ties tax relief to nickel-based batteries, disadvantaging LFP models",
+   "Uncertain timing weighs on EV pricing and sales in Indonesia"
+  ],
+  "bi": {
+   "levelNote": "Nickel-based batteries may get the top tier, shaping chemistry choices",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the regulation and compare LFP and NMC economics in Indonesia"
+   ]
+  },
+  "milestones": [
+   "2025 EV VAT incentive expires"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [
+    "2025 EV VAT incentive expires"
+   ],
+   "outlook": "The 2025 incentive lapsed; the 2026 package was delayed repeatedly and not issued as of October 2026"
+  },
+  "act": {
+   "ref": "Finance ministry regulation (government-borne VAT, PPN DTP)",
+   "statusNote": "The 2025 incentive lapsed; the 2026 package was delayed repeatedly and not issued as of October 2026",
+   "basis": "EV VAT incentive linked to TKDN"
+  }
+ },
+ "id-nickel-ban": {
+  "name": "Indonesia nickel ore export ban (downstreaming policy)",
+  "short": "Indonesia nickel ore ban",
+  "tags": [
+   "Nickel",
+   "Export ban",
+   "Downstreaming",
+   "Smelting"
+  ],
+  "summary": "Indonesia has banned nickel ore exports since 1 January 2020, requiring ore to be smelted domestically before export, the core of its 'downstreaming' policy. The ban drew large Chinese investment into nickel pig iron, matte and HPAL projects in Sulawesi and North Maluku, making Indonesia the world's largest nickel supplier and a hub for battery-grade intermediates. The government has extended the approach to other minerals such as bauxite.",
+  "impact": [
+   "Nickel can only be processed in Indonesia, so Chinese battery-materials firms must smelt there",
+   "Indonesian policy moves on quotas, royalties and export proceeds directly move global nickel prices"
+  ],
+  "bi": {
+   "levelNote": "NMC raw material costs depend on Indonesian policy",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Nickel ore export ban takes effect"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [
+    "Nickel ore export ban takes effect"
+   ],
+   "outlook": "Nickel ore exports banned since 1 Jan 2020, still in force"
+  },
+  "act": {
+   "ref": "ESDM Regulation 11/2019; Mineral and Coal Mining Law 3/2020",
+   "statusNote": "Nickel ore exports banned since 1 Jan 2020, still in force",
+   "basis": "Raw ore export ban and domestic processing obligation"
+  }
+ },
+ "id-rkab": {
+  "name": "Indonesia tightens nickel mining quotas (RKAB)",
+  "short": "Indonesia nickel RKAB",
+  "tags": [
+   "Nickel",
+   "Mining quota",
+   "Supply tightening"
+  ],
+  "summary": "Indonesia controls annual mine output through RKAB approvals. For 2026 the government set nickel ore quotas at about 260–270 million wet tonnes, down roughly 30% from 379 million in 2025, switched RKAB from three-year to annual approvals and revised the HPM ore benchmark price formula. Quotas fall short of smelter demand, so some smelters have cut runs and imported Philippine ore. Quotas were reportedly raised in the second half of 2026 and are to be cut further in 2027 (to be verified).",
+  "impact": [
+   "Tighter ore supply raises feedstock costs for smelters in Indonesia",
+   "Annual approvals make feedstock security for projects less certain"
+  ],
+  "bi": {
+   "levelNote": "Indirect effect on NMC material costs",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "2026 RKAB quotas (about 260–270 Mwmt) apply; approvals become annual"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [
+    "2026 RKAB quotas (about 260–270 Mwmt) apply; approvals become annual"
+   ],
+   "outlook": "2026 nickel ore quotas cut sharply; approvals now annual"
+  },
+  "act": {
+   "ref": "Mining work plan and budget (RKAB) approvals",
+   "statusNote": "2026 nickel ore quotas cut sharply; approvals now annual",
+   "basis": "ESDM approval of annual mine output"
+  }
+ },
+ "id-royalty": {
+  "name": "Indonesia nickel royalty increase (progressive rates)",
+  "short": "Indonesia nickel royalty",
+  "tags": [
+   "Nickel",
+   "Royalty",
+   "Fiscal"
+  ],
+  "summary": "Government Regulation 19/2025, effective 26 April 2025, replaced the flat 10% nickel ore royalty with a progressive rate of about 14–19% linked to the reference price (HMA), with higher rates for ferronickel, matte and other processed products as well. In May 2026 the government consulted on an amendment adding a sixth tier and raising rates by 1–2 points in some price bands; it has not been finalised.",
+  "impact": [
+   "Higher ore and intermediate costs squeeze Indonesian smelter margins",
+   "Price-linked royalties make project returns more sensitive to nickel prices"
+  ],
+  "bi": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "GR 19/2025 takes effect (nickel ore 14–19%)",
+   "Public consultation on amendment (six tiers proposed)"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [
+    "GR 19/2025 takes effect (nickel ore 14–19%)",
+    "Public consultation on amendment (six tiers proposed)"
+   ],
+   "outlook": "Nickel ore royalty became progressive 14–19% from 26 Apr 2025; a further rise consulted in May 2026"
+  },
+  "act": {
+   "ref": "Government Regulation 19/2025",
+   "statusNote": "Nickel ore royalty became progressive 14–19% from 26 Apr 2025; a further rise consulted in May 2026",
+   "basis": "Non-tax state revenue (royalty) rates on minerals"
+  }
+ },
+ "id-dhe": {
+  "name": "Indonesia 100% onshore retention of natural-resource export proceeds",
+  "short": "Indonesia export proceeds rule",
+  "tags": [
+   "FX controls",
+   "Export proceeds",
+   "Nickel products"
+  ],
+  "summary": "Government Regulation 8/2025 requires exporters of minerals (including processed nickel), plantation, forestry and fishery products to keep 100% of export FX proceeds in Indonesian accounts for at least 12 months from 1 March 2025 (previously 30% for three months). It was amended twice in 2026: GR 2/2026 limited placement to state-owned banks and capped rupiah conversion, and GR 21/2026, applying from 1 June 2026, gives a 30%, three-month carve-out for exports to markets under qualifying bilateral trade arrangements.",
+  "impact": [
+   "Most export revenue of Indonesian nickel and materials projects is locked up for a year, straining working capital",
+   "Project financing and dividend plans need redesign"
+  ],
+  "bi": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "100% retention for 12 months applies",
+   "GR 21/2026 applies (30% carve-out for qualifying markets)"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [
+    "100% retention for 12 months applies",
+    "GR 21/2026 applies (30% carve-out for qualifying markets)"
+   ],
+   "outlook": "100% of export proceeds retained onshore for 12 months from 1 Mar 2025; amended again in 2026"
+  },
+  "act": {
+   "ref": "Government Regulations 8/2025 and 21/2026",
+   "statusNote": "100% of export proceeds retained onshore for 12 months from 1 Mar 2025; amended again in 2026",
+   "basis": "Retention of foreign exchange from natural-resource exports"
+  }
+ },
+ "id-eu-cepa": {
+  "name": "Indonesia–EU CEPA",
+  "short": "Indonesia–EU CEPA",
+  "tags": [
+   "FTA",
+   "Rules of origin",
+   "Nickel",
+   "EVs"
+  ],
+  "summary": "Indonesia and the EU concluded CEPA negotiations in 2025. The agreement cuts most tariffs on both sides and covers raw-material trade and investment. For the EU, access to Indonesian nickel and other critical raw materials is a key aim; for investors in Indonesia, battery materials, batteries and EVs that meet the rules of origin could enter the EU at preferential tariffs. Indonesian officials target signature in Q4 2026 and entry into force on 1 January 2027 (signature status to be verified).",
+  "impact": [
+   "Battery materials and batteries made in Indonesia that meet the rules of origin may enter the EU at preferential rates",
+   "How rules of origin treat Chinese inputs will decide the real benefit"
+  ],
+  "bi": {
+   "levelNote": "May improve tariff terms for Indonesian-made batteries to the EU",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Target entry into force (to be verified)"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [],
+   "outlook": "Talks concluded in 2025; signature targeted for Q4 2026 and entry into force for 1 Jan 2027, to be verified"
+  },
+  "act": {
+   "ref": "Indonesia–EU Comprehensive Economic Partnership Agreement (IEU-CEPA)",
+   "statusNote": "Talks concluded in 2025; signature targeted for Q4 2026 and entry into force for 1 Jan 2027, to be verified",
+   "basis": "Bilateral free trade agreement"
+  }
+ },
+ "id-solar-100gw": {
+  "name": "Indonesia 100 GW solar programme (incl. village solar-plus-storage)",
+  "short": "Indonesia 100 GW solar",
+  "tags": [
+   "Solar",
+   "Storage",
+   "Village cooperatives",
+   "Grid"
+  ],
+  "summary": "Indonesia plans about 100 GW of solar by around 2029: roughly 80 GW of distributed village solar with battery storage (run by Merah Putih cooperatives, reportedly with about 320 GWh of batteries) and about 20 GW of utility-scale solar. On 10 December 2026 the energy ministry said the minister had signed the draft presidential regulation, pending the President's signature. Rules for standalone storage remain incomplete.",
+  "impact": [
+   "If implemented, it would be one of Southeast Asia's largest solar-plus-storage demand pools",
+   "Funding, local-content rules and procurement methods remain unclear"
+  ],
+  "bi": {
+   "levelNote": "Large potential storage-cell demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Energy minister signs draft regulation for the 100 GW programme"
+  ],
+  "tracking": {
+   "source": "Government of Indonesia (JDIH / ESDM)",
+   "items": [
+    "Energy minister signs draft regulation for the 100 GW programme"
+   ],
+   "outlook": "Energy minister signed the draft on 10 Dec 2026; awaiting presidential sign-off"
+  },
+  "act": {
+   "ref": "Draft presidential regulation on the 100 GW solar programme",
+   "statusNote": "Energy minister signed the draft on 10 Dec 2026; awaiting presidential sign-off",
+   "basis": "Government village solar-plus-storage programme"
+  }
+ },
+ "vn-auto-parts": {
+  "name": "Vietnam 0% import duty on auto parts for local production",
+  "short": "Vietnam auto parts 0% duty",
+  "tags": [
+   "Import duty",
+   "Local assembly",
+   "Parts"
+  ],
+  "summary": "Vietnam grants 0% import duty (heading 98.49) on parts not yet made domestically to firms that produce or assemble cars in Vietnam, subject to minimum output and other conditions, until 31 December 2027. The finance ministry has drafted an amendment to extend this to 2032, not yet adopted. With high duties on complete vehicles, Vietnam uses parts duty relief to encourage local CKD assembly.",
+  "impact": [
+   "Assembling EVs in Vietnam lowers parts import costs if volume thresholds are met",
+   "Whether the programme is extended beyond 2027 affects long-term costs of local assembly"
+  ],
+  "bi": {
+   "levelNote": "Affects duties on packs imported as parts",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "0% auto parts duty programme expires (extension to 2032 proposed)"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [],
+   "outlook": "0% duty on parts for local carmakers meeting volume conditions, until 31 Dec 2027"
+  },
+  "act": {
+   "ref": "Decree 26/2023/ND-CP (auto parts preferential duty)",
+   "statusNote": "0% duty on parts for local carmakers meeting volume conditions, until 31 Dec 2027",
+   "basis": "Import tariff schedule and 0% duty programme for auto parts"
+  }
+ },
+ "vn-reg-fee": {
+  "name": "Vietnam registration fee exemption for battery EVs",
+  "short": "Vietnam EV registration fee",
+  "tags": [
+   "Registration fee",
+   "Purchase incentive",
+   "BEVs"
+  ],
+  "summary": "Vietnam waives the first-time registration fee for battery EVs (ICE cars generally pay 10–12% of the price). Decree 51/2025 kept the 0% rate until 28 February 2027; Decree 202/2026, issued on 8 June 2026 and effective 1 March 2027, continues 0% until 31 December 2030. The relief applies to both imported and locally built EVs.",
+  "impact": [
+   "EVs keep a purchase-cost edge in Vietnam until 2030",
+   "It does not distinguish imports from local production, so imported Chinese models benefit too"
+  ],
+  "bi": {
+   "levelNote": "Indirectly supports battery demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Decree 202/2026 takes effect",
+   "0% EV registration fee ends"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [],
+   "outlook": "0% first registration fee for battery EVs extended to 31 Dec 2030"
+  },
+  "act": {
+   "ref": "Decrees 51/2025/ND-CP and 202/2026/ND-CP",
+   "statusNote": "0% first registration fee for battery EVs extended to 31 Dec 2030",
+   "basis": "First-time vehicle registration fee"
+  }
+ },
+ "vn-sct": {
+  "name": "Vietnam special consumption tax on EVs",
+  "short": "Vietnam EV excise",
+  "tags": [
+   "Special consumption tax",
+   "EVs",
+   "Rate increase"
+  ],
+  "summary": "Vietnam levies 3% special consumption tax on battery EVs with up to nine seats (ICE cars pay 35–150% by engine size) until 28 February 2027; under current law it rises to 11% from 1 March 2027. The finance ministry has reportedly proposed extending the lower rate to 2030 (to be verified).",
+  "impact": [
+   "The rate may rise from 3% to 11% in March 2027, lifting EV prices",
+   "EVs still keep a clear tax edge over ICE cars"
+  ],
+  "bi": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "EV excise for up to 9 seats rises from 3% to 11% (unless extended)"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [],
+   "outlook": "EVs up to 9 seats pay 3% until 28 Feb 2027, then scheduled to rise to 11%"
+  },
+  "act": {
+   "ref": "Special Consumption Tax Law (as amended by Law 03/2022/QH15)",
+   "statusNote": "EVs up to 9 seats pay 3% until 28 Feb 2027, then scheduled to rise to 11%",
+   "basis": "Lower special consumption tax rates for EVs by seat count"
+  }
+ },
+ "vn-hanoi": {
+  "name": "Hanoi restrictions on fuel motorbikes (Directive 20/CT-TTg)",
+  "short": "Hanoi motorbike curbs",
+  "tags": [
+   "E-two-wheelers",
+   "Urban restrictions",
+   "Air pollution"
+  ],
+  "summary": "In July 2025 the Prime Minister issued Directive 20/CT-TTg asking Hanoi to restrict fuel motorbikes inside Ring Road 1 from 1 July 2026 and later extend curbs to Ring Road 2 and to private fuel cars. With one of the world's largest motorbike fleets, Vietnam's move would drive demand for e-two-wheelers and battery swapping. The actual scope and pace have reportedly been adjusted (to be verified).",
+  "impact": [
+   "Demand for e-two-wheelers and small traction batteries could grow fast",
+   "Demand for swapping and charging infrastructure rises"
+  ],
+  "bi": {
+   "levelNote": "Drives two-wheeler battery demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Fuel motorbike curbs inside Hanoi Ring Road 1 (target date)"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [
+    "Fuel motorbike curbs inside Hanoi Ring Road 1 (target date)"
+   ],
+   "outlook": "Asks Hanoi to restrict fuel motorbikes inside Ring Road 1 from 1 Jul 2026 (implementation to be verified)"
+  },
+  "act": {
+   "ref": "Prime Minister's Directive 20/CT-TTg",
+   "statusNote": "Asks Hanoi to restrict fuel motorbikes inside Ring Road 1 from 1 Jul 2026 (implementation to be verified)",
+   "basis": "Urgent measures on urban air pollution"
+  }
+ },
+ "vn-pdp8": {
+  "name": "Vietnam revised Power Development Plan VIII (storage targets)",
+  "short": "Vietnam PDP8",
+  "tags": [
+   "Storage",
+   "Power planning",
+   "Solar-plus-storage"
+  ],
+  "summary": "In April 2025 Decision 768/QD-TTg approved the revised PDP8, raising the 2030 battery storage target from 300 MW to 10,000–16,300 MW and requiring utility-scale solar to add storage of at least 10% of capacity for at least two hours. Vietnam had under 100 MW of storage in operation in early 2025, and several projects have moved slowly.",
+  "impact": [
+   "Vietnam's storage needs could reach well over 10 GW by 2030",
+   "The solar storage requirement creates steady system demand"
+  ],
+  "bi": {
+   "levelNote": "Rising storage cell demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Decision 768/QD-TTg approves revised PDP8",
+   "Storage target of 10–16.3 GW"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [
+    "Decision 768/QD-TTg approves revised PDP8"
+   ],
+   "outlook": "2030 storage target 10–16.3 GW; utility solar must add 10%/2-hour storage"
+  },
+  "act": {
+   "ref": "Decision 768/QD-TTg (revised Power Development Plan VIII)",
+   "statusNote": "2030 storage target 10–16.3 GW; utility solar must add 10%/2-hour storage",
+   "basis": "National power development plan"
+  }
+ },
+ "vn-bess-tariff": {
+  "name": "Vietnam two-part tariff for standalone storage (Circular 62/2025)",
+  "short": "Vietnam storage tariff",
+  "tags": [
+   "Standalone storage",
+   "Two-part tariff",
+   "Revenue model"
+  ],
+  "summary": "MOIT Circular 62/2025/TT-BCT, in force from 26 January 2026, sets the pricing method for standalone BESS of 10 MW or more connected at 110 kV and above, using a two-part tariff of capacity plus energy charges and making Vietnam an early ASEAN mover on formal storage revenue. Prices are approved annually, and dispatch and ancillary-service rules remain incomplete.",
+  "impact": [
+   "Standalone storage gets a bankable revenue stream",
+   "Annual price approvals add uncertainty"
+  ],
+  "bi": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Circular 62/2025/TT-BCT takes effect"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [
+    "Circular 62/2025/TT-BCT takes effect"
+   ],
+   "outlook": "In force 26 Jan 2026; two-part tariff for standalone storage"
+  },
+  "act": {
+   "ref": "MOIT Circular 62/2025/TT-BCT",
+   "statusNote": "In force 26 Jan 2026; two-part tariff for standalone storage",
+   "basis": "Pricing method for standalone storage"
+  }
+ },
+ "vn-dppa": {
+  "name": "Vietnam DPPA and rooftop solar self-consumption rules",
+  "short": "Vietnam DPPA",
+  "tags": [
+   "DPPA",
+   "Rooftop solar",
+   "C&I storage"
+  ],
+  "summary": "Decree 57/2025 (3 March 2025) set up a full DPPA regime letting renewable generators sell directly to large users via private lines or the national grid, replacing the pilot. Decree 58/2025 governs rooftop self-consumption, capping grid export at 20%. Decree 243/2026 of 26 June 2026 reportedly amended both and raised the export cap to 50% (to be verified). The rules favour solar-plus-storage at industrial parks.",
+  "impact": [
+   "Foreign plants in industrial parks, including Chinese ones, can buy green power directly",
+   "Rooftop solar-plus-storage demand grows"
+  ],
+  "bi": {
+   "levelNote": "Plants in Vietnam can cut carbon footprint with green power",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Decree 57/2025 issued"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [
+    "Decree 57/2025 issued"
+   ],
+   "outlook": "DPPA regime since 3 Mar 2025; reportedly amended in June 2026 to raise the export cap, to be verified"
+  },
+  "act": {
+   "ref": "Decrees 57/2025/ND-CP and 58/2025/ND-CP",
+   "statusNote": "DPPA regime since 3 Mar 2025; reportedly amended in June 2026 to raise the export cap, to be verified",
+   "basis": "Direct power purchase (DPPA) and rooftop self-consumption"
+  }
+ },
+ "vn-epr": {
+  "name": "Vietnam EPR (including battery recycling obligations)",
+  "short": "Vietnam battery EPR",
+  "tags": [
+   "EPR",
+   "Battery recycling",
+   "Importer obligations"
+  ],
+  "summary": "Under the Law on Environmental Protection 2020 and Decree 08/2022, firms producing or importing batteries and accumulators in Vietnam must recycle at mandatory rates or pay into the Vietnam Environment Protection Fund, with battery obligations applying from 2024. Decree 05/2025 (January 2025) amended the EPR rules, adjusting exemptions and reporting.",
+  "impact": [
+   "Batteries and battery-containing products exported to Vietnam carry recycling duties through the importer",
+   "Battery makers in Vietnam need recycling or fund-payment arrangements"
+  ],
+  "bi": {
+   "levelNote": "Battery imports and production carry EPR",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Recycling obligations for batteries apply",
+   "Decree 05/2025 amendment"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [
+    "Recycling obligations for batteries apply",
+    "Decree 05/2025 amendment"
+   ],
+   "outlook": "Battery producers and importers must recycle or pay into the recycling fund"
+  },
+  "act": {
+   "ref": "Decree 08/2022/ND-CP (as amended by Decree 05/2025/ND-CP)",
+   "statusNote": "Battery producers and importers must recycle or pay into the recycling fund",
+   "basis": "EPR under the Law on Environmental Protection 2020"
+  }
+ },
+ "vn-rare-earth": {
+  "name": "Vietnam ban on raw rare earth exports",
+  "short": "Vietnam rare earth ban",
+  "tags": [
+   "Rare earths",
+   "Export ban",
+   "Downstream processing"
+  ],
+  "summary": "On 11 December 2025 Vietnam's National Assembly amended the Law on Geology and Minerals, banning raw rare earth exports from 1 January 2026 and placing rare earths under strict state control to encourage domestic separation and processing. A draft MOIT decree would allow exports only as separated oxides, metals, alloys, alloy powders or permanent magnets; it is not final. Vietnam holds some of the world's largest rare earth reserves.",
+  "impact": [
+   "Sourcing rare earths from Vietnam now means buying processed products or investing in local separation",
+   "Vietnam may emerge as a new rare earth processing competitor"
+  ],
+  "bi": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "National Assembly adopts amended mineral law",
+   "Raw rare earth export ban takes effect"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [
+    "National Assembly adopts amended mineral law",
+    "Raw rare earth export ban takes effect"
+   ],
+   "outlook": "Raw rare earth exports banned from 1 Jan 2026"
+  },
+  "act": {
+   "ref": "Amended Law on Geology and Minerals (adopted Dec 2025)",
+   "statusNote": "Raw rare earth exports banned from 1 Jan 2026",
+   "basis": "Rare earths placed under strict state control as strategic minerals"
+  }
+ },
+ "vn-isf": {
+  "name": "Vietnam Investment Support Fund (cash support for high-tech projects)",
+  "short": "Vietnam Investment Support Fund",
+  "tags": [
+   "Investment subsidy",
+   "High-tech",
+   "Global minimum tax"
+  ],
+  "summary": "After adopting the global minimum tax, Vietnam set up an Investment Support Fund by Decree 182/2024 (31 December 2024) to give cash support for R&D, training and fixed assets of qualifying high-tech firms and projects. Thresholds are high: high-tech projects generally need at least VND 12 trillion (about USD 470 million) of capital or VND 20 trillion (about USD 790 million) of annual revenue. Public guidance focuses on semiconductors and AI; whether battery projects qualify needs case-by-case confirmation.",
+  "impact": [
+   "Large battery or materials projects can seek cash support that offsets part of the global minimum tax",
+   "High thresholds suit only large investments"
+  ],
+  "bi": {
+   "levelNote": "Large cell projects may consider applying",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Decree 182/2024 issued"
+  ],
+  "tracking": {
+   "source": "Government of Vietnam (chinhphu.vn)",
+   "items": [
+    "Decree 182/2024 issued"
+   ],
+   "outlook": "High-tech projects with ≥VND 12 trillion capital or ≥VND 20 trillion revenue may apply"
+  },
+  "act": {
+   "ref": "Decree 182/2024/ND-CP (Investment Support Fund)",
+   "statusNote": "High-tech projects with ≥VND 12 trillion capital or ≥VND 20 trillion revenue may apply",
+   "basis": "Investment support tool after the global minimum tax"
+  }
+ },
+ "th-ev35": {
+  "name": "Thailand EV 3.5 subsidies and local production obligations",
+  "short": "Thailand EV 3.5",
+  "tags": [
+   "Purchase subsidy",
+   "Local production obligation",
+   "Excise",
+   "Import quota"
+  ],
+  "summary": "EV 3.5 is Thailand's 2024–2027 EV programme: eligible BEVs get purchase subsidies, 2% excise and import duty cuts on CBUs (up to 40% in 2024–2025), provided makers build EVs in Thailand to offset imports, at twice the imported volume in 2026 and three times in 2027. In November 2025 the policy board extended the EV 3.5 registration deadline for locally built vehicles to January 2028, tied subsidy payments to local production progress (withheld if output falls short), counted each exported EV as 1.5 units towards obligations and allowed partnerships to meet them.",
+  "impact": [
+   "Chinese carmakers with Thai plants (BYD, GWM, SAIC, GAC Aion, Changan and others) must meet the 2x and 3x local output",
+   "Counting exports at 1.5x pushes Thailand to become an export base for ASEAN, Australia and beyond",
+   "Linking subsidies to output adds pressure in an oversupplied, price-war market"
+  ],
+  "bi": {
+   "levelNote": "Local vehicle output drives battery localisation (see the cell rule)",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "EV 3.5 starts",
+   "Policy board revises EV 3/3.5 (1.5x export credit, output-linked subsidy)",
+   "Local output must equal twice imports",
+   "Local output must equal three times imports",
+   "Registration deadline for locally built EV 3.5 vehicles"
+  ],
+  "tracking": {
+   "source": "Thailand BOI / government",
+   "items": [
+    "EV 3.5 starts",
+    "Policy board revises EV 3/3.5 (1.5x export credit, output-linked subsidy)",
+    "Local output must equal twice imports"
+   ],
+   "outlook": "From 2026 local output must be twice imports, three times in 2027; exports count 1.5x"
+  },
+  "act": {
+   "ref": "EV 3.5 measures (National EV Policy Board)",
+   "statusNote": "From 2026 local output must be twice imports, three times in 2027; exports count 1.5x",
+   "basis": "2024–2027 EV subsidies, tax cuts and local production obligations"
+  }
+ },
+ "th-cells": {
+  "name": "Thailand transition rule on counting imported battery cells",
+  "short": "Thailand cell localisation rule",
+  "tags": [
+   "Cells",
+   "Local content",
+   "Transition"
+  ],
+  "summary": "Thailand's EV incentives require local content and had let imported cells count towards it as a transition. On 25 November 2025 the policy board extended this by six months to 30 June 2026, but from 1 January 2026 the imported-cell value that can count fell from 15% to 10% of the vehicle's factory price, and applicants must submit a clear domestic sourcing plan. After the transition, carmakers must use Thai-made cells to meet the requirement; later arrangements follow official policy-board and Excise Department notices.",
+  "impact": [
+   "From the second half of 2026 Thai carmakers need far more local cells",
+   "Chinese battery makers with Thai cell plants (such as Sunwoda) gain an edge"
+  ],
+  "bi": {
+   "levelNote": "Directly sets demand for Thai-made cells",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "BOI data show cell and pack projects are the largest share of approved EV-chain investment (USD 2.64 billion)"
+   ],
+   "actions": [
+    "Check whether Thai cell capacity can meet carmakers' post-2026 needs"
+   ]
+  },
+  "milestones": [
+   "Countable imported-cell value capped at 10% of factory price",
+   "Transition for counting imported cells ends"
+  ],
+  "tracking": {
+   "source": "Thailand BOI / government",
+   "items": [
+    "Countable imported-cell value capped at 10% of factory price",
+    "Transition for counting imported cells ends"
+   ],
+   "outlook": "Imported cells may count until 30 Jun 2026, capped at 10% of factory price from 2026"
+  },
+  "act": {
+   "ref": "National EV Policy Board resolution on counting imported cells",
+   "statusNote": "Imported cells may count until 30 Jun 2026, capped at 10% of factory price from 2026",
+   "basis": "Rule under EV 3 / EV 3.5 local content requirements"
+  }
+ },
+ "th-excise": {
+  "name": "Thailand vehicle excise overhaul tiered by local value added",
+  "short": "Thailand excise overhaul",
+  "tags": [
+   "Excise",
+   "Local value added",
+   "Imported vehicles"
+  ],
+  "summary": "Battery-electric, hybrid and plug-in hybrid vehicles took 55% of Thai new-car sales in January–July 2026. On 10 September 2026 the National EV Policy Committee agreed in principle to overhaul vehicle excise, linking rates to the economic value carmakers create in Thailand (investment, local assembly, local supply chains and skilled jobs) in four tiers. Importers without local plants will pay more; makers with Thai plants may import some models for market testing, with volumes set by the value they created locally in the previous year; locally assembled vehicles get lower rates, the lowest for models with deep localisation of critical electronic components. Rates and timing await the finance ministry.",
+  "impact": [
+   "Brands without Thai plants will face higher import costs",
+   "Localising critical electronics (battery, drive unit, controls) decides access to the lowest rate",
+   "Hybrids and PHEVs are included, reflecting Thailand's multi-technology stance"
+  ],
+  "bi": {
+   "levelNote": "Local batteries help carmakers reach the lowest tier",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Policy committee agrees excise overhaul in principle"
+  ],
+  "tracking": {
+   "source": "Thailand BOI / government",
+   "items": [
+    "Policy committee agrees excise overhaul in principle"
+   ],
+   "outlook": "Four excise tiers by local value added; rates to be published"
+  },
+  "act": {
+   "ref": "Vehicle excise restructuring (agreed in principle)",
+   "statusNote": "Four excise tiers by local value added; rates to be published",
+   "basis": "National EV Policy Committee meeting of 10 Sep 2026"
+  }
+ },
+ "th-boi": {
+  "name": "Thailand BOI incentives for batteries and the EV chain",
+  "short": "Thailand BOI battery incentives",
+  "tags": [
+   "Investment promotion",
+   "CIT exemption",
+   "Cells",
+   "Storage"
+  ],
+  "summary": "Thailand's Board of Investment (BOI) gives battery, EV and key component projects corporate income tax exemptions, import duty relief on machinery and materials, and non-tax benefits such as foreign staff and land rights; high-value steps such as cells can get the top tier (reportedly up to eight years of CIT exemption (to be verified)). BOI data released in September 2026 show 189 EV-chain projects worth USD 4.59 billion approved by 31 August 2026, including USD 2.64 billion for cells and packs, USD 1.17 billion for BEV assembly and USD 380.5 million for core components.",
+  "impact": [
+   "Thailand is open to Chinese battery and vehicle investment, with relatively transparent approvals",
+   "Cells and packs are now the largest approved segment"
+  ],
+  "bi": {
+   "levelNote": "Thai cell and pack projects can get top-tier incentives",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess Thai cell projects alongside the EV 3.5 cell rule"
+   ]
+  },
+  "milestones": [
+   "BOI data: USD 4.59 billion EV-chain approvals"
+  ],
+  "tracking": {
+   "source": "Thailand BOI / government",
+   "items": [
+    "BOI data: USD 4.59 billion EV-chain approvals"
+   ],
+   "outlook": "189 EV-chain projects worth USD 4.59 billion approved by 31 Aug 2026; cells and packs USD 2.64 billion"
+  },
+  "act": {
+   "ref": "BOI investment promotion for batteries and the EV chain",
+   "statusNote": "189 EV-chain projects worth USD 4.59 billion approved by 31 Aug 2026; cells and packs USD 2.64 billion",
+   "basis": "Tax and non-tax incentives under the Investment Promotion Act"
+  }
+ },
+ "th-acfta": {
+  "name": "Zero tariff on Chinese EVs into Thailand under ACFTA",
+  "short": "ACFTA (Thailand)",
+  "tags": [
+   "FTA",
+   "Zero tariff",
+   "Rules of origin"
+  ],
+  "summary": "Under ACFTA, Chinese-made BEVs that meet the rules of origin (generally at least 40% regional value content) with a Form E certificate enter Thailand duty-free, which underpinned Chinese brands' rapid rise there. Thailand layers EV 3.0/3.5 local production obligations and the coming excise overhaul on top to steer carmakers from imports to local production.",
+  "impact": [
+   "Tariffs are not the barrier; the constraints come from production obligations and excise",
+   "Thai-built EVs exported to other ASEAN countries also get intra-ASEAN zero tariffs"
+  ],
+  "bi": {
+   "levelNote": "Battery imports can also use preferential rates",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "ACFTA fully in place; most goods duty-free"
+  ],
+  "tracking": {
+   "source": "Thailand BOI / government",
+   "items": [
+    "ACFTA fully in place; most goods duty-free"
+   ],
+   "outlook": "Chinese-made EVs meeting the rules of origin enter Thailand duty-free"
+  },
+  "act": {
+   "ref": "ASEAN–China Free Trade Agreement (ACFTA)",
+   "statusNote": "Chinese-made EVs meeting the rules of origin enter Thailand duty-free",
+   "basis": "Regional FTA; Form E certificate of origin"
+  }
+ },
+ "th-pdp": {
+  "name": "Thailand draft Power Development Plan (storage targets)",
+  "short": "Thailand PDP",
+  "tags": [
+   "Storage",
+   "Power planning",
+   "Renewables"
+  ],
+  "summary": "Thailand's draft new PDP plans a large build-out of renewables and battery storage, with reported drafts ranging from about 10,485 MW/26,010 MWh to about 14,500 MW of BESS by 2037. It awaits approval by the National Energy Policy Council and the Cabinet after repeated delays. Thailand still lacks a full regulatory framework for standalone storage, so revenue relies mainly on PPAs with EGAT.",
+  "impact": [
+   "Approval would bring storage demand of over 10 GW",
+   "With weak revenue rules, near-term demand centres on solar-plus-storage PPAs"
+  ],
+  "bi": {
+   "levelNote": "Indirect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [],
+  "tracking": {
+   "source": "Thailand BOI / government",
+   "items": [],
+   "outlook": "Draft plans about 10.5–14.5 GW of battery storage by 2037; not yet Cabinet-approved"
+  },
+  "act": {
+   "ref": "Draft Thailand Power Development Plan (PDP)",
+   "statusNote": "Draft plans about 10.5–14.5 GW of battery storage by 2037; not yet Cabinet-approved",
+   "basis": "Long-term power plan prepared by EPPO"
+  }
+ },
+ "th-dppa": {
+  "name": "Thailand expands Direct PPAs",
+  "short": "Thailand Direct PPA",
+  "tags": [
+   "Direct PPA",
+   "Green power",
+   "Industrial users"
+  ],
+  "summary": "On 15 July 2026 Thailand's National Energy Policy Council approved in principle extending Direct PPAs via third-party grid access from data centres to other industries needing clean power. Implementation still depends on regulatory and grid-access rules. For export manufacturers in Thailand, direct green power helps cut product carbon footprints for requirements such as the EU Batteries Regulation.",
+  "impact": [
+   "Battery and vehicle plants in Thailand can buy green power more easily",
+   "Helps meet export requirements such as EU carbon footprint declarations"
+  ],
+  "bi": {
+   "levelNote": "Cuts the carbon footprint of Thai battery production",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "NEPC approves Direct PPA expansion in principle"
+  ],
+  "tracking": {
+   "source": "Thailand BOI / government",
+   "items": [
+    "NEPC approves Direct PPA expansion in principle"
+   ],
+   "outlook": "Approved in principle on 15 Jul 2026 to extend beyond data centres; rules pending"
+  },
+  "act": {
+   "ref": "Expanded Direct PPA pilot",
+   "statusNote": "Approved in principle on 15 Jul 2026 to extend beyond data centres; rules pending",
+   "basis": "National Energy Policy Council resolution, via third-party grid access"
   }
  }
 };
