@@ -4816,5 +4816,459 @@ window.IMPACTS_EN = {
    ],
    "level": "high"
   }
+ },
+ "jp-cev": {
+  "chain": "Economic security enters subsidy scoring → Chinese brands and batteries get less → Japanese supply chains concentrate at home and in allied countries",
+  "auto": {
+   "levelNote": "Chinese brands receive far less than Japanese and US brands",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Reassess Japanese pricing"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "jp-storage-sec": {
+  "chain": "Subsidies and auctions grow demand → cybersecurity and economic security raise the bar → Chinese storage firms need local partners and certification",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Cybersecurity rules decide whether systems can connect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Prepare for Japanese cybersecurity certification",
+    "Join auctions through a Japanese SPC"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "kr-ev-subsidy": {
+  "chain": "Subsidies scored on density and contribution → Chinese LFP models get less → Korea tilts towards domestic and NCM batteries",
+  "auto": {
+   "levelNote": "Chinese brands get smaller subsidies in Korea",
+   "segments": [],
+   "compliance": [
+    "Show fire insurance from July 2026"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess Korean supplier tie-ups to raise industrial contribution scores"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "kr-ess-ccm": {
+  "chain": "Central tenders weight non-price factors → Korean cell makers win → Chinese firms take part via materials",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Tender scoring favours domestic industry",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Little room for Chinese firms to bid directly"
+   ],
+   "support": [],
+   "actions": [],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "Cathode demand from Korean LFP storage cells",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Supply LFP cathode to Korean cell makers"
+   ],
+   "level": "medium"
+  }
+ },
+ "au-chbp": {
+  "chain": "Home battery rebate drives demand → tapering and cuts → slower growth from 2027",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Directly sets the size and pace of Australia's home storage market",
+   "segments": [],
+   "compliance": [
+    "Products must be on the Clean Energy Council approved list"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Time shipments before the March–April 2027 step-downs",
+    "Reprice products above 14 kWh"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "au-cmpti": {
+  "chain": "Processing incentive → lithium processing stays in Australia → Chinese refiners' feedstock and partnerships change",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Shapes spodumene and refining capacity",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess processing partnerships in Australia, minding FIRB review"
+   ],
+   "level": "high"
+  }
+ },
+ "sa-localisation": {
+  "chain": "Local-content rules → Chinese storage firms set up JVs with local partners → Saudi Arabia becomes a regional storage manufacturing hub",
+  "auto": {
+   "levelNote": "EV localisation is led by sovereign-fund projects",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "Large storage projects with local-content rules",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess a system-integration JV with a Saudi partner"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "ae-icv": {
+  "chain": "ICV procurement scoring → suppliers localise in the UAE → storage and battery plants cluster there",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Large solar-plus-storage procurement uses ICV scoring",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Obtain an ICV certificate and plan local service and assembly"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "ma-battery-hub": {
+  "chain": "Incentives and EU FTA → Chinese battery and materials firms cluster in Morocco → a near-shore supply chain for Europe",
+  "auto": {
+   "levelNote": "Morocco's vehicle output serves Europe",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Cathode, anode and precursor projects cluster there",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess materials projects in Morocco"
+   ],
+   "level": "high"
+  }
+ },
+ "my-ev-duty": {
+  "chain": "CBU exemption ends, CKD continues → Chinese brands assemble locally → parts and pack supply grows in Southeast Asia",
+  "auto": {
+   "levelNote": "CBU taxes rise while CKD stays exempt",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Set up local assembly before end-2027"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "za-12v": {
+  "chain": "150% allowance → carmakers weigh EV and battery production in South Africa → tariffs and the APDP review decide appeal",
+  "auto": {
+   "levelNote": "Local EV production gets tax relief",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the APDP review and tariff changes"
+   ],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "cl-lithium": {
+  "chain": "State-led lithium plus discounts for local processing → Chinese processing projects withdrew on economics → access depends more on state partnerships",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Lithium access and discounted supply carry local processing duties",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess terms of CORFO's next tender"
+   ],
+   "level": "high"
+  }
+ },
+ "ar-rigi": {
+  "chain": "RIGI offers tax and stability guarantees → lithium projects accelerate → Chinese lithium firms expand in Argentina",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Tax burden and stability for brine projects",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess RIGI applications for projects under development"
+   ],
+   "level": "high"
+  }
+ },
+ "in-bis-crs": {
+  "chain": "BIS registration and capacity checks → higher compliance cost and time for India → local assembly and certification become competitive factors",
+  "auto": {
+   "levelNote": "EV batteries also follow AIS-156 and other standards",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "storage": {
+   "levelNote": "Storage cells also need registration",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
  }
 };

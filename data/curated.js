@@ -7795,6 +7795,927 @@ window.CURATED = [
     ],
     "outlook": "外国国有或受国家影响企业对关键矿产的投资仅在特殊情况下获批"
    }
+  },
+  /* ================= 日本 · 韩国 · 澳大利亚 · 沙特阿拉伯 · 阿联酋 · 摩洛哥 · 马来西亚 · 南非 · 智利 · 阿根廷 ================= */
+  {
+   "id": "jp-cev",
+   "oeil": "",
+   "jurisdiction": "jp",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "清洁能源汽车（CEV）购车补贴（2026 年 4 月修订）",
+    "status": "adopted",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-says-it-can-t-compete-in-japan-with-ev-subsidy-gap",
+    "statusNote": "2026 年 4 月起约一半评分与经济安全相关，比亚迪车型补贴大幅下降",
+    "basis": "经济产业省补贴，评分纳入《经济安全保障推进法》下的电池供应链稳定性"
+   },
+   "nameZh": "日本 CEV 购车补贴：按经济安全和电池来源评分",
+   "shortZh": "日本 CEV 补贴",
+   "category": "jp",
+   "relevance": "core",
+   "tags": [
+    "购车补贴",
+    "经济安全",
+    "电池来源"
+   ],
+   "summaryZh": "日本 CEV 补贴自 2024 年起按充电网络、售后、网络安全等指标评分；2026 年 4 月的修订把约一半评分与经济安全挂钩，包括是否从获认定的电池企业采购。据报道，比亚迪车型每辆补贴降至约 15 万日元，而丰田 bZ4X 最高可达 130 万日元；使用比亚迪电池的其他品牌车型补贴也将从 2027 年起下调（待核实）。",
+   "impactZh": [
+    "中国品牌电动车在日本的价格竞争力下降",
+    "日本车企采购中国电池会影响其车型补贴，电池供应链“去中国化”压力上升"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "电池来源直接影响整车补贴",
+    "segments": [],
+    "compliance": [],
+    "access": [
+     "为日本车企供货的中国电池可能拉低其补贴"
+    ],
+    "support": [],
+    "actions": [
+     "关注“认定电池企业”名单和评分细则"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-04-01",
+     "kind": "apply",
+     "label": "修订后的 CEV 补贴评分开始适用"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "amend",
+     "label": "使用比亚迪电池的车型补贴下调（据报道）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "日本经济产业省（METI）",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-says-it-can-t-compete-in-japan-with-ev-subsidy-gap",
+    "items": [
+     {
+      "date": "2026-04-01",
+      "lane": "jp",
+      "text": "修订后的 CEV 补贴评分开始适用"
+     }
+    ],
+    "outlook": "2026 年 4 月起约一半评分与经济安全相关，比亚迪车型补贴大幅下降"
+   }
+  },
+  {
+   "id": "jp-storage-sec",
+   "oeil": "",
+   "jurisdiction": "jp",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "并网储能网络安全要求与储能补贴（经济产业省）",
+    "status": "adopted",
+    "url": "https://www.orrick.com/zh-CN/Insights/2026/05/Japan-Renewables-Alert-72",
+    "statusNote": "据报道 2027 年 4 月起新并网的光伏和储能须满足电网规范网络安全要求",
+    "basis": "电网规范与补贴条件"
+   },
+   "nameZh": "日本储能并网网络安全要求与补贴",
+   "shortZh": "日本储能网络安全要求",
+   "category": "jp",
+   "relevance": "core",
+   "tags": [
+    "储能",
+    "网络安全",
+    "补贴"
+   ],
+   "summaryZh": "日本通过长期脱碳电源拍卖和经济产业省、东京都等补贴支持电网侧储能。据报道，经济产业省决定 2027 年 4 月起新并网的光伏和储能系统须满足电网规范的网络安全要求（低压并网 2027 年 10 月起，待核实），并在 2026 年 6 月修订的电池产业战略中强调区分国产和海外电池。具体是否限制中国电芯尚无官方明确规定。",
+   "impactZh": [
+    "中国储能系统进入日本须满足网络安全认证",
+    "补贴和拍卖可能倾向国产或友好国家电池"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "储能电芯来源可能影响补贴资格",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2027-04-01",
+     "kind": "apply",
+     "label": "新并网储能须满足网络安全要求（据报道）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "日本经济产业省（METI）",
+    "url": "https://www.orrick.com/zh-CN/Insights/2026/05/Japan-Renewables-Alert-72",
+    "items": [],
+    "outlook": "据报道 2027 年 4 月起新并网的光伏和储能须满足电网规范网络安全要求"
+   }
+  },
+  {
+   "id": "kr-ev-subsidy",
+   "oeil": "",
+   "jurisdiction": "kr",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "2026 年电动车购车补贴方案",
+    "status": "adopted",
+    "url": "https://www.electrive.com/2026/04/16/south-korea-to-restrict-subsidies-for-foreign-electric-vehicles/",
+    "statusNote": "电动大巴补贴按能量密度系数区分，磷酸铁锂车型补贴据估算减半以上；乘用车拟引入“产业贡献”评分",
+    "basis": "按能量密度、产业贡献等评分发放"
+   },
+   "nameZh": "韩国电动车补贴：能量密度与产业贡献评分",
+   "shortZh": "韩国电动车补贴",
+   "category": "kr",
+   "relevance": "core",
+   "tags": [
+    "购车补贴",
+    "磷酸铁锂",
+    "电动大巴"
+   ],
+   "summaryZh": "韩国电动车补贴长期按续航、能效、电池能量密度和可回收性区分，对磷酸铁锂电池车型不利。2026 年电动大巴补贴引入能量密度系数，低能量密度车型不再获得全额补贴，中国品牌大巴补贴据估算减半以上。乘用车补贴拟改为综合评分，纳入与本地供应商合作和技术转移等“产业贡献”；2026 年 7 月起车企须提供电动车火灾专项保险证明才能获得补贴。",
+   "impactZh": [
+    "使用磷酸铁锂电池的中国大巴和乘用车补贴明显减少",
+    "在韩采购和技术合作将影响补贴额"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "磷酸铁锂电池在补贴中处于劣势",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "评估高能量密度产品在韩国的适配"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "2026 年补贴方案实施（电动大巴能量密度系数）"
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "apply",
+     "label": "须提供电动车火灾保险证明"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "韩国气候能源环境部 / 产业部",
+    "url": "https://www.electrive.com/2026/04/16/south-korea-to-restrict-subsidies-for-foreign-electric-vehicles/",
+    "items": [
+     {
+      "date": "2026-01-01",
+      "lane": "kr",
+      "text": "2026 年补贴方案实施（电动大巴能量密度系数）"
+     },
+     {
+      "date": "2026-07-01",
+      "lane": "kr",
+      "text": "须提供电动车火灾保险证明"
+     }
+    ],
+    "outlook": "电动大巴补贴按能量密度系数区分，磷酸铁锂车型补贴据估算减半以上；乘用车拟引入“产业贡献”评分"
+   }
+  },
+  {
+   "id": "kr-ess-ccm",
+   "oeil": "",
+   "jurisdiction": "kr",
+   "ptype": "energy",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "储能中央合同市场（韩国电力交易所 15 年合同）",
+    "status": "adopted",
+    "url": "https://en.sedaily.com/finance/2026/01/18/koreas-big-3-battery-makers-battle-for-700m-ess-contract",
+    "statusNote": "第二轮价格与非价格评分比例由 60:40 调为 50:50，国内产业贡献成为关键；第三轮规模 1,180 MW（据报道）",
+    "basis": "政府集中招标储能容量"
+   },
+   "nameZh": "韩国储能中央合同市场：非价格评分偏向国内产业",
+   "shortZh": "韩国储能招标",
+   "category": "kr",
+   "relevance": "core",
+   "tags": [
+    "储能",
+    "招标",
+    "本地化"
+   ],
+   "summaryZh": "韩国通过电力交易所集中招标储能容量，中标项目获 15 年合同。第二轮把价格与非价格评分比例由 60:40 调为 50:50，国内产业贡献（含电池国产化）成为决定性因素，三星 SDI、LG 新能源、SK On 争夺订单；第三轮据报道规模达 1,180 MW。",
+   "impactZh": [
+    "中国储能电池难以直接中标",
+    "韩国电池企业磷酸铁锂储能产品的正极材料仍主要来自中国"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "国内电池企业优先",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-01-18",
+     "kind": "info",
+     "label": "第二轮招标评分改为价格与非价格 50:50（据报道）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "韩国气候能源环境部 / 产业部",
+    "url": "https://en.sedaily.com/finance/2026/01/18/koreas-big-3-battery-makers-battle-for-700m-ess-contract",
+    "items": [
+     {
+      "date": "2026-01-18",
+      "lane": "kr",
+      "text": "第二轮招标评分改为价格与非价格 50:50（据报道）",
+      "verified": false
+     }
+    ],
+    "outlook": "第二轮价格与非价格评分比例由 60:40 调为 50:50，国内产业贡献成为关键；第三轮规模 1,180 MW（据报道）"
+   }
+  },
+  {
+   "id": "au-chbp",
+   "oeil": "",
+   "jurisdiction": "au",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "户用电池补贴计划（Cheaper Home Batteries Program）",
+    "status": "adopted",
+    "url": "http://www.pv-magazine-australia.com/2026/12/11/myefo-shaves-3-2-billion-from-cheaper-home-batteries-program/",
+    "statusNote": "2026 年 12 月年中预算削减 32 亿澳元：2027 年 4 月起按季度递减，计划 2030 年 1 月 1 日结束",
+    "basis": "通过小规模技术证书（STC）为户用和小企业电池提供约 30% 折扣"
+   },
+   "nameZh": "澳大利亚户用电池补贴计划",
+   "shortZh": "澳大利亚户用电池补贴",
+   "category": "au",
+   "relevance": "core",
+   "tags": [
+    "户用储能",
+    "补贴",
+    "STC"
+   ],
+   "summaryZh": "2025 年 7 月 1 日起，澳大利亚通过小规模技术证书为户用和小企业电池提供约 30% 的安装折扣。2025 年 12 月预算由 23 亿澳元扩大到 72 亿澳元，目标 2030 年前支持 200 万套以上；2026 年 5 月 1 日起 STC 系数降至 6.8，并按电池容量分档，14 kWh 以上逐步减少。2026 年 12 月年中经济和财政展望（MYEFO）削减 32 亿澳元：14–28 kWh 部分的折扣比例由 60% 降至 30%（2027 年 3 月起，待核实），2027 年 4 月起改为按季度递减，计划 2030 年 1 月 1 日结束。计划对电池原产地没有限制。",
+   "impactZh": [
+    "澳大利亚户用储能是中国户储产品的重要市场，补贴退坡将放缓需求",
+    "补贴没有原产地限制，中国产品可以平等参与"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "户储电芯需求受补贴节奏影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-07-01",
+     "kind": "apply",
+     "label": "计划启动"
+    },
+    {
+     "date": "2026-05-01",
+     "kind": "amend",
+     "label": "STC 系数降至 6.8，按容量分档"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "amend",
+     "label": "年中预算削减 32 亿澳元"
+    },
+    {
+     "date": "2027-04-01",
+     "kind": "apply",
+     "label": "改为按季度递减"
+    },
+    {
+     "date": "2030-01-01",
+     "kind": "deadline",
+     "label": "计划结束"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "澳大利亚气候变化能源环境水务部",
+    "url": "http://www.pv-magazine-australia.com/2026/12/11/myefo-shaves-3-2-billion-from-cheaper-home-batteries-program/",
+    "items": [
+     {
+      "date": "2025-07-01",
+      "lane": "au",
+      "text": "计划启动"
+     },
+     {
+      "date": "2026-05-01",
+      "lane": "au",
+      "text": "STC 系数降至 6.8，按容量分档"
+     },
+     {
+      "date": "2026-12-11",
+      "lane": "au",
+      "text": "年中预算削减 32 亿澳元"
+     }
+    ],
+    "outlook": "2026 年 12 月年中预算削减 32 亿澳元：2027 年 4 月起按季度递减，计划 2030 年 1 月 1 日结束"
+   }
+  },
+  {
+   "id": "au-cmpti",
+   "oeil": "",
+   "jurisdiction": "au",
+   "ptype": "minerals",
+   "local": true,
+   "act": {
+    "kind": "nat-act",
+    "ref": "关键矿产生产税收激励（“澳大利亚未来制造”）",
+    "status": "adopted",
+    "url": "https://www.dcceew.gov.au/",
+    "statusNote": "适用于 2027–28 至 2039–40 财年",
+    "basis": "对在澳加工和精炼关键矿产的成本给予 10% 可退还税收抵免"
+   },
+   "nameZh": "澳大利亚关键矿产加工税收激励",
+   "shortZh": "澳大利亚关键矿产激励",
+   "category": "au",
+   "relevance": "core",
+   "tags": [
+    "关键矿产",
+    "锂",
+    "加工"
+   ],
+   "summaryZh": "“澳大利亚未来制造”计划下的关键矿产生产税收激励，对在澳大利亚加工和精炼锂、镍、稀土等 31 种关键矿产的合格成本给予 10% 可退还税收抵免，适用于 2027–28 至 2039–40 财年，每个项目最长 10 年。目的是把锂辉石等原料的加工环节留在澳大利亚，减少对中国精炼的依赖。",
+   "impactZh": [
+    "澳大利亚锂辉石出口中国的格局可能逐步改变",
+    "中国企业参与澳大利亚加工项目须经外资审查"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接影响电池原料来源",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2027-07-01",
+     "kind": "apply",
+     "label": "激励开始适用（2027–28 财年）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "澳大利亚气候变化能源环境水务部",
+    "url": "https://www.dcceew.gov.au/",
+    "items": [],
+    "outlook": "适用于 2027–28 至 2039–40 财年"
+   }
+  },
+  {
+   "id": "sa-localisation",
+   "oeil": "",
+   "jurisdiction": "sa",
+   "ptype": "invest",
+   "local": true,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "政府采购本地含量要求与电动车、储能本地化",
+    "status": "adopted",
+    "url": "https://en.wikipedia.org/wiki/Ceer_Motors",
+    "statusNote": "电动车和储能的本地含量最低比例各方报道不一（待核实）",
+    "basis": "《沙特 2030 愿景》；地方含量与政府采购局（LCGPA）"
+   },
+   "nameZh": "沙特本地含量要求与电动车、储能本地化",
+   "shortZh": "沙特本地化要求",
+   "category": "sa",
+   "relevance": "core",
+   "tags": [
+    "本地含量",
+    "政府采购",
+    "储能"
+   ],
+   "summaryZh": "沙特通过地方含量与政府采购局在政府和国企采购中设定本地含量要求，并以主权基金项目推动电动车和储能本地化：国家电动车品牌 Ceer 签署 55 亿里亚尔供应协议，其中 80% 给沙特企业；Lucid 在当地设厂。储能方面，沙特电力公司等大规模招标主要由中国企业供货，2026 年起已有中国储能企业与本地伙伴合资建设储能系统工厂。本地含量按在沙特境内创造的价值计算，而非电芯产地。",
+   "impactZh": [
+    "在沙特设立系统集成或组装工厂有助于满足本地含量要求",
+    "中国储能企业是沙特大型储能项目的主要供应商"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "本地电芯产能尚未形成",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-02-01",
+     "kind": "info",
+     "label": "Ceer 签署约 9.86 亿美元本地化供应协议（据报道）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "沙特地方含量与政府采购局（LCGPA）等",
+    "url": "https://en.wikipedia.org/wiki/Ceer_Motors",
+    "items": [
+     {
+      "date": "2026-02-01",
+      "lane": "sa",
+      "text": "Ceer 签署约 9.86 亿美元本地化供应协议（据报道）",
+      "verified": false
+     }
+    ],
+    "outlook": "电动车和储能的本地含量最低比例各方报道不一（待核实）"
+   }
+  },
+  {
+   "id": "ae-icv",
+   "oeil": "",
+   "jurisdiction": "ae",
+   "ptype": "invest",
+   "local": true,
+   "act": {
+    "kind": "nat-scheme",
+    "ref": "国家“国内价值”（ICV）计划（2026 年内阁第 150 号决议）",
+    "status": "adopted",
+    "url": "https://moiat.gov.ae/en/icv",
+    "statusNote": "2026 年新决议取代 2021 年第 72 号决议，由激励型转向更具约束力的要求",
+    "basis": "政府和国企采购按国内价值评分"
+   },
+   "nameZh": "阿联酋“国内价值”（ICV）采购计划",
+   "shortZh": "阿联酋 ICV 计划",
+   "category": "ae",
+   "relevance": "core",
+   "tags": [
+    "本地化",
+    "政府采购",
+    "储能"
+   ],
+   "summaryZh": "阿联酋 ICV 计划按供应商在国内的支出、雇佣、投资等计算“国内价值”分数，用于政府和国企（如 ADNOC）采购评标；ADNOC 计划 2030 年前采购 900 亿迪拉姆本地制造产品。2026 年内阁第 150 号决议批准新的国家 ICV 计划，取代 2021 年第 72 号决议，并从激励型转向更具约束力的要求。储能方面，马斯达尔的全天候光储项目（5.2 GW 光伏加 19 GWh 储能）由比亚迪、阳光电源等中国企业供货。",
+   "impactZh": [
+    "在阿联酋设立本地实体和产能有助于提高 ICV 分数",
+    "中国储能企业已是阿联酋大型项目的主要供应商"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-04-01",
+     "kind": "adopt",
+     "label": "内阁批准新的国家 ICV 计划（第 150 号决议，日期待核实）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "阿联酋工业和先进技术部（MoIAT）",
+    "url": "https://moiat.gov.ae/en/icv",
+    "items": [
+     {
+      "date": "2026-04-01",
+      "lane": "ae",
+      "text": "内阁批准新的国家 ICV 计划（第 150 号决议，日期待核实）",
+      "verified": false
+     }
+    ],
+    "outlook": "2026 年新决议取代 2021 年第 72 号决议，由激励型转向更具约束力的要求"
+   }
+  },
+  {
+   "id": "ma-battery-hub",
+   "oeil": "",
+   "jurisdiction": "ma",
+   "ptype": "incentive",
+   "local": false,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "《投资宪章》（2022）与电池产业园区激励",
+    "status": "adopted",
+    "url": "https://www.pv-magazine.com/2026/08/03/morocco-hosts-africas-first-battery-manufacturing-plant/",
+    "statusNote": "国轩高科盖尼特拉电池厂 2026 年接近投产，非洲开发银行 7 月批准 1 亿欧元贷款",
+    "basis": "投资补贴、工业加速区税收优惠"
+   },
+   "nameZh": "摩洛哥电池产业投资激励与中国企业布局",
+   "shortZh": "摩洛哥电池产业激励",
+   "category": "ma",
+   "relevance": "core",
+   "tags": [
+    "投资激励",
+    "电池工厂",
+    "对欧出口"
+   ],
+   "summaryZh": "摩洛哥以 2022 年《投资宪章》补贴、工业加速区五年企业所得税减免和自贸区优惠吸引电池项目，并在乔尔夫拉斯法尔设立 283 公顷电池专属园区。国轩高科在盖尼特拉建设非洲首座电池超级工厂，2026 年接近投产，非洲开发银行 2026 年 7 月批准 1 亿欧元贷款；贝特瑞、中伟股份等中国企业布局负极、正极前驱体和回收项目。摩洛哥与欧盟、美国均有自贸协定，但美国 FEOC 规则限制中国控股工厂的产品享受美国税收抵免。",
+   "impactZh": [
+    "摩洛哥是中国电池产业链对欧出口的重要基地",
+    "对美出口难以利用美摩自贸协定，因受 FEOC 和 301 规则限制"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "中国电池企业在摩洛哥设厂服务欧洲",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "核算对欧出口的原产地和碳足迹"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-07-15",
+     "kind": "info",
+     "label": "非洲开发银行批准 1 亿欧元贷款支持国轩项目（日期待核实）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "摩洛哥投资部 / AMDIE",
+    "url": "https://www.pv-magazine.com/2026/08/03/morocco-hosts-africas-first-battery-manufacturing-plant/",
+    "items": [
+     {
+      "date": "2026-07-15",
+      "lane": "ma",
+      "text": "非洲开发银行批准 1 亿欧元贷款支持国轩项目（日期待核实）",
+      "verified": false
+     }
+    ],
+    "outlook": "国轩高科盖尼特拉电池厂 2026 年接近投产，非洲开发银行 7 月批准 1 亿欧元贷款"
+   }
+  },
+  {
+   "id": "my-ev-duty",
+   "oeil": "",
+   "jurisdiction": "my",
+   "ptype": "trade",
+   "local": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "电动车整车（CBU）进口免税期结束与散件（CKD）免税延续",
+    "status": "adopted",
+    "url": "https://www.lowyat.net/2026/398651/miti-no-plans-to-reverse-cbu-ev-policy/",
+    "statusNote": "CBU 免税 2025-12-31 结束；CKD 免除进口税、消费税和销售税至 2027-12-31",
+    "basis": "投资贸易工业部电动车激励政策"
+   },
+   "nameZh": "马来西亚电动车进口免税调整：整车收紧、散件延续",
+   "shortZh": "马来西亚电动车关税",
+   "category": "my",
+   "relevance": "core",
+   "tags": [
+    "关税",
+    "本地组装",
+    "CKD"
+   ],
+   "summaryZh": "马来西亚对整车进口电动车的全额免税于 2025 年 12 月 31 日结束。中国产整车依《中国—东盟自贸协定》适用较低进口税（据报道 5%），另加 10% 消费税和 10% 销售税；本地组装（CKD）电动车继续免除进口税、消费税和销售税至 2027 年 12 月 31 日。另有报道称 2026 年起整车进口电动车设最低售价 25 万林吉特（待核实）。投资贸易工业部表示无意撤回新政策。",
+   "impactZh": [
+    "中国品牌转向在马来西亚本地组装",
+    "2027 年底前是 CKD 免税窗口期"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "本地组装带动电池包需求",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-12-31",
+     "kind": "deadline",
+     "label": "CBU 电动车免税结束"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "deadline",
+     "label": "CKD 电动车免税结束"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "马来西亚投资贸易工业部（MITI）",
+    "url": "https://www.lowyat.net/2026/398651/miti-no-plans-to-reverse-cbu-ev-policy/",
+    "items": [
+     {
+      "date": "2025-12-31",
+      "lane": "my",
+      "text": "CBU 电动车免税结束"
+     }
+    ],
+    "outlook": "CBU 免税 2025-12-31 结束；CKD 免除进口税、消费税和销售税至 2027-12-31"
+   }
+  },
+  {
+   "id": "za-12v",
+   "oeil": "",
+   "jurisdiction": "za",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《所得税法》第 12V 条：电动车和氢能车生产投资 150% 扣除",
+    "status": "adopted",
+    "url": "https://investmentpolicy.unctad.org/investment-policy-monitor/measures/4902/south-africa-introduces-an-investment-allowance-for-new-investments-in-production-of-electric-vehicles",
+    "statusNote": "2026-03-01 起适用；汽车生产与发展计划（APDP）正在复审",
+    "basis": "对生产纯电动车、氢能车及其零部件（含电池）的新投资给予 150% 税前扣除"
+   },
+   "nameZh": "南非电动车生产投资 150% 税收扣除",
+   "shortZh": "南非电动车投资激励",
+   "category": "za",
+   "relevance": "core",
+   "tags": [
+    "投资激励",
+    "电动车生产",
+    "电池"
+   ],
+   "summaryZh": "南非 2023 年预算宣布、2025 年立法的第 12V 条自 2026 年 3 月 1 日起允许车企对生产纯电动车、氢能车及其电池等零部件的新厂房和设备投资按 150% 税前扣除。南非汽车产业以对欧出口为主，激励旨在应对欧洲电动化后的出口风险。截至 2026 年 9 月尚无车企宣布据此投资；进口电动车关税（据报道 25%）高于燃油车，政府讨论是否调整对中国车的关税。",
+   "impactZh": [
+    "在南非生产电动车和电池可获税收优惠，但市场规模有限",
+    "对中国整车关税可能调整"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "电池生产投资同样适用",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "评估为南非出口型车企配套电池包"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-03-01",
+     "kind": "apply",
+     "label": "第 12V 条投资扣除开始适用"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "南非税务局 / 贸工部",
+    "url": "https://investmentpolicy.unctad.org/investment-policy-monitor/measures/4902/south-africa-introduces-an-investment-allowance-for-new-investments-in-production-of-electric-vehicles",
+    "items": [
+     {
+      "date": "2026-03-01",
+      "lane": "za",
+      "text": "第 12V 条投资扣除开始适用"
+     }
+    ],
+    "outlook": "2026-03-01 起适用；汽车生产与发展计划（APDP）正在复审"
+   }
+  },
+  {
+   "id": "cl-lithium",
+   "oeil": "",
+   "jurisdiction": "cl",
+   "ptype": "minerals",
+   "local": true,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "国家锂战略（2023）与 CORFO 优惠价锂供应机制",
+    "status": "adopted",
+    "url": "https://www.mining.com/?p=1178292",
+    "statusNote": "Codelco 与 SQM 合资（NovaAndino）2026 年 1 月完成；比亚迪、青山退出智利锂加工项目，CORFO 取消比亚迪资格",
+    "basis": "国家主导锂资源开发；向在智利增值加工的企业提供优惠价碳酸锂"
+   },
+   "nameZh": "智利国家锂战略与增值加工要求",
+   "shortZh": "智利锂政策",
+   "category": "cl",
+   "relevance": "core",
+   "tags": [
+    "锂",
+    "国家控股",
+    "优惠价供应"
+   ],
+   "summaryZh": "智利 2023 年 4 月公布国家锂战略，由国家主导锂资源开发：Codelco 与 SQM 组建的合资企业（NovaAndino）在最高法院 2026 年 1 月驳回天齐锂业上诉后完成，Codelco 控股 2031 年后的阿塔卡马盐湖开发。CORFO 要求锂生产商以优惠价向在智利投资正极、电池等增值项目的“专业生产商”供应碳酸锂；比亚迪和青山（永青科技）曾获资格，但因锂价下跌等原因退出，CORFO 于 2026 年 1 月取消比亚迪资格，并准备新一轮招标。卡斯特政府 2026 年 3 月就任后基本延续现有框架。",
+   "impactZh": [
+    "在智利获取锂资源须与国家企业合作",
+    "优惠价锂附带在智利增值加工的义务，中国企业已有退出案例"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接影响锂原料",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2023-04-20",
+     "kind": "adopt",
+     "label": "公布国家锂战略"
+    },
+    {
+     "date": "2026-01-27",
+     "kind": "info",
+     "label": "CORFO 取消比亚迪“专业生产商”资格（日期待核实）",
+     "verified": false
+    },
+    {
+     "date": "2026-03-11",
+     "kind": "info",
+     "label": "卡斯特政府就任"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "智利生产促进局（CORFO）/ 政府",
+    "url": "https://www.mining.com/?p=1178292",
+    "items": [
+     {
+      "date": "2023-04-20",
+      "lane": "cl",
+      "text": "公布国家锂战略"
+     },
+     {
+      "date": "2026-01-27",
+      "lane": "cl",
+      "text": "CORFO 取消比亚迪“专业生产商”资格（日期待核实）",
+      "verified": false
+     },
+     {
+      "date": "2026-03-11",
+      "lane": "cl",
+      "text": "卡斯特政府就任"
+     }
+    ],
+    "outlook": "Codelco 与 SQM 合资（NovaAndino）2026 年 1 月完成；比亚迪、青山退出智利锂加工项目，CORFO 取消比亚迪资格"
+   }
+  },
+  {
+   "id": "ar-rigi",
+   "oeil": "",
+   "jurisdiction": "ar",
+   "ptype": "invest",
+   "local": false,
+   "act": {
+    "kind": "nat-act",
+    "ref": "大型投资激励制度（RIGI，第 27.742 号法律）",
+    "status": "adopted",
+    "url": "https://www.miningweekly.com/article/lithium-argentina-secures-rigi-approval-for-its-cauchari-olaroz-expansion-2026-05-15",
+    "statusNote": "锂项目可免资本品进口关税，获批三年后免出口关税；赣锋参与的考查里-奥拉罗斯二期 2026 年 5 月获批",
+    "basis": "对大型投资提供税收、关税、外汇和法律稳定性保障"
+   },
+   "nameZh": "阿根廷大型投资激励制度（RIGI）与锂项目",
+   "shortZh": "阿根廷 RIGI",
+   "category": "ar",
+   "relevance": "core",
+   "tags": [
+    "锂",
+    "投资激励",
+    "出口关税"
+   ],
+   "summaryZh": "阿根廷 2024 年通过第 27.742 号法律设立 RIGI，为大型投资提供降低企业所得税、资本品免进口关税、获批三年后免出口关税、外汇自由和 30 年法律稳定性等保障。锂资源归各省所有，项目仍须缴纳省级权益金。赣锋锂业与美洲锂业合作的考查里-奥拉罗斯二期于 2026 年 5 月获批，截至当时共 16 个项目获批；赣锋控股的萨尔塔省 PPG 项目已提交申请。",
+   "impactZh": [
+    "中国锂企在阿根廷扩产可获长期税收和法律稳定性保障",
+    "阿根廷是中国锂企海外资源布局最集中的国家之一"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "间接影响锂原料",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": []
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-07-08",
+     "kind": "adopt",
+     "label": "第 27.742 号法律公布（含 RIGI）"
+    },
+    {
+     "date": "2026-05-15",
+     "kind": "info",
+     "label": "考查里-奥拉罗斯二期获 RIGI 批准"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "阿根廷经济部",
+    "url": "https://www.miningweekly.com/article/lithium-argentina-secures-rigi-approval-for-its-cauchari-olaroz-expansion-2026-05-15",
+    "items": [
+     {
+      "date": "2024-07-08",
+      "lane": "ar",
+      "text": "第 27.742 号法律公布（含 RIGI）"
+     },
+     {
+      "date": "2026-05-15",
+      "lane": "ar",
+      "text": "考查里-奥拉罗斯二期获 RIGI 批准"
+     }
+    ],
+    "outlook": "锂项目可免资本品进口关税，获批三年后免出口关税；赣锋参与的考查里-奥拉罗斯二期 2026 年 5 月获批"
+   }
+  },
+  {
+   "id": "in-bis-crs",
+   "oeil": "",
+   "jurisdiction": "in",
+   "ptype": "product",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "《电子和 IT 产品（强制注册要求）令》（2021）及 IS 16046 锂电池标准",
+    "status": "adopted",
+    "url": "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-ii-registration-scheme/",
+    "statusNote": "电子信息技术部 2026-02-03 令要求对锂电芯和电池的额定容量进行强制核查测试",
+    "basis": "BIS 强制注册制度（CRS）"
+   },
+   "nameZh": "印度锂电池 BIS 强制注册与容量核查",
+   "shortZh": "印度 BIS 锂电池认证",
+   "category": "in",
+   "relevance": "core",
+   "tags": [
+    "认证",
+    "BIS",
+    "锂电池"
+   ],
+   "summaryZh": "在印度销售或进口的密封锂电芯和电池须按 IS 16046（第 2 部分）完成 BIS 强制注册，进口产品同样适用，海关凭注册放行。由于发现额定容量虚标，电子信息技术部 2026 年 2 月 3 日下令对锂电芯和电池的额定容量进行强制核查测试，BIS 随后发布实施指南并立即生效。BIS 注册审核周期较长，是中国电池企业进入印度市场的主要合规门槛之一。",
+   "impactZh": [
+    "对印出口锂电芯和电池须提前完成 BIS 注册和容量测试",
+    "注册周期影响新产品上市节奏"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "对印出口电芯和电池的准入前提",
+    "segments": [],
+    "compliance": [
+     "完成 IS 16046 注册和额定容量核查测试"
+    ],
+    "access": [],
+    "support": [],
+    "actions": [
+     "预留注册和测试周期"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-02-03",
+     "kind": "amend",
+     "label": "电子信息技术部下令强制核查额定容量"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "印度电子信息技术部 / BIS",
+    "url": "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-ii-registration-scheme/",
+    "items": [
+     {
+      "date": "2026-02-03",
+      "lane": "in",
+      "text": "电子信息技术部下令强制核查额定容量"
+     }
+    ],
+    "outlook": "电子信息技术部 2026-02-03 令要求对锂电芯和电池的额定容量进行强制核查测试"
+   }
   }
 ];
 
@@ -7818,5 +8739,15 @@ window.CATEGORIES = {
   tr:        { zh: "土耳其", color: "tr" },
   br:        { zh: "巴西", color: "br" },
   mx:        { zh: "墨西哥", color: "mx" },
-  ca:        { zh: "加拿大", color: "ca" }
+  ca:        { zh: "加拿大", color: "ca" },
+  jp:        { zh: "日本", color: "jp" },
+  kr:        { zh: "韩国", color: "kr" },
+  au:        { zh: "澳大利亚", color: "au" },
+  sa:        { zh: "沙特阿拉伯", color: "sa" },
+  ae:        { zh: "阿联酋", color: "ae" },
+  ma:        { zh: "摩洛哥", color: "ma" },
+  my:        { zh: "马来西亚", color: "my" },
+  za:        { zh: "南非", color: "za" },
+  cl:        { zh: "智利", color: "cl" },
+  ar:        { zh: "阿根廷", color: "ar" }
 };

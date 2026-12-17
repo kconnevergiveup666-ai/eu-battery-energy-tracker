@@ -25,7 +25,17 @@ window.CURATED_EN = {
   "tr": "Türkiye",
   "br": "Brazil",
   "mx": "Mexico",
-  "ca": "Canada"
+  "ca": "Canada",
+  "jp": "Japan",
+  "kr": "South Korea",
+  "au": "Australia",
+  "sa": "Saudi Arabia",
+  "ae": "United Arab Emirates",
+  "ma": "Morocco",
+  "my": "Malaysia",
+  "za": "South Africa",
+  "cl": "Chile",
+  "ar": "Argentina"
  },
  "batteries": {
   "name": "Batteries and Waste Batteries Regulation",
@@ -5473,6 +5483,550 @@ window.CURATED_EN = {
    "ref": "Investment Canada Act policy on state-owned investment in critical minerals (2022)",
    "statusNote": "Investments by foreign state-owned or state-influenced firms in critical minerals approved only in exceptional cases",
    "basis": "National security review"
+  }
+ },
+ "jp-cev": {
+  "name": "Japan CEV subsidy: scored on economic security and battery sourcing",
+  "short": "Japan CEV subsidy",
+  "tags": [
+   "Purchase subsidy",
+   "Economic security",
+   "Battery sourcing"
+  ],
+  "summary": "Since 2024 Japan's CEV subsidy has been scored on charging networks, after-sales and cybersecurity; the April 2026 revision ties about half the score to economic security, including sourcing from certified battery makers. BYD models reportedly fell to about ¥150,000 per vehicle while Toyota's bZ4X can get up to ¥1.3 million; other brands' models using BYD batteries are also due to get less from 2027 (to be verified).",
+  "impact": [
+   "Chinese EV brands lose price competitiveness in Japan",
+   "Japanese carmakers buying Chinese batteries risk lower subsidies, raising pressure to diversify away from China"
+  ],
+  "bi": {
+   "levelNote": "Battery origin directly affects vehicle subsidies",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Chinese batteries in Japanese models may lower their subsidies"
+   ],
+   "support": [],
+   "actions": [
+    "Watch the certified battery maker list and scoring rules"
+   ]
+  },
+  "milestones": [
+   "Revised CEV scoring applies",
+   "Subsidies for models with BYD batteries fall (reported)"
+  ],
+  "tracking": {
+   "source": "METI (Japan)",
+   "items": [
+    "Revised CEV scoring applies"
+   ],
+   "outlook": "Since April 2026 about half the score relates to economic security, and BYD models' subsidies fell sharply"
+  },
+  "act": {
+   "ref": "Clean Energy Vehicle (CEV) purchase subsidy (revised April 2026)",
+   "statusNote": "Since April 2026 about half the score relates to economic security, and BYD models' subsidies fell sharply",
+   "basis": "METI subsidy whose scoring includes battery supply-chain stability under the Economic Security Promotion Act"
+  }
+ },
+ "jp-storage-sec": {
+  "name": "Japan storage grid cybersecurity rules and subsidies",
+  "short": "Japan storage cybersecurity",
+  "tags": [
+   "Storage",
+   "Cybersecurity",
+   "Subsidy"
+  ],
+  "summary": "Japan supports grid storage through the long-term decarbonisation auction and METI and Tokyo subsidies. METI has reportedly decided that solar and storage newly connected from April 2027 must meet grid-code cybersecurity requirements (October 2027 for low-voltage connections, to be verified), and its battery strategy revised in June 2026 stresses differentiating domestic from overseas batteries. There is no explicit official rule yet restricting Chinese cells.",
+  "impact": [
+   "Chinese storage systems entering Japan must pass cybersecurity certification",
+   "Subsidies and auctions may favour domestic or allied batteries"
+  ],
+  "bi": {
+   "levelNote": "Storage cell origin may affect subsidy eligibility",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Newly connected storage must meet cybersecurity rules (reported)"
+  ],
+  "tracking": {
+   "source": "METI (Japan)",
+   "items": [],
+   "outlook": "Reportedly, solar and storage newly connected from April 2027 must meet grid-code cybersecurity requirements"
+  },
+  "act": {
+   "ref": "Grid-connected storage cybersecurity requirements and storage subsidies (METI)",
+   "statusNote": "Reportedly, solar and storage newly connected from April 2027 must meet grid-code cybersecurity requirements",
+   "basis": "Grid code and subsidy conditions"
+  }
+ },
+ "kr-ev-subsidy": {
+  "name": "South Korea EV subsidies: energy density and industrial contribution scoring",
+  "short": "Korea EV subsidy",
+  "tags": [
+   "Purchase subsidy",
+   "LFP",
+   "E-buses"
+  ],
+  "summary": "Korea's EV subsidies have long varied with range, efficiency, battery energy density and recyclability, which disadvantages LFP models. In 2026 e-bus subsidies added an energy-density coefficient, cutting support for low-density models; Chinese buses' subsidies are estimated to be more than halved. Passenger-car subsidies are moving to a composite score including 'industrial contribution' such as work with local suppliers and technology transfer; from July 2026 carmakers must show EV fire insurance to stay eligible.",
+  "impact": [
+   "Chinese buses and cars with LFP batteries get markedly less",
+   "Local sourcing and technology cooperation will affect subsidy levels"
+  ],
+  "bi": {
+   "levelNote": "LFP batteries are disadvantaged",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess higher-density products for Korea"
+   ]
+  },
+  "milestones": [
+   "2026 subsidy scheme applies (e-bus energy-density coefficient)",
+   "EV fire insurance proof required"
+  ],
+  "tracking": {
+   "source": "Korean climate-energy and industry ministries",
+   "items": [
+    "2026 subsidy scheme applies (e-bus energy-density coefficient)",
+    "EV fire insurance proof required"
+   ],
+   "outlook": "E-bus subsidies use an energy-density coefficient that reportedly more than halves LFP models' support; passenger cars to add an 'industrial contribution' score"
+  },
+  "act": {
+   "ref": "2026 EV purchase subsidy scheme",
+   "statusNote": "E-bus subsidies use an energy-density coefficient that reportedly more than halves LFP models' support; passenger cars to add an 'industrial contribution' score",
+   "basis": "Paid according to energy density, industrial contribution and other scores"
+  }
+ },
+ "kr-ess-ccm": {
+  "name": "South Korea ESS central contract market: non-price scoring favours domestic industry",
+  "short": "Korea ESS tenders",
+  "tags": [
+   "Storage",
+   "Tenders",
+   "Localisation"
+  ],
+  "summary": "Korea tenders storage centrally through the Korea Power Exchange, awarding 15-year contracts. Round two shifted the price/non-price split from 60:40 to 50:50, making domestic industrial contribution, including local cells, decisive as Samsung SDI, LG Energy Solution and SK On competed; round three is reportedly 1,180 MW.",
+  "impact": [
+   "Chinese storage batteries can hardly win directly",
+   "Korean makers' LFP storage products still rely mostly on Chinese cathode materials"
+  ],
+  "bi": {
+   "levelNote": "Domestic cell makers are favoured",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Round two moves to a 50:50 price/non-price split (reported)"
+  ],
+  "tracking": {
+   "source": "Korean climate-energy and industry ministries",
+   "items": [
+    "Round two moves to a 50:50 price/non-price split (reported)"
+   ],
+   "outlook": "Round two moved the price/non-price split from 60:40 to 50:50, making domestic contribution decisive; round three is 1,180 MW (reported)"
+  },
+  "act": {
+   "ref": "ESS central contract market (15-year Korea Power Exchange contracts)",
+   "statusNote": "Round two moved the price/non-price split from 60:40 to 50:50, making domestic contribution decisive; round three is 1,180 MW (reported)",
+   "basis": "Centralised government tenders for storage capacity"
+  }
+ },
+ "au-chbp": {
+  "name": "Australia Cheaper Home Batteries Program",
+  "short": "Australia home battery rebate",
+  "tags": [
+   "Home storage",
+   "Subsidy",
+   "STCs"
+  ],
+  "summary": "Since 1 July 2025 Australia has given about 30% off home and small-business battery installs through STCs. In December 2025 funding grew from AUD 2.3bn to AUD 7.2bn, aiming for over 2 million systems by 2030; from 1 May 2026 the STC factor fell to 6.8 with size tiers tapering above 14 kWh. The December 2026 MYEFO cut AUD 3.2bn: support for the 14–28 kWh band falls from 60% to 30% (from March 2027, to be verified), step-downs become quarterly from April 2027, and the programme ends on 1 January 2030. There are no rules on battery origin.",
+  "impact": [
+   "Australia is a major market for Chinese home storage, and tapering will slow demand",
+   "There are no origin limits, so Chinese products compete on equal terms"
+  ],
+  "bi": {
+   "levelNote": "Home storage cell demand follows subsidy timing",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Programme starts",
+   "STC factor cut to 6.8 with size tiers",
+   "Mid-year update cuts AUD 3.2bn",
+   "Quarterly step-downs begin",
+   "Programme ends"
+  ],
+  "tracking": {
+   "source": "DCCEEW (Australia)",
+   "items": [
+    "Programme starts",
+    "STC factor cut to 6.8 with size tiers",
+    "Mid-year update cuts AUD 3.2bn"
+   ],
+   "outlook": "December 2026 mid-year update cut AUD 3.2bn: quarterly step-downs from April 2027, ending 1 January 2030"
+  },
+  "act": {
+   "ref": "Cheaper Home Batteries Program",
+   "statusNote": "December 2026 mid-year update cut AUD 3.2bn: quarterly step-downs from April 2027, ending 1 January 2030",
+   "basis": "About 30% off home and small-business batteries via small-scale technology certificates (STCs)"
+  }
+ },
+ "au-cmpti": {
+  "name": "Australia critical minerals processing tax incentive",
+  "short": "Australia critical minerals incentive",
+  "tags": [
+   "Critical minerals",
+   "Lithium",
+   "Processing"
+  ],
+  "summary": "Under Future Made in Australia, the Critical Minerals Production Tax Incentive gives a 10% refundable offset on eligible processing and refining costs for 31 critical minerals, including lithium, nickel and rare earths, from 2027–28 to 2039–40, for up to 10 years per project. The aim is to keep processing of spodumene and other feedstock in Australia and reduce reliance on Chinese refining.",
+  "impact": [
+   "The pattern of shipping Australian spodumene to China may gradually change",
+   "Chinese participation in Australian processing faces foreign investment review"
+  ],
+  "bi": {
+   "levelNote": "Indirect effect on raw-material sourcing",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Incentive applies (2027–28)"
+  ],
+  "tracking": {
+   "source": "DCCEEW (Australia)",
+   "items": [],
+   "outlook": "Applies from 2027–28 to 2039–40"
+  },
+  "act": {
+   "ref": "Critical Minerals Production Tax Incentive (Future Made in Australia)",
+   "statusNote": "Applies from 2027–28 to 2039–40",
+   "basis": "10% refundable tax offset on processing and refining costs for critical minerals in Australia"
+  }
+ },
+ "sa-localisation": {
+  "name": "Saudi Arabia local content and EV and storage localisation",
+  "short": "Saudi localisation",
+  "tags": [
+   "Local content",
+   "Government procurement",
+   "Storage"
+  ],
+  "summary": "Saudi Arabia sets local-content rules in government and state-owned procurement through the LCGPA and uses sovereign-fund projects to localise EVs and storage: national EV brand Ceer signed SAR 5.5bn in supply deals, 80% with Saudi firms, and Lucid builds locally. Large storage tenders are mostly supplied by Chinese firms, and from 2026 Chinese storage companies have formed joint ventures with local partners to build system factories. Local content is scored on value added in the Kingdom rather than cell origin.",
+  "impact": [
+   "System integration or assembly plants in Saudi Arabia help meet local-content rules",
+   "Chinese storage firms are the main suppliers to large Saudi projects"
+  ],
+  "bi": {
+   "levelNote": "Local cell capacity is not yet in place",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Ceer signs about USD 986m in localisation deals (reported)"
+  ],
+  "tracking": {
+   "source": "LCGPA and other Saudi agencies",
+   "items": [
+    "Ceer signs about USD 986m in localisation deals (reported)"
+   ],
+   "outlook": "Reported local-content minimums for EVs and storage vary (to be verified)"
+  },
+  "act": {
+   "ref": "Local content in government procurement and localisation of EVs and storage",
+   "statusNote": "Reported local-content minimums for EVs and storage vary (to be verified)",
+   "basis": "Saudi Vision 2030; Local Content and Government Procurement Authority (LCGPA)"
+  }
+ },
+ "ae-icv": {
+  "name": "UAE In-Country Value (ICV) procurement programme",
+  "short": "UAE ICV programme",
+  "tags": [
+   "Localisation",
+   "Government procurement",
+   "Storage"
+  ],
+  "summary": "The UAE's ICV programme scores suppliers on local spending, hiring and investment for government and state-owned procurement such as ADNOC's, which plans to buy AED 90bn of locally made products by 2030. Cabinet Resolution No. 150 of 2026 approved a new national ICV programme replacing Resolution No. 72 of 2021, moving from incentives to firmer requirements. Masdar's round-the-clock project (5.2 GW of solar with 19 GWh of storage) is supplied by Chinese firms including BYD and Sungrow.",
+  "impact": [
+   "Local entities and capacity in the UAE raise ICV scores",
+   "Chinese storage firms already supply the UAE's largest projects"
+  ],
+  "bi": {
+   "levelNote": "Indirect effect",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Cabinet approves the new national ICV programme (Resolution No. 150 (date to be verified))"
+  ],
+  "tracking": {
+   "source": "MoIAT (UAE)",
+   "items": [
+    "Cabinet approves the new national ICV programme (Resolution No. 150 (date to be verified))"
+   ],
+   "outlook": "The 2026 resolution replaces Resolution No. 72 of 2021, moving from incentives towards firmer requirements"
+  },
+  "act": {
+   "ref": "National In-Country Value (ICV) Programme (Cabinet Resolution No. 150 of 2026)",
+   "statusNote": "The 2026 resolution replaces Resolution No. 72 of 2021, moving from incentives towards firmer requirements",
+   "basis": "Government and state-owned procurement scored on in-country value"
+  }
+ },
+ "ma-battery-hub": {
+  "name": "Morocco battery investment incentives and Chinese projects",
+  "short": "Morocco battery incentives",
+  "tags": [
+   "Investment incentive",
+   "Battery plant",
+   "Exports to Europe"
+  ],
+  "summary": "Morocco draws battery projects with Investment Charter grants (2022), five-year corporate tax holidays in industrial acceleration zones and free-zone benefits, and has set aside a 283-hectare battery park at Jorf Lasfar. Gotion is building Africa's first battery gigafactory in Kenitra, close to production in 2026, backed by a €100m African Development Bank loan approved in July 2026; BTR, CNGR and other Chinese firms are developing anode, precursor and recycling projects. Morocco has FTAs with both the EU and the US, but US FEOC rules keep products from Chinese-controlled plants out of US tax credits.",
+  "impact": [
+   "Morocco is a key base for Chinese battery supply chains serving Europe",
+   "US exports can hardly use the US–Morocco FTA because of FEOC and Section 301 rules"
+  ],
+  "bi": {
+   "levelNote": "Chinese cell makers build in Morocco to serve Europe",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check origin and carbon footprint for EU exports"
+   ]
+  },
+  "milestones": [
+   "AfDB approves €100m loan for the Gotion project (date to be verified)"
+  ],
+  "tracking": {
+   "source": "Morocco Ministry of Investment / AMDIE",
+   "items": [
+    "AfDB approves €100m loan for the Gotion project (date to be verified)"
+   ],
+   "outlook": "Gotion's Kenitra plant neared production in 2026, with a €100m AfDB loan approved in July"
+  },
+  "act": {
+   "ref": "Investment Charter (2022) and battery industrial zone incentives",
+   "statusNote": "Gotion's Kenitra plant neared production in 2026, with a €100m AfDB loan approved in July",
+   "basis": "Investment grants and industrial acceleration zone tax benefits"
+  }
+ },
+ "my-ev-duty": {
+  "name": "Malaysia EV duty changes: CBU tightened, CKD extended",
+  "short": "Malaysia EV duties",
+  "tags": [
+   "Tariffs",
+   "Local assembly",
+   "CKD"
+  ],
+  "summary": "Malaysia's full exemption for imported CBU EVs ended on 31 December 2025. Chinese-built CBUs pay a lower import duty under ACFTA (reportedly 5%) plus 10% excise and 10% sales tax, while locally assembled CKD EVs remain exempt from import duty, excise and sales tax until 31 December 2027. A minimum price of RM250,000 for CBU EVs from 2026 has also been reported (to be verified). MITI says it will not reverse the policy.",
+  "impact": [
+   "Chinese brands shift to local assembly in Malaysia",
+   "End-2027 is the CKD tax-free window"
+  ],
+  "bi": {
+   "levelNote": "Local assembly creates pack demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "CBU EV exemption ends",
+   "CKD EV exemption ends"
+  ],
+  "tracking": {
+   "source": "MITI (Malaysia)",
+   "items": [
+    "CBU EV exemption ends"
+   ],
+   "outlook": "CBU exemptions ended 31 Dec 2025; CKD exempt from import, excise and sales tax to 31 Dec 2027"
+  },
+  "act": {
+   "ref": "End of CBU EV import exemptions and continued CKD exemptions",
+   "statusNote": "CBU exemptions ended 31 Dec 2025; CKD exempt from import, excise and sales tax to 31 Dec 2027",
+   "basis": "MITI EV incentive policy"
+  }
+ },
+ "za-12v": {
+  "name": "South Africa 150% tax allowance for EV production",
+  "short": "South Africa EV allowance",
+  "tags": [
+   "Investment incentive",
+   "EV production",
+   "Batteries"
+  ],
+  "summary": "Section 12V, announced in the 2023 Budget and legislated in 2025, lets carmakers deduct 150% of new plant and equipment investment for producing battery-electric and hydrogen vehicles and parts such as batteries from 1 March 2026. South Africa's auto industry is export-led, mainly to Europe, and the allowance aims to protect those exports as Europe electrifies. As of September 2026 no carmaker had announced an investment under it; imported EVs pay a higher duty (reportedly 25%) than combustion cars, and tariffs on Chinese vehicles are under discussion.",
+  "impact": [
+   "EV and battery production in South Africa gets tax relief, but the market is small",
+   "Duties on Chinese vehicles may change"
+  ],
+  "bi": {
+   "levelNote": "Battery production investment also qualifies",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess pack supply for export-oriented carmakers in South Africa"
+   ]
+  },
+  "milestones": [
+   "Section 12V allowance applies"
+  ],
+  "tracking": {
+   "source": "SARS / DTIC (South Africa)",
+   "items": [
+    "Section 12V allowance applies"
+   ],
+   "outlook": "Applies from 1 Mar 2026; the Automotive Production and Development Programme is under review"
+  },
+  "act": {
+   "ref": "Income Tax Act section 12V: 150% allowance for electric and hydrogen vehicle production",
+   "statusNote": "Applies from 1 Mar 2026; the Automotive Production and Development Programme is under review",
+   "basis": "150% deduction for new investment in producing battery-electric and hydrogen vehicles and parts, including batteries"
+  }
+ },
+ "cl-lithium": {
+  "name": "Chile's national lithium strategy and value-added processing",
+  "short": "Chile lithium policy",
+  "tags": [
+   "Lithium",
+   "State control",
+   "Preferential supply"
+  ],
+  "summary": "Chile's National Lithium Strategy of April 2023 puts the state in charge: the Codelco–SQM joint venture (NovaAndino) closed after the Supreme Court rejected Tianqi's final appeal in January 2026, giving Codelco control of Salar de Atacama after 2031. CORFO requires producers to sell discounted lithium carbonate to 'specialised producers' that invest in cathode, battery and other value-added projects in Chile; BYD and Tsingshan (Yongqing) qualified but withdrew amid falling prices, and CORFO revoked BYD's status in January 2026 while preparing a new tender. The Kast government, in office since March 2026, has largely kept the framework.",
+  "impact": [
+   "Access to Chilean lithium runs through state-company partnerships",
+   "Discounted lithium comes with value-added obligations in Chile; Chinese firms have already withdrawn"
+  ],
+  "bi": {
+   "levelNote": "Indirect effect on lithium supply",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "National Lithium Strategy announced",
+   "CORFO revokes BYD's specialised producer status (date to be verified)",
+   "Kast government takes office"
+  ],
+  "tracking": {
+   "source": "CORFO / Government of Chile",
+   "items": [
+    "National Lithium Strategy announced",
+    "CORFO revokes BYD's specialised producer status (date to be verified)",
+    "Kast government takes office"
+   ],
+   "outlook": "Codelco–SQM joint venture (NovaAndino) completed January 2026; BYD and Tsingshan withdrew from Chilean processing projects, and CORFO revoked BYD's status"
+  },
+  "act": {
+   "ref": "National Lithium Strategy (2023) and CORFO preferential-price lithium mechanism",
+   "statusNote": "Codelco–SQM joint venture (NovaAndino) completed January 2026; BYD and Tsingshan withdrew from Chilean processing projects, and CORFO revoked BYD's status",
+   "basis": "State-led lithium development; discounted lithium carbonate for firms adding value in Chile"
+  }
+ },
+ "ar-rigi": {
+  "name": "Argentina's RIGI regime and lithium projects",
+  "short": "Argentina RIGI",
+  "tags": [
+   "Lithium",
+   "Investment incentive",
+   "Export duties"
+  ],
+  "summary": "Law 27.742 of 2024 created RIGI, giving large investments a lower corporate tax rate, duty-free capital goods, export-duty exemption three years after approval, FX freedom and 30-year legal stability. Lithium belongs to the provinces, so projects still pay provincial royalties. Cauchari-Olaroz stage 2, a Ganfeng–Lithium Argentina project, was approved in May 2026, when 16 projects had been approved; the Ganfeng-led PPG project in Salta has applied.",
+  "impact": [
+   "Chinese lithium firms expanding in Argentina gain long-term tax and legal stability",
+   "Argentina is one of the main overseas resource bases for Chinese lithium firms"
+  ],
+  "bi": {
+   "levelNote": "Indirect effect on lithium supply",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "milestones": [
+   "Law 27.742 enacted (including RIGI)",
+   "Cauchari-Olaroz stage 2 approved under RIGI"
+  ],
+  "tracking": {
+   "source": "Ministry of Economy (Argentina)",
+   "items": [
+    "Law 27.742 enacted (including RIGI)",
+    "Cauchari-Olaroz stage 2 approved under RIGI"
+   ],
+   "outlook": "Lithium projects get duty-free capital goods and export-duty exemption three years after approval; Ganfeng-backed Cauchari-Olaroz stage 2 approved May 2026"
+  },
+  "act": {
+   "ref": "Large Investment Incentive Regime (RIGI, Law 27.742)",
+   "statusNote": "Lithium projects get duty-free capital goods and export-duty exemption three years after approval; Ganfeng-backed Cauchari-Olaroz stage 2 approved May 2026",
+   "basis": "Tax, customs, FX and legal-stability guarantees for large investments"
+  }
+ },
+ "in-bis-crs": {
+  "name": "India BIS compulsory registration and capacity verification for lithium batteries",
+  "short": "India BIS battery certification",
+  "tags": [
+   "Certification",
+   "BIS",
+   "Lithium batteries"
+  ],
+  "summary": "Sealed lithium cells and batteries sold in or imported into India must be registered with BIS under IS 16046 (Part 2), and customs clears imports against the registration. After cases of misdeclared capacity, a MeitY order of 3 February 2026 made rated-capacity verification testing compulsory, and BIS guidelines took effect immediately. BIS registration timelines are long and are one of the main compliance hurdles for Chinese battery makers entering India.",
+  "impact": [
+   "Lithium cells and batteries for India need BIS registration and capacity testing in advance",
+   "Registration timelines shape product launch schedules"
+  ],
+  "bi": {
+   "levelNote": "A precondition for exporting cells and batteries to India",
+   "segments": [],
+   "compliance": [
+    "Complete IS 16046 registration and rated-capacity testing"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Allow time for registration and testing"
+   ]
+  },
+  "milestones": [
+   "MeitY orders compulsory rated-capacity verification"
+  ],
+  "tracking": {
+   "source": "MeitY / BIS (India)",
+   "items": [
+    "MeitY orders compulsory rated-capacity verification"
+   ],
+   "outlook": "A MeitY order of 3 Feb 2026 mandates rated-capacity verification testing for lithium cells and batteries"
+  },
+  "act": {
+   "ref": "Electronics and IT Goods (Requirement of Compulsory Registration) Order, 2021, and IS 16046 lithium battery standard",
+   "statusNote": "A MeitY order of 3 Feb 2026 mandates rated-capacity verification testing for lithium cells and batteries",
+   "basis": "BIS Compulsory Registration Scheme (CRS)"
   }
  }
 };
