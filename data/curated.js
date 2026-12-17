@@ -3776,7 +3776,7 @@ window.CURATED = [
     "status": "adopted",
     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287137",
     "statusNote": "已授予 40 GWh；截至 2026 年 7 月尚无企业申领激励",
-    "basis": "内阁 2021 年 5 月批准，预算 18,100 亿卢比的十分之一级（₹18,100 crore）"
+    "basis": "内阁 2021 年 5 月批准，预算 ₹18,100 crore（约 1,810 亿卢比）"
    },
    "nameZh": "印度先进化学电池（ACC）生产挂钩激励计划",
    "shortZh": "印度 PLI-ACC 电池激励",
