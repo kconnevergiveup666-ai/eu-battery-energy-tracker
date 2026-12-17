@@ -6147,6 +6147,946 @@ window.CURATED = [
     ],
     "outlook": "2026-07-15 原则同意从数据中心扩大到其他需要绿电的行业，实施细则待定"
    }
+  },
+  /* ================= 美国 ================= */
+  {
+   "id": "us-feoc-45x",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "incentive",
+   "local": true,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《国内税收法》第 45X 条（经 2025 年《大而美法案》修订）",
+    "status": "adopted",
+    "url": "https://www.whitecase.com/insight-alert/notice-2026-15-guidance-regarding-prohibited-foreign-entity-rules",
+    "statusNote": "IRS 第 2026-15 号通知（2026-02-12）给出材料协助成本比例算法；正式条例尚未发布",
+    "basis": "先进制造生产税收抵免；2025 年 7 月 4 日法案增加“受禁外国实体”限制"
+   },
+   "nameZh": "美国 45X 先进制造税收抵免的受禁外国实体（FEOC）限制",
+   "shortZh": "美国 45X 与 FEOC 限制",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "税收抵免",
+    "受禁外国实体",
+    "电池组件",
+    "材料协助"
+   ],
+   "summaryZh": "45X 按产量给在美国生产的电芯（35 美元/kWh）、电池模组（10 美元/kWh）和电极活性材料（成本的 10%）等发放税收抵免。2025 年《大而美法案》规定：自 2026 纳税年度起，“特定外国实体”（含中国政府控制或列入相关清单的企业）不得申领；“受外国影响实体”（含被中国实体有效控制、或向其支付许可费并让渡关键控制权的企业）也不得申领；电池组件中来自受禁外国实体的材料成本占比须低于门槛，即“材料协助成本比例”2026 年不低于 60%，此后逐年提高，2030 年起不低于 85%（中间年份以法条为准）。IRS 第 2026-15 号通知给出了计算方法和临时安全港。",
+   "impactZh": [
+    "中国电池企业在美独资或控股工厂基本无法申领 45X",
+    "技术许可模式（如中企授权美国车企生产 LFP 电芯）须满足“有效控制”测试，条款设计决定能否拿到抵免",
+    "美国电池厂采购中国正负极材料会拉低材料协助成本比例，压缩中国材料企业的对美供应"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "直接决定在美电池工厂能否获得每 kWh 35 美元的抵免",
+    "segments": [
+     "电芯",
+     "模组",
+     "电极材料"
+    ],
+    "compliance": [
+     "许可合同须避免让渡供应、技术或运营的“有效控制”",
+     "按 IRS 第 2026-15 号通知计算并留存材料协助成本比例"
+    ],
+    "access": [
+     "中国企业控股的美国工厂不能申领",
+     "中国材料占比高的组件不能申领"
+    ],
+    "support": [],
+    "actions": [
+     "评估在美合作项目的股权和许可结构",
+     "跟踪 FEOC 正式条例"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-07-04",
+     "kind": "adopt",
+     "label": "《大而美法案》签署，45X 增加受禁外国实体限制"
+    },
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "受禁外国实体限制和材料协助门槛开始适用（电池组件 60%）"
+    },
+    {
+     "date": "2026-02-12",
+     "kind": "secondary",
+     "label": "IRS 发布第 2026-15 号通知：材料协助成本比例算法和安全港"
+    },
+    {
+     "date": "2030-01-01",
+     "kind": "deadline",
+     "label": "电池组件材料协助成本比例门槛升至 85%"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.whitecase.com/insight-alert/notice-2026-15-guidance-regarding-prohibited-foreign-entity-rules",
+    "items": [
+     {
+      "date": "2025-07-04",
+      "lane": "us",
+      "text": "《大而美法案》签署，45X 增加受禁外国实体限制"
+     },
+     {
+      "date": "2026-01-01",
+      "lane": "us",
+      "text": "受禁外国实体限制和材料协助门槛开始适用（电池组件 60%）"
+     },
+     {
+      "date": "2026-02-12",
+      "lane": "us",
+      "text": "IRS 发布第 2026-15 号通知：材料协助成本比例算法和安全港"
+     }
+    ],
+    "outlook": "IRS 第 2026-15 号通知（2026-02-12）给出材料协助成本比例算法；正式条例尚未发布"
+   }
+  },
+  {
+   "id": "us-48e-storage",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "energy",
+   "local": true,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《国内税收法》第 48E 条（清洁电力投资抵免，含储能）",
+    "status": "adopted",
+    "url": "https://www.mayerbrown.com/en/insights/publications/2026/02/irs-issues-interim-guidance-on-material-assistance-from-a-prohibited-foreign-entity",
+    "statusNote": "2026 年开工的储能项目材料协助成本比例不低于 55%，此后每年提高 5 个百分点至 75%",
+    "basis": "储能投资抵免保留至 2033 年后逐步退出，但增加受禁外国实体和材料协助要求"
+   },
+   "nameZh": "美国储能投资税收抵免（48E）的中国供应链限制",
+   "shortZh": "美国 48E 储能抵免",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "储能",
+    "投资抵免",
+    "材料协助"
+   ],
+   "summaryZh": "2025 年《大而美法案》取消了风电和光伏的大部分抵免，但保留了储能的 48E 投资抵免（基础 30%，2033 年后逐步退出）。代价是供应链限制：2026 年起开工的储能项目，来自受禁外国实体的设备成本占比须足够低，“材料协助成本比例”2026 年不低于 55%，之后每年提高 5 个百分点，2030 年起不低于 75%；项目业主本身也不能是受禁外国实体。IRS 第 2026-15 号通知规定了计算方法，正式条例尚未发布。",
+   "impactZh": [
+    "使用中国电芯和系统的美国储能项目越来越难拿到 30% 抵免",
+    "中国储能企业对美直接出口的价格优势被抵免差额抵消",
+    "在美国或第三国组装、使用非中国电芯成为美国储能项目的主流方案"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "储能电芯是材料协助成本比例中占比最大的部分",
+    "segments": [
+     "储能电芯"
+    ],
+    "compliance": [],
+    "access": [
+     "中国电芯装入美国储能项目会显著拉低比例"
+    ],
+    "support": [],
+    "actions": [
+     "评估在美国以外、非受禁实体控股的产能供美方案"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-07-04",
+     "kind": "adopt",
+     "label": "《大而美法案》签署，48E 增加受禁外国实体限制"
+    },
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "2026 年开工的储能项目须满足 55% 门槛"
+    },
+    {
+     "date": "2026-02-12",
+     "kind": "secondary",
+     "label": "IRS 第 2026-15 号通知"
+    },
+    {
+     "date": "2030-01-01",
+     "kind": "deadline",
+     "label": "储能门槛升至 75%"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.mayerbrown.com/en/insights/publications/2026/02/irs-issues-interim-guidance-on-material-assistance-from-a-prohibited-foreign-entity",
+    "items": [
+     {
+      "date": "2025-07-04",
+      "lane": "us",
+      "text": "《大而美法案》签署，48E 增加受禁外国实体限制"
+     },
+     {
+      "date": "2026-01-01",
+      "lane": "us",
+      "text": "2026 年开工的储能项目须满足 55% 门槛"
+     },
+     {
+      "date": "2026-02-12",
+      "lane": "us",
+      "text": "IRS 第 2026-15 号通知"
+     }
+    ],
+    "outlook": "2026 年开工的储能项目材料协助成本比例不低于 55%，此后每年提高 5 个百分点至 75%"
+   }
+  },
+  {
+   "id": "us-30d-end",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "incentive",
+   "local": false,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《国内税收法》第 30D 条（已终止）",
+    "status": "adopted",
+    "url": "https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after",
+    "statusNote": "2025-09-30 后购买的车辆不再享受抵免",
+    "basis": "清洁汽车购车抵免"
+   },
+   "nameZh": "美国电动车购车税收抵免（30D）终止",
+   "shortZh": "美国 30D 购车抵免终止",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "购车补贴",
+    "电动车需求"
+   ],
+   "summaryZh": "30D 曾为在北美组装、满足关键矿物和电池组件要求的新电动车提供最高 7,500 美元抵免，并排除含“受关注外国实体”电池组件和矿物的车型。2025 年《大而美法案》将其提前终止：2025 年 9 月 30 日之后购买的车辆不再享受。二手车（25E）和商用车（45W）抵免同日终止。",
+   "impactZh": [
+    "美国电动车需求增速放缓，车企放缓电池采购和工厂投资",
+    "对中国电池企业的 FEOC 排除随 30D 一起失效，但 45X 的限制仍在"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "美国动力电池需求预期下调",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "下调北美动力电池需求预测"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-07-04",
+     "kind": "adopt",
+     "label": "《大而美法案》提前终止 30D"
+    },
+    {
+     "date": "2025-09-30",
+     "kind": "deadline",
+     "label": "最后购车日期"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after",
+    "items": [
+     {
+      "date": "2025-07-04",
+      "lane": "us",
+      "text": "《大而美法案》提前终止 30D"
+     },
+     {
+      "date": "2025-09-30",
+      "lane": "us",
+      "text": "最后购车日期"
+     }
+    ],
+    "outlook": "2025-09-30 后购买的车辆不再享受抵免"
+   }
+  },
+  {
+   "id": "us-301-china",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-trade",
+    "ref": "《1974 年贸易法》第 301 条对华关税（2018 年起，2024 年四年期复审提高）",
+    "status": "adopted",
+    "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/september/ustr-finalizes-action-china-tariffs-following-statutory-four-year-review",
+    "statusNote": "2026-01-01 起非电动车锂电池和天然石墨税率升至 25%；2026 年 5 月启动第二次四年期复审（据报道）",
+    "basis": "美国贸易代表办公室（USTR）对华 301 措施"
+   },
+   "nameZh": "美国对华 301 关税：电动车、电池、石墨和关键矿产",
+   "shortZh": "美国对华 301 关税",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "关税",
+    "电动车",
+    "锂电池",
+    "石墨"
+   ],
+   "summaryZh": "2024 年四年期复审后，对华 301 关税：电动车 100%（2024 年起），电动车用锂电池 25%（2024 年起），电池部件 25%（2024 年起），非电动车用锂电池（含储能）由 7.5% 提高到 25%（2026 年 1 月 1 日起），天然石墨和永磁体 25%（2026 年起），其他关键矿产 25%（2024 年起）。这些关税叠加在原有 301 关税和其他措施之上；2026 年 7 月起还叠加 12.5% 的强迫劳动 301 关税（见“美国新一轮 301 关税”）。",
+   "impactZh": [
+    "中国储能电池对美出口成本 2026 年起明显上升",
+    "中国电动车实际无法进入美国市场",
+    "天然石墨和关键矿产关税推高美国电池厂从中国采购的成本"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "电芯和电池部件对美出口税负大幅提高",
+    "segments": [
+     "电芯",
+     "电池包",
+     "储能系统"
+    ],
+    "compliance": [],
+    "access": [
+     "储能电池 2026 年起 25%，叠加其他关税"
+    ],
+    "support": [],
+    "actions": [
+     "测算对美出口综合税负",
+     "评估东南亚、墨西哥等第三国产能（注意原产地和反规避）"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-09-27",
+     "kind": "adopt",
+     "label": "USTR 公布四年期复审最终决定"
+    },
+    {
+     "date": "2024-09-27",
+     "kind": "apply",
+     "label": "电动车 100%、电动车锂电池 25% 生效"
+    },
+    {
+     "date": "2026-01-01",
+     "kind": "apply",
+     "label": "非电动车锂电池、天然石墨、永磁体升至 25%"
+    },
+    {
+     "date": "2026-05-06",
+     "kind": "review",
+     "label": "第二次四年期复审启动（据报道）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/september/ustr-finalizes-action-china-tariffs-following-statutory-four-year-review",
+    "items": [
+     {
+      "date": "2024-09-27",
+      "lane": "us",
+      "text": "USTR 公布四年期复审最终决定"
+     },
+     {
+      "date": "2024-09-27",
+      "lane": "us",
+      "text": "电动车 100%、电动车锂电池 25% 生效"
+     },
+     {
+      "date": "2026-01-01",
+      "lane": "us",
+      "text": "非电动车锂电池、天然石墨、永磁体升至 25%"
+     },
+     {
+      "date": "2026-05-06",
+      "lane": "us",
+      "text": "第二次四年期复审启动（据报道）",
+      "verified": false
+     }
+    ],
+    "outlook": "2026-01-01 起非电动车锂电池和天然石墨税率升至 25%；2026 年 5 月启动第二次四年期复审（据报道）"
+   }
+  },
+  {
+   "id": "us-301-global",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-trade",
+    "ref": "强迫劳动 301 关税（2026-07-24 起）与产能过剩 301 调查（2026-12-03 拟议措施）",
+    "status": "adopted",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+    "statusNote": "对华产能过剩 301 拟议加征最高 20%（另一方案最高 40%），听证申请截止 2027-01-05",
+    "basis": "最高法院 2026-02-20 裁定 IEEPA 不授权征收关税后，美国改用第 122 条和第 301 条"
+   },
+   "nameZh": "美国新一轮 301 关税：强迫劳动与“结构性产能过剩”",
+   "shortZh": "美国新一轮 301 关税",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "关税",
+    "产能过剩",
+    "强迫劳动",
+    "IEEPA"
+   ],
+   "summaryZh": "美国最高法院 2026 年 2 月 20 日裁定《国际紧急经济权力法》（IEEPA）不授权征收关税，“对等关税”和芬太尼关税失效。政府随即依据第 122 条征收临时进口附加税（2026 年 2 月 24 日起，150 天后于 7 月到期），并启动两组 301 调查：一是对 60 个经济体的强迫劳动调查，2026 年 7 月 24 日起加征 10% 或 12.5%，中国适用 12.5%；二是对 14 个经济体的“结构性产能过剩”调查，2026 年 12 月 3 日公布对华拟议措施：对大部分中国产品加征最高 20%（扣除强迫劳动关税后计算），附件 A 产品最高 10%，附件 B 豁免；如认定与中国的磋商不充分，可提高到最高 40%。墨西哥的产能过剩调查已于 12 月 11 日作出认定。",
+   "impactZh": [
+    "中国电池和储能产品对美综合税负可能在现有 301 关税之上再增加 12.5%–40%",
+    "墨西哥、越南、泰国等第三国也在产能过剩调查范围内，“第三国转口”空间收窄",
+    "2027 年 1 月的听证和最终决定是关键节点"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "对华电池产品可能再叠加最高 40% 关税",
+    "segments": [
+     "电芯",
+     "储能系统"
+    ],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "在 2027-01-05 前评估是否通过行业协会或客户提交意见",
+     "测算不同税率情景下的对美出口成本"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-02-20",
+     "kind": "info",
+     "label": "最高法院裁定 IEEPA 不授权征收关税"
+    },
+    {
+     "date": "2026-02-24",
+     "kind": "apply",
+     "label": "第 122 条临时进口附加税生效"
+    },
+    {
+     "date": "2026-07-24",
+     "kind": "apply",
+     "label": "强迫劳动 301 关税生效（中国 12.5%）"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "consult",
+     "label": "公布对华产能过剩 301 拟议措施"
+    },
+    {
+     "date": "2027-01-05",
+     "kind": "deadline",
+     "label": "听证申请截止"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+    "items": [
+     {
+      "date": "2026-02-20",
+      "lane": "us",
+      "text": "最高法院裁定 IEEPA 不授权征收关税"
+     },
+     {
+      "date": "2026-02-24",
+      "lane": "us",
+      "text": "第 122 条临时进口附加税生效"
+     },
+     {
+      "date": "2026-07-24",
+      "lane": "us",
+      "text": "强迫劳动 301 关税生效（中国 12.5%）"
+     },
+     {
+      "date": "2026-12-03",
+      "lane": "us",
+      "text": "公布对华产能过剩 301 拟议措施"
+     }
+    ],
+    "outlook": "对华产能过剩 301 拟议加征最高 20%（另一方案最高 40%），听证申请截止 2027-01-05"
+   }
+  },
+  {
+   "id": "us-icts-cv",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "product",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "商务部工业与安全局（BIS）网联车规则（15 CFR 791 Subpart D）",
+    "status": "adopted",
+    "url": "https://www.federalregister.gov/documents/2025/01/16/2025-00592/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles",
+    "statusNote": "软件禁令自 2027 车型年起，硬件禁令自 2030 车型年起；商用车规则尚未发布",
+    "basis": "信息和通信技术与服务供应链安全"
+   },
+   "nameZh": "美国网联车规则：禁止中国和俄罗斯的车联网与自动驾驶软硬件",
+   "shortZh": "美国网联车禁令",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "网联车",
+    "数据安全",
+    "自动驾驶"
+   ],
+   "summaryZh": "2025 年 1 月 16 日发布的最终规则禁止在美国进口和销售含有与中国或俄罗斯有关联的车联网系统（VCS）或自动驾驶系统（ADS）软件的网联乘用车，自 2027 车型年起适用；VCS 硬件禁令自 2030 车型年起（无车型年的部件自 2029 年 1 月 1 日起）。受中国或俄罗斯控制的车企不得在美国销售含 VCS 或 ADS 的网联车（2027 车型年起）。规则目前只覆盖 10,001 磅以下的乘用车，BIS 表示将另行制定商用车规则。",
+   "impactZh": [
+    "中国车企实际无法在美国销售网联车",
+    "为美国车企供货的中国车联网模组、软件须在 2027 车型年前替换",
+    "电池管理系统（BMS）不在定义范围内，但带远程通信功能的部件需逐项评估"
+   ],
+   "batteryImpact": {
+    "level": "low",
+    "levelNote": "电池本身不在范围内，带通信功能的电池管理部件需评估",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "核查供美电池产品是否含远程通信模块"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-01-16",
+     "kind": "adopt",
+     "label": "BIS 发布网联车最终规则"
+    },
+    {
+     "date": "2025-03-17",
+     "kind": "force",
+     "label": "规则生效"
+    },
+    {
+     "date": "2026-10-01",
+     "kind": "apply",
+     "label": "2027 车型年软件禁令开始适用（预计）",
+     "verified": false
+    },
+    {
+     "date": "2029-01-01",
+     "kind": "apply",
+     "label": "无车型年硬件禁令适用"
+    },
+    {
+     "date": "2029-10-01",
+     "kind": "apply",
+     "label": "2030 车型年硬件禁令适用（预计）",
+     "verified": false
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.federalregister.gov/documents/2025/01/16/2025-00592/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles",
+    "items": [
+     {
+      "date": "2025-01-16",
+      "lane": "us",
+      "text": "BIS 发布网联车最终规则"
+     },
+     {
+      "date": "2025-03-17",
+      "lane": "us",
+      "text": "规则生效"
+     },
+     {
+      "date": "2026-10-01",
+      "lane": "us",
+      "text": "2027 车型年软件禁令开始适用（预计）",
+      "verified": false
+     }
+    ],
+    "outlook": "软件禁令自 2027 车型年起，硬件禁令自 2030 车型年起；商用车规则尚未发布"
+   }
+  },
+  {
+   "id": "us-uflpa",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《维吾尔强迫劳动预防法》（UFLPA）及实体清单",
+    "status": "adopted",
+    "url": "https://www.dhs.gov/uflpa-entity-list",
+    "statusNote": "2026 年三次扩充清单，锂和铝被列为高优先级行业",
+    "basis": "推定新疆相关产品使用强迫劳动，禁止进口"
+   },
+   "nameZh": "美国《维吾尔强迫劳动预防法》（UFLPA）与电池供应链",
+   "shortZh": "美国 UFLPA",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "强迫劳动",
+    "进口扣留",
+    "供应链追溯"
+   ],
+   "summaryZh": "UFLPA 自 2022 年 6 月 21 日起推定全部或部分在新疆生产、或由清单实体生产的产品使用强迫劳动，海关可扣留，进口商须以“清晰且令人信服的证据”反驳。2026 年 1 月清单增加 37 家（达 144 家），8 月 3 日增加 43 家（达 187 家），其中包括电池铝箔和锂盐生产企业，10 月又增加 3 家。国土安全部已将锂列为高优先级执法行业。",
+   "impactZh": [
+    "电池和储能产品须证明锂、铝、石墨等原料不来自新疆或清单企业",
+    "上游材料供应商被列入清单会导致整条供应链的对美出口受阻",
+    "欧盟《强迫劳动条例》2027 年 12 月适用，合规体系可以共用"
+   ],
+   "batteryImpact": {
+    "level": "high",
+    "levelNote": "电芯原料溯源决定能否对美出口",
+    "segments": [
+     "电芯",
+     "材料"
+    ],
+    "compliance": [
+     "建立锂、铝箔、石墨、铜箔的原产地追溯"
+    ],
+    "access": [],
+    "support": [],
+    "actions": [
+     "定期筛查供应商是否列入 UFLPA 清单"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2022-06-21",
+     "kind": "force",
+     "label": "UFLPA 生效"
+    },
+    {
+     "date": "2026-01-15",
+     "kind": "amend",
+     "label": "实体清单增加 37 家（达 144 家）",
+     "verified": false
+    },
+    {
+     "date": "2026-08-03",
+     "kind": "amend",
+     "label": "实体清单增加 43 家（达 187 家），含锂盐和电池铝箔企业"
+    },
+    {
+     "date": "2026-10-29",
+     "kind": "amend",
+     "label": "实体清单再增加 3 家"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.dhs.gov/uflpa-entity-list",
+    "items": [
+     {
+      "date": "2022-06-21",
+      "lane": "us",
+      "text": "UFLPA 生效"
+     },
+     {
+      "date": "2026-01-15",
+      "lane": "us",
+      "text": "实体清单增加 37 家（达 144 家）",
+      "verified": false
+     },
+     {
+      "date": "2026-08-03",
+      "lane": "us",
+      "text": "实体清单增加 43 家（达 187 家），含锂盐和电池铝箔企业"
+     },
+     {
+      "date": "2026-10-29",
+      "lane": "us",
+      "text": "实体清单再增加 3 家"
+     }
+    ],
+    "outlook": "2026 年三次扩充清单，锂和铝被列为高优先级行业"
+   }
+  },
+  {
+   "id": "us-bps-eo",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "第 14421 号行政令：宣布国家紧急状态以保护美国大电网",
+    "status": "adopted",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/08/declaring-a-national-emergency-to-secure-the-united-states-bulk-power-system/",
+    "statusNote": "能源部须在 120 天内（2026-12-24 前）发布实施规则",
+    "basis": "依据 IEEPA 授权能源部禁止或附条件批准涉及“受管辖外国实体”的电网设备交易"
+   },
+   "nameZh": "美国大电网设备安全行政令：限制中国储能和逆变器",
+   "shortZh": "美国电网设备行政令",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "储能",
+    "逆变器",
+    "电网安全"
+   ],
+   "summaryZh": "2026 年 8 月 26 日签署的第 14421 号行政令宣布电网设备国家紧急状态，禁止在美国采购、进口、转让或安装由“受管辖外国实体”（受美国武器禁运或制裁的国家，含中国）设计、制造或供应、且被能源部认定存在不当风险的大电网设备。设备范围明确包括电池储能系统和并网逆变器，以及变压器、控制系统等；能源部还可要求对行政令之前已安装的设备进行隔离、监控、断开或更换，并可设立“预审合格”供应商名单。能源部须在 12 月 24 日前发布实施规则。",
+   "impactZh": [
+    "中国储能系统和逆变器进入美国电网侧项目可能被直接禁止",
+    "已安装的中国储能设备可能被要求加装监控或更换",
+    "能源部规则和预审合格名单决定实际影响范围"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "储能电芯随系统受影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "跟踪能源部规则对电芯层级的要求"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-08-26",
+     "kind": "adopt",
+     "label": "第 14421 号行政令签署"
+    },
+    {
+     "date": "2026-08-31",
+     "kind": "info",
+     "label": "行政令刊登联邦公报（91 FR 55995）"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "deadline",
+     "label": "能源部实施规则截止日期"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/08/declaring-a-national-emergency-to-secure-the-united-states-bulk-power-system/",
+    "items": [
+     {
+      "date": "2026-08-26",
+      "lane": "us",
+      "text": "第 14421 号行政令签署"
+     },
+     {
+      "date": "2026-08-31",
+      "lane": "us",
+      "text": "行政令刊登联邦公报（91 FR 55995）"
+     }
+    ],
+    "outlook": "能源部须在 120 天内（2026-12-24 前）发布实施规则"
+   }
+  },
+  {
+   "id": "us-ndaa-battery",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "trade",
+   "local": false,
+   "act": {
+    "kind": "nat-act",
+    "ref": "《2024 财年国防授权法》第 154 条",
+    "status": "adopted",
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/2670",
+    "statusNote": "2027-10-01 起国防部不得采购宁德时代、比亚迪、远景、亿纬锂能、国轩高科、海辰储能的电池",
+    "basis": "国防部采购限制"
+   },
+   "nameZh": "美国国防部禁止采购六家中国企业的电池",
+   "shortZh": "美国国防部电池采购禁令",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "政府采购",
+    "国防",
+    "点名企业"
+   ],
+   "summaryZh": "2024 财年《国防授权法》第 154 条规定，自 2027 年 10 月 1 日起，国防部不得使用资金采购宁德时代、比亚迪、远景、亿纬锂能、国轩高科、海辰储能生产的电池，以及这些企业的关联企业产品。这是美国首次在法律中点名禁止中国电池企业。宁德时代还于 2025 年 1 月被列入国防部“中国军事企业”（1260H）清单。",
+   "impactZh": [
+    "点名企业将失去美国国防及相关采购市场",
+    "合作伙伴和客户可能因声誉和合规风险减少与点名企业的合作"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "点名企业直接受影响",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "评估点名对其他市场客户的连带影响"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2023-12-22",
+     "kind": "adopt",
+     "label": "《2024 财年国防授权法》签署"
+    },
+    {
+     "date": "2027-10-01",
+     "kind": "apply",
+     "label": "国防部电池采购禁令生效"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/2670",
+    "items": [
+     {
+      "date": "2023-12-22",
+      "lane": "us",
+      "text": "《2024 财年国防授权法》签署"
+     }
+    ],
+    "outlook": "2027-10-01 起国防部不得采购宁德时代、比亚迪、远景、亿纬锂能、国轩高科、海辰储能的电池"
+   }
+  },
+  {
+   "id": "us-epa-ghg",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "product",
+   "local": false,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "环保署撤销“危害认定”及机动车温室气体排放标准",
+    "status": "adopted",
+    "url": "https://www.federalregister.gov/documents/2026/02/18/2026-03157/rescission-of-the-greenhouse-gas-endangerment-finding-and-motor-vehicle-greenhouse-gas-emission-standards-under-the-clean-air-act",
+    "statusNote": "2026-02-18 发布，撤销轻型、中型和重型车辆全部温室气体标准；预计面临诉讼",
+    "basis": "《清洁空气法》第 202(a)(1) 条"
+   },
+   "nameZh": "美国撤销机动车温室气体排放标准",
+   "shortZh": "美国撤销车辆排放标准",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "排放标准",
+    "电动车需求"
+   ],
+   "summaryZh": "美国环保署 2026 年 2 月 18 日发布最终规则，撤销 2009 年的温室气体“危害认定”，并废除轻型、中型、重型车辆和发动机的全部温室气体排放标准。此前推动车企提高电动车比例的联邦法规压力随之消失，加州等州的零排放车规定也已被国会 2025 年以《国会审查法》决议推翻。",
+   "impactZh": [
+    "美国电动车渗透率提升主要依靠市场而非法规",
+    "北美动力电池需求预期进一步下调，储能成为电池需求的主要增长点"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "北美动力电池需求下调",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "将北美产能规划向储能倾斜"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-02-18",
+     "kind": "adopt",
+     "label": "环保署发布撤销规则"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.federalregister.gov/documents/2026/02/18/2026-03157/rescission-of-the-greenhouse-gas-endangerment-finding-and-motor-vehicle-greenhouse-gas-emission-standards-under-the-clean-air-act",
+    "items": [
+     {
+      "date": "2026-02-18",
+      "lane": "us",
+      "text": "环保署发布撤销规则"
+     }
+    ],
+    "outlook": "2026-02-18 发布，撤销轻型、中型和重型车辆全部温室气体标准；预计面临诉讼"
+   }
+  },
+  {
+   "id": "us-states-storage",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "energy",
+   "local": false,
+   "act": {
+    "kind": "nat-policy",
+    "ref": "各州储能采购目标与市场机制",
+    "status": "adopted",
+    "url": "https://www.morganlewis.com/pubs/2026/03/state-energy-storage-policy-trends-for-2026",
+    "statusNote": "13 个州设有储能采购目标；伊利诺伊、弗吉尼亚 2026 年新设或提高目标",
+    "basis": "州立法和公用事业委员会命令"
+   },
+   "nameZh": "美国各州储能目标与采购政策",
+   "shortZh": "美国各州储能政策",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "储能",
+    "州政策",
+    "采购目标"
+   ],
+   "summaryZh": "联邦层面储能抵免收紧的同时，州政策仍是美国储能需求的主要驱动。加州 2010 年率先设立储能采购目标，装机已超过 21 GW；纽约州公用事业委员会 2024 年把目标提高到 2030 年 6 GW；伊利诺伊州 2026 年 1 月通过《清洁可靠电网可负担性法》，要求 2030 年前建成 3 GW 公用事业级储能；弗吉尼亚 2026 年把 2040 年短时储能目标提高到约 16.8 GW。得克萨斯虽无目标，但依靠电力现货市场成为装机增长最快的州。共 13 个州设有储能采购目标。",
+   "impactZh": [
+    "州目标为储能需求提供底部支撑，但联邦 FEOC 规则和行政令决定中国产品能否参与",
+    "部分州的公用事业采购可能援引国防部点名名单或电网设备行政令排除中国供应商"
+   ],
+   "batteryImpact": {
+    "level": "medium",
+    "levelNote": "美国储能电芯需求主要来自州目标",
+    "segments": [],
+    "compliance": [],
+    "access": [],
+    "support": [],
+    "actions": [
+     "以合规供应链参与州采购项目"
+    ]
+   },
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-06-20",
+     "kind": "adopt",
+     "label": "纽约州把 2030 年储能目标提高到 6 GW"
+    },
+    {
+     "date": "2026-01-15",
+     "kind": "adopt",
+     "label": "伊利诺伊州通过《清洁可靠电网可负担性法》（3 GW 储能）",
+     "verified": false
+    },
+    {
+     "date": "2030-12-31",
+     "kind": "deadline",
+     "label": "纽约 6 GW、伊利诺伊 3 GW 目标年"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-17",
+    "source": "美国联邦公报 / 白宫 / USTR",
+    "url": "https://www.morganlewis.com/pubs/2026/03/state-energy-storage-policy-trends-for-2026",
+    "items": [
+     {
+      "date": "2024-06-20",
+      "lane": "us",
+      "text": "纽约州把 2030 年储能目标提高到 6 GW"
+     },
+     {
+      "date": "2026-01-15",
+      "lane": "us",
+      "text": "伊利诺伊州通过《清洁可靠电网可负担性法》（3 GW 储能）",
+      "verified": false
+     }
+    ],
+    "outlook": "13 个州设有储能采购目标；伊利诺伊、弗吉尼亚 2026 年新设或提高目标"
+   }
   }
 ];
 
@@ -6165,5 +7105,6 @@ window.CATEGORIES = {
   in:        { zh: "印度", color: "in" },
   id:        { zh: "印度尼西亚", color: "id" },
   vn:        { zh: "越南", color: "vn" },
-  th:        { zh: "泰国", color: "th" }
+  th:        { zh: "泰国", color: "th" },
+  us:        { zh: "美国", color: "us" }
 };

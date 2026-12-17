@@ -4383,5 +4383,390 @@ window.IMPACTS = {
    "support": [],
    "actions": []
   }
+ },
+ "us-feoc-45x": {
+  "chain": "45X 抵免排除受禁外国实体 → 美国电池厂压低中国材料占比、改用许可模式 → 中国企业的对美参与从股权和直接供货转向技术许可和第三国供应",
+  "auto": {
+   "level": "medium",
+   "levelNote": "影响美国车企电池采购成本和与中国电池企业的技术合作方式",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估与中国电池企业技术许可合作的抵免资格",
+    "将 FEOC 合规纳入电池供应商审核"
+   ]
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "储能电芯和模组同样适用 45X，且 48E 另有材料要求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "储能项目同时核对 45X 和 48E 两套比例",
+    "建立非中国供应链备选"
+   ]
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "中国正负极、电解液在美国电池组件中的比例受门槛约束",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "对美直接供应受限，可通过在第三国（非受禁实体控制）生产转供"
+   ],
+   "support": [],
+   "actions": [
+    "评估在北美或其他市场以合规股权结构设厂"
+   ]
+  }
+ },
+ "us-48e-storage": {
+  "chain": "48E 储能抵免增加材料门槛（55% → 75%）→ 美国项目方减少中国电芯和系统 → 中国储能企业转向本地化组装或其他市场",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "直接决定美国储能项目能否拿到 30% 投资抵免",
+   "segments": [],
+   "compliance": [
+    "项目方须核算并留存材料协助成本比例证据"
+   ],
+   "access": [
+    "中国储能系统对美出口竞争力下降"
+   ],
+   "support": [],
+   "actions": [
+    "为美国客户提供成本比例计算所需的供应链数据",
+    "评估在美组装"
+   ]
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "间接限制中国材料进入美国储能供应链",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "跟踪美国储能电芯产能扩张带来的材料需求"
+   ]
+  }
+ },
+ "us-30d-end": {
+  "chain": "购车抵免终止 → 美国电动车需求放缓 → 北美动力电池和材料投资推迟",
+  "auto": {
+   "level": "high",
+   "levelNote": "购车补贴取消直接影响在美电动车销量",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "重新评估美国电动车产品和定价"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接降低北美材料需求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "us-301-china": {
+  "chain": "301 关税提高对华电池、石墨和电动车税率 → 中国产品对美价格优势收窄 → 供应链转向第三国，但面临原产地和反规避审查",
+  "auto": {
+   "level": "high",
+   "levelNote": "中国电动车 100% 关税",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "中国整车对美出口基本不可行"
+   ],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "储能电池税率 2026 年起由 7.5% 升至 25%",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "与美国客户重新谈判价格和交货条款"
+   ]
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "石墨、永磁体和关键矿产 25%",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估非中国原产地供应"
+   ]
+  }
+ },
+ "us-301-global": {
+  "chain": "IEEPA 关税被判无效 → 改用第 122 条和第 301 条 → 对华及第三国产能过剩关税叠加 → 对美出口和第三国转口成本上升",
+  "auto": {
+   "level": "medium",
+   "levelNote": "墨西哥、泰国等整车和零部件出口国同样被调查",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估在墨西哥和东南亚工厂对美出口的风险"
+   ]
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "储能系统对美出口成本进一步上升",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "与美国客户约定关税变动分担条款"
+   ]
+  },
+  "upstream": {
+   "level": "medium",
+   "levelNote": "关键原材料可能被列入豁免附件",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "核对附件 A、B 中的产品清单"
+   ]
+  }
+ },
+ "us-icts-cv": {
+  "chain": "网联车软硬件禁令 → 中国车企和车联网供应商退出美国 → 北美供应链去中国化扩展到电子与软件",
+  "auto": {
+   "level": "high",
+   "levelNote": "中国车企和车联网供应商被排除在美国市场之外",
+   "segments": [],
+   "compliance": [
+    "车企须向 BIS 提交合规声明"
+   ],
+   "access": [
+    "中国控制的车企不得销售网联车"
+   ],
+   "support": [],
+   "actions": [
+    "为美国车企供货的软件和模组提前替换"
+   ]
+  },
+  "storage": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "us-uflpa": {
+  "chain": "UFLPA 清单扩展到锂和电池铝箔 → 对美出口须提供原料溯源证明 → 与欧盟强迫劳动条例共同推动全链条追溯",
+  "auto": {
+   "level": "medium",
+   "levelNote": "整车和零部件进口同样适用",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "将 UFLPA 筛查纳入供应商审核"
+   ]
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "储能系统进口常被抽查扣留",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "准备完整的供应链证明文件"
+   ]
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "锂盐和铝箔企业已被列入清单",
+   "segments": [],
+   "compliance": [
+    "避免使用新疆原料"
+   ],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "us-bps-eo": {
+  "chain": "电网设备紧急状态 → 能源部可禁止中国储能和逆变器并要求替换存量 → 美国储能市场对中国系统集成商基本关闭",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "电网侧储能和逆变器是明确列出的受限设备",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "中国企业设计、制造或供应的储能系统可能被禁止"
+   ],
+   "support": [],
+   "actions": [
+    "12 月 24 日后立即研读能源部规则",
+    "评估远程访问和固件更新安排"
+   ]
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "us-ndaa-battery": {
+  "chain": "国防采购点名禁令 → 点名企业被排除在美国公共采购之外 → 名单可能被其他法规和州政府援引",
+  "auto": {
+   "level": "low",
+   "levelNote": "国防车辆采购受影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "medium",
+   "levelNote": "军事基地储能项目不能使用点名企业产品",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "us-epa-ghg": {
+  "chain": "撤销车辆排放标准、取消购车抵免 → 美国电动车需求放缓 → 电池需求重心转向储能",
+  "auto": {
+   "level": "high",
+   "levelNote": "车企不再受联邦温室气体标准约束",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "重新评估美国电动车型投放计划"
+   ]
+  },
+  "storage": {
+   "level": "low",
+   "levelNote": "不直接影响储能",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "upstream": {
+   "level": "low",
+   "levelNote": "间接降低北美材料需求",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
+ },
+ "us-states-storage": {
+  "chain": "州储能目标维持需求 → 联邦供应链规则限制中国产品 → 需求流向非中国或在美组装的供应链",
+  "auto": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "决定美国各州储能市场规模",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "重点跟踪加州、得州、纽约、伊利诺伊的采购计划",
+    "核对各州采购是否附加供应链限制"
+   ]
+  },
+  "upstream": {
+   "level": "none",
+   "levelNote": "无直接影响",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": []
+  }
  }
 };

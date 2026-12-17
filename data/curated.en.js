@@ -20,7 +20,8 @@ window.CURATED_EN = {
   "in": "India",
   "id": "Indonesia",
   "vn": "Vietnam",
-  "th": "Thailand"
+  "th": "Thailand",
+  "us": "United States"
  },
  "batteries": {
   "name": "Batteries and Waste Batteries Regulation",
@@ -4581,6 +4582,518 @@ window.CURATED_EN = {
    "ref": "Expanded Direct PPA pilot",
    "statusNote": "Approved in principle on 15 Jul 2026 to extend beyond data centres; rules pending",
    "basis": "National Energy Policy Council resolution, via third-party grid access"
+  }
+ },
+ "us-feoc-45x": {
+  "name": "US §45X advanced manufacturing credit: prohibited foreign entity (FEOC) limits",
+  "short": "US §45X FEOC limits",
+  "tags": [
+   "Tax credit",
+   "Prohibited foreign entity",
+   "Battery components",
+   "Material assistance"
+  ],
+  "summary": "§45X pays a per-unit credit for cells (USD 35/kWh), modules (USD 10/kWh) and electrode active materials (10% of cost) made in the US. The 2025 One Big Beautiful Bill Act bars 'specified foreign entities' (including Chinese state-controlled or listed firms) from claiming from tax year 2026, and also 'foreign-influenced entities' (including firms effectively controlled by a Chinese entity, or licensing technology from one on terms that cede key control). Battery components must also keep prohibited-foreign-entity material costs below a threshold: the material assistance cost ratio must be at least 60% in 2026, rising each year to 85% from 2030 (check the statute for intermediate years). IRS Notice 2026-15 sets out the calculation and interim safe harbours.",
+  "impact": [
+   "Chinese-owned or controlled US plants can largely no longer claim §45X",
+   "Licensing models (such as Chinese firms licensing LFP cell technology to US carmakers) must pass the effective-control test; contract design decides eligibility",
+   "Chinese cathode and anode content lowers the cost ratio, squeezing Chinese materials suppliers to US cell plants"
+  ],
+  "bi": {
+   "levelNote": "Decides whether US cell plants receive the USD 35/kWh credit",
+   "segments": [
+    "Cells",
+    "Modules",
+    "Electrode materials"
+   ],
+   "compliance": [
+    "Licensing contracts must avoid ceding 'effective control' over supply, technology or operations",
+    "Calculate and document the material assistance cost ratio per IRS Notice 2026-15"
+   ],
+   "access": [
+    "Chinese-controlled US plants cannot claim",
+    "Components with high Chinese material content cannot claim"
+   ],
+   "support": [],
+   "actions": [
+    "Review equity and licensing structures of US partnerships",
+    "Track the forthcoming FEOC regulations"
+   ]
+  },
+  "milestones": [
+   "One Big Beautiful Bill Act signed, adding prohibited-foreign-entity limits to §45X",
+   "Prohibited-entity limits and material-assistance thresholds apply (60% for battery components)",
+   "IRS Notice 2026-15: cost-ratio method and safe harbours",
+   "Battery component threshold rises to 85%"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "One Big Beautiful Bill Act signed, adding prohibited-foreign-entity limits to §45X",
+    "Prohibited-entity limits and material-assistance thresholds apply (60% for battery components)",
+    "IRS Notice 2026-15: cost-ratio method and safe harbours"
+   ],
+   "outlook": "IRS Notice 2026-15 (12 Feb 2026) sets the material-assistance cost ratio method; proposed regulations still pending"
+  },
+  "act": {
+   "ref": "Internal Revenue Code §45X as amended by the One Big Beautiful Bill Act (2025)",
+   "statusNote": "IRS Notice 2026-15 (12 Feb 2026) sets the material-assistance cost ratio method; proposed regulations still pending",
+   "basis": "Advanced manufacturing production credit; prohibited-foreign-entity limits added by the 4 July 2025 act"
+  }
+ },
+ "us-48e-storage": {
+  "name": "US storage investment tax credit (§48E): limits on Chinese supply chains",
+  "short": "US §48E storage credit",
+  "tags": [
+   "Storage",
+   "Investment credit",
+   "Material assistance"
+  ],
+  "summary": "The 2025 act removed most wind and solar credits but kept the §48E investment credit for storage (30% base, phasing down after 2033). The price is a supply-chain test: for storage starting construction from 2026, the material assistance cost ratio must be at least 55% in 2026, rising 5 points a year to 75% from 2030, and the owner itself cannot be a prohibited foreign entity. IRS Notice 2026-15 sets out the calculation; proposed regulations are pending.",
+  "impact": [
+   "US storage projects using Chinese cells and systems will find the 30% credit ever harder to claim",
+   "Chinese storage exporters' price edge is offset by the lost credit",
+   "Assembly in the US or third countries with non-Chinese cells becomes the norm for US projects"
+  ],
+  "bi": {
+   "levelNote": "Storage cells are the largest share of the cost ratio",
+   "segments": [
+    "Storage cells"
+   ],
+   "compliance": [],
+   "access": [
+    "Chinese cells in US storage projects sharply lower the ratio"
+   ],
+   "support": [],
+   "actions": [
+    "Assess supplying the US from non-prohibited-owned capacity outside China"
+   ]
+  },
+  "milestones": [
+   "One Big Beautiful Bill Act signed, adding prohibited-entity limits to §48E",
+   "Storage starting construction in 2026 must meet a 55% threshold",
+   "IRS Notice 2026-15",
+   "Storage threshold reaches 75%"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "One Big Beautiful Bill Act signed, adding prohibited-entity limits to §48E",
+    "Storage starting construction in 2026 must meet a 55% threshold",
+    "IRS Notice 2026-15"
+   ],
+   "outlook": "Storage starting construction in 2026 needs a 55% cost ratio, rising 5 points a year to 75%"
+  },
+  "act": {
+   "ref": "Internal Revenue Code §48E (clean electricity investment credit, including storage)",
+   "statusNote": "Storage starting construction in 2026 needs a 55% cost ratio, rising 5 points a year to 75%",
+   "basis": "Storage ITC kept until it phases down after 2033, with prohibited-entity and material-assistance rules added"
+  }
+ },
+ "us-30d-end": {
+  "name": "US EV purchase tax credit (§30D) terminated",
+  "short": "US §30D credit ended",
+  "tags": [
+   "Purchase incentive",
+   "EV demand"
+  ],
+  "summary": "§30D gave up to USD 7,500 for new EVs assembled in North America that met critical-mineral and battery-component rules, excluding vehicles with components or minerals from 'foreign entities of concern'. The 2025 act ended it early: vehicles acquired after 30 September 2025 no longer qualify. The used-EV (§25E) and commercial (§45W) credits ended on the same date.",
+  "impact": [
+   "US EV demand growth slows, and carmakers slow battery sourcing and plant investment",
+   "The FEOC exclusion ended with §30D, but §45X limits remain"
+  ],
+  "bi": {
+   "levelNote": "US EV battery demand expectations fall",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Lower North American EV battery demand forecasts"
+   ]
+  },
+  "milestones": [
+   "One Big Beautiful Bill Act ends §30D early",
+   "Last acquisition date"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "One Big Beautiful Bill Act ends §30D early",
+    "Last acquisition date"
+   ],
+   "outlook": "No credit for vehicles acquired after 30 Sep 2025"
+  },
+  "act": {
+   "ref": "Internal Revenue Code §30D (terminated)",
+   "statusNote": "No credit for vehicles acquired after 30 Sep 2025",
+   "basis": "Clean vehicle purchase credit"
+  }
+ },
+ "us-301-china": {
+  "name": "US Section 301 tariffs on China: EVs, batteries, graphite and critical minerals",
+  "short": "US Section 301 on China",
+  "tags": [
+   "Tariffs",
+   "EVs",
+   "Lithium-ion batteries",
+   "Graphite"
+  ],
+  "summary": "After the 2024 four-year review, Section 301 rates on China are: EVs 100% (from 2024), EV lithium-ion batteries 25% (from 2024), battery parts 25% (from 2024), non-EV lithium-ion batteries including storage raised from 7.5% to 25% (from 1 January 2026), natural graphite and permanent magnets 25% (from 2026), and other critical minerals 25% (from 2024). These stack on earlier 301 duties and other measures; since July 2026 a 12.5% forced-labour Section 301 duty also applies (see 'US new Section 301 actions').",
+  "impact": [
+   "Chinese storage batteries face markedly higher US costs from 2026",
+   "Chinese EVs are effectively shut out of the US",
+   "Graphite and critical-mineral duties raise US cell plants' cost of Chinese inputs"
+  ],
+  "bi": {
+   "levelNote": "Much higher duties on cells and battery parts shipped to the US",
+   "segments": [
+    "Cells",
+    "Packs",
+    "Storage systems"
+   ],
+   "compliance": [],
+   "access": [
+    "25% on storage batteries from 2026, plus other duties"
+   ],
+   "support": [],
+   "actions": [
+    "Model total US duty burden",
+    "Assess third-country capacity in Southeast Asia or Mexico, minding origin and anti-circumvention"
+   ]
+  },
+  "milestones": [
+   "USTR finalises the four-year review",
+   "100% on EVs and 25% on EV batteries take effect",
+   "Non-EV lithium-ion batteries, natural graphite and magnets rise to 25%",
+   "Second four-year review opens (reported)"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "USTR finalises the four-year review",
+    "100% on EVs and 25% on EV batteries take effect",
+    "Non-EV lithium-ion batteries, natural graphite and magnets rise to 25%",
+    "Second four-year review opens (reported)"
+   ],
+   "outlook": "Non-EV lithium-ion batteries and natural graphite rose to 25% on 1 Jan 2026; a second four-year review reportedly opened in May 2026"
+  },
+  "act": {
+   "ref": "Section 301 tariffs on China (since 2018, raised in the 2024 four-year review)",
+   "statusNote": "Non-EV lithium-ion batteries and natural graphite rose to 25% on 1 Jan 2026; a second four-year review reportedly opened in May 2026",
+   "basis": "USTR Section 301 action on China"
+  }
+ },
+ "us-301-global": {
+  "name": "US new Section 301 actions: forced labour and 'structural excess capacity'",
+  "short": "US new Section 301 actions",
+  "tags": [
+   "Tariffs",
+   "Excess capacity",
+   "Forced labour",
+   "IEEPA"
+  ],
+  "summary": "On 20 February 2026 the US Supreme Court ruled that IEEPA does not authorise tariffs, voiding the 'reciprocal' and fentanyl duties. The administration imposed a temporary Section 122 import surcharge (from 24 February 2026, expiring after 150 days in July) and opened two sets of Section 301 investigations. The forced-labour cases on 60 economies led to duties of 10% or 12.5% from 24 July 2026, with China at 12.5%. The 'structural excess capacity' cases on 14 economies produced a proposed action on China on 3 December 2026: up to 20% on most Chinese goods (net of the forced-labour duty), up to 10% on Annex A goods, Annex B exempt, and up to 40% if engagement with China is judged inadequate. A determination on Mexico followed on 11 December.",
+  "impact": [
+   "Chinese batteries and storage could face another 12.5%–40% on top of existing Section 301 duties",
+   "Mexico, Vietnam, Thailand and other third countries are also under excess-capacity investigation, narrowing third-country routes",
+   "The January 2027 hearings and final decision are the key milestones"
+  ],
+  "bi": {
+   "levelNote": "Up to another 40% could stack on Chinese battery products",
+   "segments": [
+    "Cells",
+    "Storage systems"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Decide by 5 Jan 2027 whether to comment via associations or customers",
+    "Model US export costs under each rate scenario"
+   ]
+  },
+  "milestones": [
+   "Supreme Court rules IEEPA does not authorise tariffs",
+   "Section 122 temporary import surcharge takes effect",
+   "Forced-labour Section 301 duties take effect (China 12.5%)",
+   "Proposed excess-capacity action on China published",
+   "Deadline to request to appear at hearings"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "Supreme Court rules IEEPA does not authorise tariffs",
+    "Section 122 temporary import surcharge takes effect",
+    "Forced-labour Section 301 duties take effect (China 12.5%)",
+    "Proposed excess-capacity action on China published"
+   ],
+   "outlook": "Proposed excess-capacity duty on China up to 20% (alternative up to 40%); hearing requests due 5 Jan 2027"
+  },
+  "act": {
+   "ref": "Forced-labour Section 301 duties (from 24 Jul 2026) and excess-capacity Section 301 investigations (proposed action, 3 Dec 2026)",
+   "statusNote": "Proposed excess-capacity duty on China up to 20% (alternative up to 40%); hearing requests due 5 Jan 2027",
+   "basis": "After the Supreme Court ruled on 20 Feb 2026 that IEEPA does not authorise tariffs, the US moved to Section 122 and Section 301"
+  }
+ },
+ "us-icts-cv": {
+  "name": "US connected vehicles rule: ban on Chinese and Russian connectivity and automated-driving software and hardware",
+  "short": "US connected vehicles ban",
+  "tags": [
+   "Connected vehicles",
+   "Data security",
+   "Automated driving"
+  ],
+  "summary": "The final rule of 16 January 2025 bars importing and selling connected passenger vehicles with vehicle connectivity system (VCS) or automated driving system (ADS) software linked to China or Russia from model year 2027, and VCS hardware from model year 2030 (1 January 2029 for parts without a model year). Manufacturers controlled by China or Russia may not sell connected vehicles with VCS or ADS in the US from model year 2027. It covers passenger vehicles under 10,001 lb; BIS plans a separate rule for commercial vehicles.",
+  "impact": [
+   "Chinese carmakers effectively cannot sell connected vehicles in the US",
+   "Chinese connectivity modules and software in US vehicles must be replaced before model year 2027",
+   "Battery management systems are outside the definitions, but parts with remote communication need case-by-case review"
+  ],
+  "bi": {
+   "levelNote": "Batteries are out of scope; BMS parts with communication functions need review",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check whether US-bound battery products contain telematics modules"
+   ]
+  },
+  "milestones": [
+   "BIS publishes the connected vehicles final rule",
+   "Rule takes effect",
+   "Model-year 2027 software ban begins to apply (expected)",
+   "Hardware ban applies to parts without a model year",
+   "Model-year 2030 hardware ban applies (expected)"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "BIS publishes the connected vehicles final rule",
+    "Rule takes effect",
+    "Model-year 2027 software ban begins to apply (expected)"
+   ],
+   "outlook": "Software ban from model year 2027, hardware from model year 2030; commercial-vehicle rule not yet issued"
+  },
+  "act": {
+   "ref": "BIS connected vehicles rule (15 CFR part 791, subpart D)",
+   "statusNote": "Software ban from model year 2027, hardware from model year 2030; commercial-vehicle rule not yet issued",
+   "basis": "Securing the ICTS supply chain"
+  }
+ },
+ "us-uflpa": {
+  "name": "US Uyghur Forced Labor Prevention Act (UFLPA) and battery supply chains",
+  "short": "US UFLPA",
+  "tags": [
+   "Forced labour",
+   "Import detention",
+   "Supply-chain tracing"
+  ],
+  "summary": "Since 21 June 2022 UFLPA presumes that goods made wholly or partly in Xinjiang, or by listed entities, use forced labour; CBP can detain them and importers must rebut with 'clear and convincing evidence'. The list grew by 37 entities in January 2026 (to 144), by 43 on 3 August (to 187), including producers of battery aluminium foil and lithium salts, and by three more in October. DHS lists lithium as a high-priority enforcement sector.",
+  "impact": [
+   "Battery and storage exports need proof that lithium, aluminium and graphite are not from Xinjiang or listed entities",
+   "A listed upstream supplier can block an entire chain's US exports",
+   "The EU Forced Labour Regulation applies from December 2027, so compliance systems can be shared"
+  ],
+  "bi": {
+   "levelNote": "Raw-material traceability decides US market access",
+   "segments": [
+    "Cells",
+    "Materials"
+   ],
+   "compliance": [
+    "Trace origin of lithium, aluminium foil, graphite and copper foil"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Screen suppliers against the UFLPA list regularly"
+   ]
+  },
+  "milestones": [
+   "UFLPA takes effect",
+   "37 entities added (144 in total)",
+   "43 entities added (187 in total), including lithium-salt and battery-foil producers",
+   "Three more entities added"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "UFLPA takes effect",
+    "37 entities added (144 in total)",
+    "43 entities added (187 in total), including lithium-salt and battery-foil producers",
+    "Three more entities added"
+   ],
+   "outlook": "List expanded three times in 2026, with lithium and aluminium among high-priority sectors"
+  },
+  "act": {
+   "ref": "Uyghur Forced Labor Prevention Act (UFLPA) and Entity List",
+   "statusNote": "List expanded three times in 2026, with lithium and aluminium among high-priority sectors",
+   "basis": "Rebuttable presumption that Xinjiang-linked goods use forced labour; imports barred"
+  }
+ },
+ "us-bps-eo": {
+  "name": "US bulk-power system executive order: limits on Chinese storage and inverters",
+  "short": "US grid equipment EO",
+  "tags": [
+   "Storage",
+   "Inverters",
+   "Grid security"
+  ],
+  "summary": "Executive Order 14421, signed on 26 August 2026, declares a national emergency over bulk-power equipment and bars acquiring, importing, transferring or installing such equipment designed, made or supplied by 'Covered Foreign Entities' (countries under US arms embargo or sanctions, including China) where DOE finds undue risk. The scope expressly includes battery energy storage systems and grid-connected inverters, alongside transformers and control systems; DOE may also require isolating, monitoring, disconnecting or replacing equipment installed before the order, and may set up a pre-qualified vendor list. DOE's implementing rules are due by 24 December.",
+  "impact": [
+   "Chinese storage systems and inverters may be barred from US grid projects outright",
+   "Installed Chinese storage may need monitoring or replacement",
+   "DOE's rules and pre-qualified list will decide the real scope"
+  ],
+  "bi": {
+   "levelNote": "Storage cells are affected through systems",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track whether DOE rules reach cell level"
+   ]
+  },
+  "milestones": [
+   "Executive Order 14421 signed",
+   "Order published in the Federal Register (91 FR 55995)",
+   "Deadline for DOE implementing rules"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "Executive Order 14421 signed",
+    "Order published in the Federal Register (91 FR 55995)"
+   ],
+   "outlook": "DOE must issue implementing rules within 120 days (by 24 Dec 2026)"
+  },
+  "act": {
+   "ref": "Executive Order 14421: Declaring a National Emergency to Secure the United States Bulk-Power System",
+   "statusNote": "DOE must issue implementing rules within 120 days (by 24 Dec 2026)",
+   "basis": "Under IEEPA, authorises DOE to bar or condition grid-equipment transactions involving 'Covered Foreign Entities'"
+  }
+ },
+ "us-ndaa-battery": {
+  "name": "US Defense Department ban on batteries from six Chinese companies",
+  "short": "US DoD battery procurement ban",
+  "tags": [
+   "Government procurement",
+   "Defense",
+   "Named companies"
+  ],
+  "summary": "Section 154 of the FY2024 NDAA bars the Defense Department from using funds to buy batteries made by CATL, BYD, Envision, EVE, Gotion or Hithium, or their affiliates, from 1 October 2027. It was the first US statute to name Chinese battery makers. CATL was also added to DoD's 1260H list of 'Chinese military companies' in January 2025.",
+  "impact": [
+   "Named firms lose the US defense and related procurement market",
+   "Partners and customers may scale back ties with named firms for reputational and compliance reasons"
+  ],
+  "bi": {
+   "levelNote": "Named firms are directly affected",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess knock-on effects with customers in other markets"
+   ]
+  },
+  "milestones": [
+   "FY2024 NDAA signed",
+   "DoD battery procurement ban applies"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "FY2024 NDAA signed"
+   ],
+   "outlook": "From 1 Oct 2027 DoD may not buy batteries from CATL, BYD, Envision, EVE, Gotion or Hithium"
+  },
+  "act": {
+   "ref": "FY2024 National Defense Authorization Act, Section 154",
+   "statusNote": "From 1 Oct 2027 DoD may not buy batteries from CATL, BYD, Envision, EVE, Gotion or Hithium",
+   "basis": "Defense procurement restriction"
+  }
+ },
+ "us-epa-ghg": {
+  "name": "US repeal of motor vehicle greenhouse gas standards",
+  "short": "US vehicle GHG standards repealed",
+  "tags": [
+   "Emission standards",
+   "EV demand"
+  ],
+  "summary": "On 18 February 2026 EPA published a final rule rescinding the 2009 greenhouse-gas endangerment finding and repealing all GHG standards for light-, medium- and heavy-duty vehicles and engines. The federal regulatory pressure on carmakers to raise EV shares is gone; California's zero-emission vehicle rules had already been overturned by Congress in 2025 under the Congressional Review Act.",
+  "impact": [
+   "US EV uptake now depends on the market rather than regulation",
+   "North American EV battery demand expectations fall further, leaving storage as the main growth driver"
+  ],
+  "bi": {
+   "levelNote": "North American EV battery demand falls",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Tilt North American capacity plans towards storage"
+   ]
+  },
+  "milestones": [
+   "EPA publishes the rescission rule"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "EPA publishes the rescission rule"
+   ],
+   "outlook": "Published 18 Feb 2026, repealing all GHG standards for light, medium and heavy vehicles; litigation expected"
+  },
+  "act": {
+   "ref": "EPA rescission of the endangerment finding and motor vehicle GHG standards",
+   "statusNote": "Published 18 Feb 2026, repealing all GHG standards for light, medium and heavy vehicles; litigation expected",
+   "basis": "Clean Air Act section 202(a)(1)"
+  }
+ },
+ "us-states-storage": {
+  "name": "US state energy storage targets and procurement",
+  "short": "US state storage policy",
+  "tags": [
+   "Storage",
+   "State policy",
+   "Procurement targets"
+  ],
+  "summary": "As federal credits tighten, state policy remains the main driver of US storage demand. California set the first procurement target in 2010 and now has over 21 GW installed; New York's PSC raised its target to 6 GW by 2030 in 2024; Illinois' Clean and Reliable Grid Affordability Act of January 2026 requires 3 GW of utility-scale storage by 2030; Virginia raised its 2040 short-duration target to about 16.8 GW in 2026. Texas has no target but its wholesale market makes it the fastest-growing state. Thirteen states have procurement targets.",
+  "impact": [
+   "State targets underpin storage demand, but federal FEOC rules and the grid EO decide whether Chinese products can take part",
+   "Some state utility procurements may cite the DoD named list or grid EO to exclude Chinese suppliers"
+  ],
+  "bi": {
+   "levelNote": "US storage cell demand comes mainly from state targets",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Join state procurements with compliant supply chains"
+   ]
+  },
+  "milestones": [
+   "New York raises its 2030 target to 6 GW",
+   "Illinois enacts the Clean and Reliable Grid Affordability Act (3 GW storage)",
+   "Target year for New York's 6 GW and Illinois' 3 GW"
+  ],
+  "tracking": {
+   "source": "Federal Register / White House / USTR",
+   "items": [
+    "New York raises its 2030 target to 6 GW",
+    "Illinois enacts the Clean and Reliable Grid Affordability Act (3 GW storage)"
+   ],
+   "outlook": "13 states have storage procurement targets; Illinois and Virginia set or raised targets in 2026"
+  },
+  "act": {
+   "ref": "State storage procurement targets and market mechanisms",
+   "statusNote": "13 states have storage procurement targets; Illinois and Virginia set or raised targets in 2026",
+   "basis": "State legislation and utility commission orders"
   }
  }
 };

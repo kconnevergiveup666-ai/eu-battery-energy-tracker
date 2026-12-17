@@ -4136,5 +4136,390 @@ window.IMPACTS_EN = {
    "actions": [],
    "level": "low"
   }
+ },
+ "us-feoc-45x": {
+  "chain": "§45X excludes prohibited foreign entities → US cell plants cut Chinese content and use licensing → Chinese participation shifts from equity and direct supply to licensing and third-country supply",
+  "auto": {
+   "levelNote": "Shapes US carmakers' battery costs and how they partner with Chinese cell makers",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess credit eligibility of licensing deals with Chinese cell makers",
+    "Add FEOC compliance to battery supplier audits"
+   ],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "Storage cells and modules also fall under §45X, with separate §48E material rules",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check both §45X and §48E ratios for storage projects",
+    "Build non-Chinese supply alternatives"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "Chinese cathode, anode and electrolyte content in US battery components is capped by the threshold",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Direct supply to the US is constrained; production in third countries under non-prohibited ownership is the alternative"
+   ],
+   "support": [],
+   "actions": [
+    "Assess plants in North America or elsewhere with compliant ownership"
+   ],
+   "level": "high"
+  }
+ },
+ "us-48e-storage": {
+  "chain": "§48E adds material thresholds (55% → 75%) → US developers cut Chinese cells and systems → Chinese storage firms localise assembly or pivot to other markets",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Decides whether US storage projects get the 30% ITC",
+   "segments": [],
+   "compliance": [
+    "Developers must calculate and document the cost ratio"
+   ],
+   "access": [
+    "Chinese storage systems lose competitiveness in the US"
+   ],
+   "support": [],
+   "actions": [
+    "Provide US customers with supply-chain data for the ratio",
+    "Assess US assembly"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "Indirectly limits Chinese materials in US storage supply chains",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track materials demand from new US storage cell capacity"
+   ],
+   "level": "medium"
+  }
+ },
+ "us-30d-end": {
+  "chain": "Purchase credit ends → US EV demand slows → North American battery and materials investment delayed",
+  "auto": {
+   "levelNote": "Losing the credit directly hits US EV sales",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Reassess US EV line-up and pricing"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "Indirectly lowers North American materials demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "us-301-china": {
+  "chain": "Section 301 raises duties on Chinese batteries, graphite and EVs → Chinese price advantage narrows → supply moves to third countries, facing origin and anti-circumvention checks",
+  "auto": {
+   "levelNote": "100% duty on Chinese EVs",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Chinese vehicle exports to the US are not viable"
+   ],
+   "support": [],
+   "actions": [],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "Storage battery duty rose from 7.5% to 25% in 2026",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Renegotiate prices and delivery terms with US customers"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "25% on graphite, magnets and critical minerals",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess non-Chinese-origin supply"
+   ],
+   "level": "high"
+  }
+ },
+ "us-301-global": {
+  "chain": "IEEPA tariffs struck down → Section 122 and Section 301 used instead → excess-capacity duties on China and third countries → higher costs for direct and third-country routes",
+  "auto": {
+   "levelNote": "Vehicle and parts exporters such as Mexico and Thailand are also investigated",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess risk to US exports from Mexican and Southeast Asian plants"
+   ],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "US storage export costs rise further",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Agree tariff-change sharing clauses with US customers"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "Some raw materials may fall in exempt annexes",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check product lists in Annexes A and B"
+   ],
+   "level": "medium"
+  }
+ },
+ "us-icts-cv": {
+  "chain": "Connected-vehicle ban → Chinese carmakers and suppliers exit the US → North American de-risking extends to electronics and software",
+  "auto": {
+   "levelNote": "Chinese carmakers and connectivity suppliers are excluded from the US",
+   "segments": [],
+   "compliance": [
+    "Carmakers must file declarations of conformity with BIS"
+   ],
+   "access": [
+    "China-controlled carmakers may not sell connected vehicles"
+   ],
+   "support": [],
+   "actions": [
+    "Replace software and modules supplied to US carmakers ahead of time"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "us-uflpa": {
+  "chain": "UFLPA list reaches lithium and battery foil → US exports need raw-material traceability → together with the EU Forced Labour Regulation this drives full-chain tracing",
+  "auto": {
+   "levelNote": "Applies to vehicle and parts imports too",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Add UFLPA screening to supplier audits"
+   ],
+   "level": "medium"
+  },
+  "storage": {
+   "levelNote": "Storage imports are frequently checked and detained",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Prepare full supply-chain documentation"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "Lithium-salt and aluminium-foil producers are already listed",
+   "segments": [],
+   "compliance": [
+    "Avoid Xinjiang inputs"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "high"
+  }
+ },
+ "us-bps-eo": {
+  "chain": "Grid-equipment emergency → DOE can bar Chinese storage and inverters and order replacements → the US storage market largely closes to Chinese integrators",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Grid storage and inverters are expressly listed",
+   "segments": [],
+   "compliance": [],
+   "access": [
+    "Storage designed, made or supplied by Chinese firms may be barred"
+   ],
+   "support": [],
+   "actions": [
+    "Study DOE rules as soon as they appear after 24 December",
+    "Review remote-access and firmware-update arrangements"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "us-ndaa-battery": {
+  "chain": "Named defense procurement ban → named firms excluded from US public procurement → the list may be cited by other rules and states",
+  "auto": {
+   "levelNote": "Defense vehicle procurement affected",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "storage": {
+   "levelNote": "Military-base storage cannot use named firms' products",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "medium"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
+ },
+ "us-epa-ghg": {
+  "chain": "Vehicle standards repealed and credits ended → US EV demand slows → battery demand shifts to storage",
+  "auto": {
+   "levelNote": "Carmakers are no longer bound by federal GHG standards",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Reassess US EV launch plans"
+   ],
+   "level": "high"
+  },
+  "storage": {
+   "levelNote": "No direct storage impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  },
+  "upstream": {
+   "levelNote": "Indirectly lowers North American materials demand",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "low"
+  }
+ },
+ "us-states-storage": {
+  "chain": "State targets sustain demand → federal supply-chain rules limit Chinese products → demand flows to non-Chinese or US-assembled supply",
+  "auto": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  },
+  "storage": {
+   "levelNote": "Sets the size of each state's storage market",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track procurement in California, Texas, New York and Illinois",
+    "Check whether state procurements add supply-chain limits"
+   ],
+   "level": "high"
+  },
+  "upstream": {
+   "levelNote": "No direct impact",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [],
+   "level": "none"
+  }
  }
 };

@@ -1,12 +1,12 @@
 /*
- * markets.js —— 成员国落实情况（人工整理层）：第一批 7 国（德、法、意、西、荷、波、匈）
+ * markets.js —— 成员国落实情况（人工整理层）：德、法、意、西、荷、波、匈，及斯洛伐克、葡萄牙（投资概况）
  *   dossiers[id][country]: { status: done|partial|late|court|pending|direct|info|unknown, law, date, authority, note, url, verified }
  *   profiles[country]: 国家概况（summary + items[{t 主题, x 内容, u 来源, v:false 待核实}]）
  *   dates[]: 本国特有的时间节点 { c 国家, d 法规 id, date, label, v:false 待核实 }
  *   指令转化状态以欧委会侵权程序与公开追踪为依据，来源不一致处标记 verified:false。
  */
 window.MARKETS = {
- "asOf": "2026-11-20",
+ "asOf": "2026-12-17",
  "countries": [
   {
    "id": "de",
@@ -35,6 +35,14 @@ window.MARKETS = {
   {
    "id": "hu",
    "zh": "匈牙利"
+  },
+  {
+   "id": "sk",
+   "zh": "斯洛伐克"
+  },
+  {
+   "id": "pt",
+   "zh": "葡萄牙"
   }
  ],
  "statusLabels": {
@@ -614,6 +622,11 @@ window.MARKETS = {
     {
      "t": "产业布局",
      "x": "Stellantis 与宁德时代萨拉戈萨合资电池厂、远景 AESC 等项目"
+    },
+    {
+     "t": "投资补贴",
+     "x": "宁德时代与 Stellantis 萨拉戈萨 LFP 电池合资厂：投资最高 41 亿欧元、产能最高 50 GWh，原定 2026 年底投产；政府对 Stellantis 电池项目的支持累计近 3 亿欧元（含 1.33 亿欧元补贴）；中方派遣工人引发劳工和技术转移讨论",
+     "u": "https://www.prnewswire.com/news-releases/stellantis-and-catl-to-invest-up-to-4-1-billion-in-joint-venture-for-large-scale-lfp-battery-plant-in-spain-302327479.html"
     }
    ]
   },
@@ -660,6 +673,12 @@ window.MARKETS = {
     {
      "t": "产业布局",
      "x": "LG 新能源弗罗茨瓦夫电池工厂等"
+    },
+    {
+     "t": "投资补贴",
+     "x": "中国企业以电池材料项目为主：新宙邦（Capchem）什雷姆电解液工厂 2026 年 1 月宣布二期扩产，容百科技在科宁布局正极材料（待核实）；波兰投资区（PSI）为新项目提供企业所得税减免",
+     "u": "https://www.yicaiglobal.com/news/chinas-capchem-to-build-lithium-battery-materials-plant-in-saudi-arabia-for-usd260-million-boost-polish-factory-capacity",
+     "v": false
     }
    ]
   },
@@ -690,6 +709,46 @@ window.MARKETS = {
      "t": "电动车",
      "x": "无个人购车补贴，纯电车免注册税和年度车辆税",
      "u": "https://www.euronews.com/business/2026/04/17/electric-cars-which-european-countries-offer-the-most-support-in-2026"
+    },
+    {
+     "t": "投资与许可",
+     "x": "2026 年新政府收紧电池产业监管：8 月 1 日起开展全国电池产业专项检查，8 月 16 日取消“重点投资项目”豁免环保、自然保护和城市规划规定的安排；恩捷（Semcorp）德布勒森隔膜厂 6 月被责令停产，宁德时代 8 月因危废存储被罚款",
+     "u": "https://www.electrive.com/2026/09/16/hungary-increases-pressure-on-byd-and-catl/"
+    },
+    {
+     "t": "投资与许可",
+     "x": "德布勒森法院 2026-10-29 驳回居民对宁德时代环境许可的诉讼，判决为终审；主管机关仍可修改、暂停或撤销许可",
+     "u": "https://batteryindustry.net/hungarian-court-dismisses-challenge-to-catls-debrecen-battery-plant-chinese-state-media-reports/"
+    },
+    {
+     "t": "投资与许可",
+     "x": "新政府表示不支持宁德时代德布勒森二期扩建（待核实）",
+     "u": "https://kr-asia.com/hungarys-new-government-turns-up-pressure-on-chinas-byd-catl",
+     "v": false
+    }
+   ]
+  },
+  "sk": {
+   "summary": "人均汽车产量最高的欧盟国家；国轩高科与 InoBat 合资电池厂获政府援助。",
+   "items": [
+    {
+     "t": "投资补贴",
+     "x": "国轩高科与 InoBat 合资的舒拉尼电池厂（约 12 亿欧元、20 GWh）获政府援助 2.14 亿欧元，其中补贴 1.5 亿欧元、税收减免 6,400 万欧元，计划 2027 年全面投产",
+     "u": "https://batteriesnews.com/slovak-government-signed-an-investment-agreement-with-gotion-inobat-batteries-gib-to-build-an-advanced-gigafactory-in-slovakia/"
+    },
+    {
+     "t": "产业布局",
+     "x": "大众、起亚、Stellantis、捷豹路虎等整车厂，沃尔沃新电动车工厂在建"
+    }
+   ]
+  },
+  "pt": {
+   "summary": "中创新航锡尼什电池厂获国家利益项目认定和约 3.5 亿欧元激励。",
+   "items": [
+    {
+     "t": "投资补贴",
+     "x": "中创新航（CALB）锡尼什电池厂投资约 20.7 亿欧元，2026-01-20 签署投资合同，获约 3.5 亿欧元激励，被认定为国家利益项目；一期由 Mota-Engil 承建",
+     "u": "https://www.ess-news.com/2026/01/28/portugal-signs-off-e350-million-incentives-for-calbs-e2-07-billion-sines-battery-plant/"
     }
    ]
   }

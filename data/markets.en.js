@@ -9,7 +9,9 @@ window.MARKETS_EN = {
   "es": "Spain",
   "nl": "Netherlands",
   "pl": "Poland",
-  "hu": "Hungary"
+  "hu": "Hungary",
+  "sk": "Slovakia",
+  "pt": "Portugal"
  },
  "statusLabels": {
   "done": "Transposed",
@@ -418,6 +420,10 @@ window.MARKETS_EN = {
     {
      "t": "Industry",
      "x": "Stellantis–CATL Zaragoza battery JV, Envision AESC and other projects"
+    },
+    {
+     "t": "Investment aid",
+     "x": "CATL–Stellantis LFP joint venture in Zaragoza: up to €4.1bn and 50 GWh, originally due to start by end-2026; total government support for Stellantis' battery project is close to €300m (including a €133m grant); plans to bring in Chinese workers sparked debate on labour and technology transfer"
     }
    ]
   },
@@ -456,6 +462,10 @@ window.MARKETS_EN = {
     {
      "t": "Industry",
      "x": "LG Energy Solution's Wrocław battery plant and others"
+    },
+    {
+     "t": "Investment aid",
+     "x": "Chinese investment is mostly in materials: Capchem announced a second electrolyte phase at Śrem in January 2026 and Ronbay has a cathode project in Konin (to verify); the Polish Investment Zone offers corporate income tax relief for new projects"
     }
    ]
   },
@@ -481,6 +491,40 @@ window.MARKETS_EN = {
     {
      "t": "EVs",
      "x": "No private purchase subsidy; BEVs exempt from registration and annual vehicle tax"
+    },
+    {
+     "t": "Investment & permits",
+     "x": "The new government tightened oversight in 2026: a nationwide battery-industry inspection from 1 August, and on 16 August it withdrew the exemption letting 'key investment projects' bypass environmental, nature and planning rules; Semcorp's Debrecen separator plant was ordered to stop in June and CATL was fined in August over hazardous-waste storage"
+    },
+    {
+     "t": "Investment & permits",
+     "x": "A Debrecen court dismissed residents' challenge to CATL's environmental permit on 2026-10-29 with final effect; the authority can still amend, suspend or revoke the permit"
+    },
+    {
+     "t": "Investment & permits",
+     "x": "The new government reportedly does not back phase two of CATL's Debrecen expansion (to verify)"
+    }
+   ]
+  },
+  "sk": {
+   "summary": "The EU's highest car output per capita; the Gotion–InoBat battery plant receives state aid.",
+   "items": [
+    {
+     "t": "Investment aid",
+     "x": "The Gotion–InoBat plant in Šurany (about €1.2bn, 20 GWh) received €214m in state aid — a €150m grant and €64m in tax relief — with full production planned for 2027"
+    },
+    {
+     "t": "Industry",
+     "x": "Plants of VW, Kia, Stellantis and JLR, with a new Volvo EV plant under construction"
+    }
+   ]
+  },
+  "pt": {
+   "summary": "CALB's Sines battery plant is a project of national interest with about €350m in incentives.",
+   "items": [
+    {
+     "t": "Investment aid",
+     "x": "CALB's Sines plant (about €2.07bn) signed its investment contract on 2026-01-20 with about €350m in incentives and project-of-national-interest status; Mota-Engil builds phase one"
     }
    ]
   }
