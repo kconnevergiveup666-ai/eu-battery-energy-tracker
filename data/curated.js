@@ -1002,10 +1002,10 @@ window.CURATED = [
         { date: "2026-04-29", lane: "epc", text: "INTA/ITRE/IMCO 联合委员会程序（第59条），三位报告员任命：Cavazzini（INTA）、Grudler（ITRE）、Jouvet（IMCO）" },
         { date: "2026-09-09", lane: "epc", text: "三位报告员发布联合报告草案（267 条修正案）：“欧洲制造”与低碳门槛 2036 年升至 50%；纳入海事制造；战略材料扩展至建筑用塑料；提高风机/光伏/热泵/核电的欧盟成分" },
         { date: "2026-12-01", lane: "epc", text: "联合委员会表决（Legislative Train 排期）", planned: true },
-        { date: "2026-12-14", lane: "epc", text: "媒体报道（MLex）：委员会表决推迟至 12 月 14 日，修正案超过 5,000 条", planned: true, src: "MLex（媒体）", verified: false },
-        { date: "2026-12-14", lane: "epp", text: "全会表决并确定议会谈判立场（日期待定；OEIL 已撤下原 12 月 14 日预测）", planned: true }
+        { date: "2026-12-14", lane: "epc", text: "三委员会联合表决通过报告 A10-0349/2026，并决定进入三方谈判（此前 MLex 报道修正案超过 5,000 条）" },
+        { date: "2026-12-15", lane: "epp", text: "全会宣布委员会进入三方谈判的决定（议事规则第 72 条）" }
       ],
-      outlook: "议会与理事会立场均预计在 2026 年底前后形成，2027 年进入三方谈判；理事会内部对“欧洲制造”概念分歧明显。"
+      outlook: "议会三委员会已于 2026-12-14 获得谈判授权；理事会立场预计 2027 年初前后形成，随后进入三方谈判；理事会内部对“欧洲制造”概念分歧明显。"
     },
     milestones: []
   },
@@ -2125,7 +2125,7 @@ window.CURATED = [
       { date: "2026-03-17", stage: "wp", label: "环境理事会政策辩论", body: "环境理事会" },
       { date: "2026-06-25", stage: "wp", label: "环境理事会第二次政策辩论", body: "环境理事会" },
       { date: "2026-12-09", stage: "wp", label: "成员国未能就理事会立场达成一致（媒体报道）", body: "常驻代表委员会" },
-      { date: "2026-12-16", stage: "ga", label: "主席国再次尝试达成总体方针（媒体报道）", body: "理事会", planned: true }
+      { date: "2026-12-16", stage: "ga", label: "主席国再次尝试达成总体方针（结果尚未公布）", body: "理事会" }
     ],
     tracking: {
       asOf: "2026-10-25", source: "EP Legislative Train",
@@ -2136,10 +2136,10 @@ window.CURATED = [
         { date: "2026-04-17", lane: "epc", text: "报告员发布报告草案（提出进一步重大修改）" },
         { date: "2026-04-29", lane: "other", text: "欧洲经济和社会委员会通过意见（报告员 Matteo Borsani）" },
         { date: "2026-10-14", lane: "other", text: "欧洲地区委员会通过“汽车一揽子”意见" },
-        { date: "2026-11-23", lane: "epp", text: "全会表决预计日期（Legislative Train）；OEIL 现定为 2026-12-15", planned: true },
+        { date: "2026-11-23", lane: "epp", text: "全会通过议会谈判立场（363 : 189 : 102），2035 年乘用车减排 95%，其中至多 7.5% 用欧盟低碳钢补偿" },
         { date: "2026-12-10", lane: "other", text: "媒体报道（electrive）：成员国 12 月 9 日仍未就理事会立场达成一致，主席国将于 12 月 16 日再试", src: "electrive（媒体）" }
       ],
-      outlook: "ENVI 已于 2026-11-04 表决，全会定于 2026-12-15；理事会立场 12-09 未能达成，主席国定于 12-16 再试，之后启动三方谈判。"
+      outlook: "议会已于 2026-12-15 通过谈判立场；理事会立场 12-09 未能达成，12-16 再次尝试的结果尚未公布，理事会立场形成后启动三方谈判。"
     },
     milestones: []
   },

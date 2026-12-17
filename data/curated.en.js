@@ -806,17 +806,17 @@ window.CURATED_EN = {
     "Joint INTA/ITRE/IMCO procedure (Rule 59); three rapporteurs appointed: Cavazzini (INTA), Grudler (ITRE), Jouvet (IMCO)",
     "Rapporteurs publish joint draft report (267 amendments): ‘Made in Europe’ and low-carbon thresholds up to 50% by 2036; maritime manufacturing included; strategic materials extended to construction plastics; higher EU content for wind, solar, heat pumps and nuclear",
     "Joint committee vote (Legislative Train schedule)",
-    "Press report (MLex): committee vote postponed to 14 December, over 5,000 amendments",
-    "Plenary vote and EP negotiating position (date open; OEIL has withdrawn the earlier 14 December forecast)"
+    "Joint committees adopt report A10-0349/2026 and decide to enter trilogues (MLex earlier reported over 5,000 amendments)",
+    "Plenary announces the committee decision to enter trilogues (Rule 72)"
    ],
-   "outlook": "EP and Council positions are both expected around end-2026, with trilogues in 2027; member states are clearly divided over the ‘Made in Europe’ concept.",
+   "outlook": "The three Parliament committees obtained a negotiating mandate on 2026-12-14; the Council position is expected around early 2027, followed by trilogues; member states are clearly divided over the ‘Made in Europe’ concept.",
    "src": [
     null,
     null,
     null,
     null,
     null,
-    "MLex (press)",
+    null,
     null
    ]
   }
@@ -1857,7 +1857,7 @@ window.CURATED_EN = {
     "body": "Coreper"
    },
    {
-    "label": "Presidency tries again for a general approach (media reports)",
+    "label": "Presidency tries again for a general approach (outcome not yet published)",
     "body": "Council"
    }
   ],
@@ -1869,10 +1869,10 @@ window.CURATED_EN = {
     "Rapporteur publishes draft report (proposing further major changes)",
     "EESC adopts opinion (rapporteur Matteo Borsani)",
     "Committee of the Regions adopts opinion on the Automotive Package",
-    "Expected plenary vote (Legislative Train); OEIL now lists 2026-12-15",
+    "Plenary adopts Parliament's negotiating position (363 : 189 : 102): 95% cut for cars in 2035, up to 7.5% of it offset with EU low-carbon steel",
     "Press report (electrive): Member States still had no Council position on 9 December; the Presidency will try again on 16 December"
    ],
-   "outlook": "ENVI voted on 2026-11-04 and the plenary is set for 2026-12-15; Member States failed to agree a Council position on 12-09 and the Presidency will try again on 12-16, followed by trilogues.",
+   "outlook": "Parliament adopted its negotiating position on 2026-12-15; Member States failed to agree a Council position on 12-09 and the outcome of the 12-16 attempt has not been published; trilogues start once the Council has a position.",
    "src": [
     null,
     null,
