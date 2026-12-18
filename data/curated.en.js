@@ -2601,6 +2601,275 @@ window.CURATED_EN = {
    "New deadline for national AI regulatory sandboxes"
   ]
  },
+ "diversifyeu": {
+  "name": "DiversifyEU package (Diversification Instrument, faster trade defence, ReadyEU)",
+  "short": "DiversifyEU Diversification Instrument",
+  "tags": [
+   "High-risk dependency",
+   "Tariffs and quotas",
+   "Faster anti-dumping",
+   "Investment screening"
+  ],
+  "summary": "On 9 December 2026 the Commission proposed the DiversifyEU economic-security package: (1) a Diversification Instrument regulation (reportedly COM(2026) 1181) letting the Commission, once it identifies a 'high-risk dependency' (reportedly typically one third country supplying 50%+ of EU imports), impose tariffs, quotas, export restrictions or service conditions, with immediate application in urgent cases; firms producing covered goods would face mandatory FDI screening (reportedly Art. 20). The Commission has named permanent magnets and inverters as high-risk dependencies, lists lithium batteries as a priority, and puts storage-battery dependency at about 60%. (2) Faster trade defence: provisional anti-dumping duties within 6 months instead of 7, an indicative 7 months for anti-subsidy duties, and registration of imports from day one. (3) ReadyEU: rapid countermeasures, including FDI limits, against third-country coercion. It also amends the vehicle type-approval regulation and the Trade Secrets Directive.",
+  "impact": [
+   "Chinese storage batteries, inverters and magnets could face tariffs or quotas",
+   "Provisional anti-dumping and anti-subsidy duties come sooner, with imports registered from day one, raising retroactive-duty risk",
+   "Investments in producing covered goods in the EU would face mandatory FDI screening"
+  ],
+  "bi": {
+   "levelNote": "The EU's new trade tool against single-source dependency, with storage batteries and inverters first in line",
+   "segments": [
+    "Exports to the EU",
+    "Energy storage systems",
+    "Plants in the EU"
+   ],
+   "compliance": [],
+   "access": [
+    "Once storage batteries or inverters are deemed high-risk dependencies, extra tariffs or import quotas may apply"
+   ],
+   "support": [],
+   "actions": [
+    "Track the Commission's dependency reports and first designations",
+    "Assess EU or third-country capacity to spread risk"
+   ]
+  },
+  "milestones": [
+   "Commission proposes the DiversifyEU package"
+  ],
+  "act": {
+   "statusNote": "Proposed 9 Dec 2026; before Parliament and Council; procedure number to be confirmed"
+  }
+ },
+ "crma-amend": {
+  "name": "Targeted amendment of the Critical Raw Materials Act (RESourceEU)",
+  "short": "CRMA amendment",
+  "tags": [
+   "CRM Centre",
+   "Joint purchasing",
+   "Stockpiling",
+   "Recycling"
+  ],
+  "summary": "Proposed on 3 December 2025 with the RESourceEU Action Plan, the amendment to the Critical Raw Materials Act (Regulation (EU) 2024/1252) simplifies governance and boosts recycling capacity and the secondary market, especially for permanent magnets. The Council adopted its general approach on 4 March 2026; Parliament adopted its first-reading position on 20 October 2026 (470 in favour), creating an EU-level European CRM Centre with 18 task areas including joint purchasing and stockpile coordination. Parliament's text reportedly excludes suppliers established in, or controlled by, countries holding over 40% of global capacity from joint purchasing. The first trilogue was held on 4 November 2026.",
+  "impact": [
+   "If Parliament's text survives, Chinese suppliers would be shut out of EU joint purchasing of critical raw materials",
+   "Support for recycling and secondary materials favours recycling projects in Europe"
+  ],
+  "bi": {
+   "levelNote": "Decides whether Chinese firms can take part in EU raw-material purchasing and stockpiling",
+   "segments": [
+    "Materials sourcing",
+    "Recycling"
+   ],
+   "compliance": [],
+   "access": [
+    "Joint purchasing may exclude suppliers from countries with over 40% of global capacity"
+   ],
+   "support": [
+    "Recycling and magnet projects in Europe may get support"
+   ],
+   "actions": [
+    "Track whether the 40% exclusion survives the trilogues"
+   ]
+  },
+  "milestones": [
+   "Commission proposes the amendment"
+  ]
+ },
+ "bat-omnibus8": {
+  "name": "Batteries Regulation simplification (Environmental Omnibus VIII)",
+  "short": "Batteries Regulation Omnibus VIII",
+  "tags": [
+   "Battery passport",
+   "Removability",
+   "Producer definition",
+   "Simplification"
+  ],
+  "summary": "Proposed on 10 December 2025 in the Environmental Omnibus (COM(2025) 981, also amending the Industrial Emissions Portal Regulation): LMT batteries become removable and replaceable at module rather than cell level; the end-user removability duty for portable batteries in appliances only professionals may open is postponed to February 2028; a definition of 'substance of very high concern' is added; the producer definition is widened to distance sellers using any selling technique; and duplicate reporting is cut. Parliament's position would exempt industrial batteries under contracts signed before August 2023 from the battery passport. The Council reportedly agreed its position in June 2026 and Parliament's ENVI committee adopted its report on 1 December. A companion file, 2025/0395(COD), would suspend until 1 January 2035 the duty to appoint an authorised representative for battery and packaging EPR (EU-based producers only). Core obligations such as the battery passport (from 18 Feb 2027) and due diligence stay.",
+  "impact": [
+   "Core duties such as the battery passport (still from 18 Feb 2027) and due diligence remain",
+   "Distance sellers become producers, which matters for cross-border online battery sales",
+   "The authorised-representative suspension helps only EU-based producers; non-EU firms still need one"
+  ],
+  "bi": {
+   "levelNote": "Technical simplification that leaves core duties such as the battery passport intact",
+   "segments": [
+    "Exports to the EU",
+    "Compliance"
+   ],
+   "compliance": [
+    "Prepare the battery passport for 18 Feb 2027 as planned"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the final text on passport exemptions and the producer definition"
+   ]
+  },
+  "milestones": [
+   "Commission proposes the Environmental Omnibus (incl. Batteries Regulation amendments)"
+  ]
+ },
+ "corporate-fleets": {
+  "name": "Clean Corporate Vehicles Regulation",
+  "short": "Clean corporate vehicles",
+  "tags": [
+   "Corporate fleets",
+   "Zero-emission cars",
+   "Made in EU",
+   "Subsidies"
+  ],
+  "summary": "Proposed on 16 December 2025 in the automotive package: zero-emission shares for new cars and vans registered by large corporate fleets, with delegated acts to define 'made in EU'. Parliament adopted its position on 15 December 2026 (420 in favour): indicative national targets for 2030 and 2035 replace binding ones, covering companies with over 250 employees and EUR 50m turnover; public money for buying, leasing or using corporate cars and vans would support only clean vehicles made in the EU (from 2028 or 2032, reports differ). The Council has not yet agreed its general approach.",
+  "impact": [
+   "Imported EVs may be excluded from corporate-fleet incentives",
+   "Corporate fleets account for over half of EU new-car sales, so the 'made in EU' test matters widely"
+  ],
+  "bi": {
+   "levelNote": "'Made in EU' subsidy conditions directly affect Chinese EV brands in the fleet market",
+   "segments": [
+    "Exports to the EU",
+    "Plants in the EU"
+   ],
+   "compliance": [],
+   "access": [
+    "Imported EVs may lose corporate-fleet incentives"
+   ],
+   "support": [
+    "EVs built in the EU benefit"
+   ],
+   "actions": [
+    "Track the delegated act defining 'made in EU'"
+   ]
+  },
+  "milestones": [
+   "Commission proposes the clean corporate vehicles regulation"
+  ]
+ },
+ "procurement-act": {
+  "name": "EU Public Procurement Act (with a European preference framework)",
+  "short": "EU Public Procurement Act",
+  "tags": [
+   "Public procurement",
+   "European preference",
+   "Regulation"
+  ],
+  "summary": "Proposed on 9 September 2026 (COM(2026) 590), the Act replaces the three procurement directives with a single directly applicable regulation and sets a horizontal framework for European preference (measures listed in Art. 73). Applying European preference is voluntary for buyers, with safeguards against impracticable or disproportionately costly procurement. It works alongside the 'made in EU' rules in the Industrial Accelerator Act.",
+  "impact": [
+   "Non-European products may be disadvantaged in public tenders for storage, grids and buses"
+  ],
+  "bi": {
+   "levelNote": "European preference in procurement affects storage and e-bus tenders",
+   "segments": [
+    "Energy storage systems",
+    "Exports to the EU"
+   ],
+   "compliance": [],
+   "access": [
+    "Public projects may favour European products"
+   ],
+   "support": [],
+   "actions": [
+    "Track how European preference fits with the Industrial Accelerator Act"
+   ]
+  },
+  "milestones": [
+   "Commission proposes the procurement regulation"
+  ]
+ },
+ "fdi-screening": {
+  "name": "Foreign Direct Investment Screening Regulation (revised)",
+  "short": "FDI Screening Regulation",
+  "tags": [
+   "FDI screening",
+   "Greenfield",
+   "Critical technologies"
+  ],
+  "summary": "Regulation (EU) 2026/1386 replaces 2019/452 and applies from 17 January 2028: every member state must run a screening mechanism with a minimum scope for sensitive sectors, covering investments by EU firms ultimately controlled from outside the EU; screening greenfield investments is optional; and a Commission case database and information sharing are added. The DiversifyEU proposal would add mandatory screening for firms producing goods with high-risk dependencies.",
+  "impact": [
+   "Chinese acquisitions and some new investments in Europe face national screening"
+  ],
+  "bi": {
+   "levelNote": "Affects timing and conditions for Chinese battery and materials investment in Europe",
+   "segments": [
+    "Plants in the EU"
+   ],
+   "compliance": [
+    "Allow time for screening of EU investments"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Build screening time into deal timetables"
+   ]
+  },
+  "milestones": [
+   "New FDI screening regulation applies"
+  ]
+ },
+ "auto-omnibus": {
+  "name": "Automotive Omnibus (type approval, Euro 7)",
+  "short": "Automotive Omnibus",
+  "tags": [
+   "Type approval",
+   "Euro 7",
+   "Small EV M1E"
+  ],
+  "summary": "Proposed on 16 December 2025 in the automotive package, amending type-approval Regulation (EU) 2018/858, Euro 7 Regulation (EU) 2024/1257 and noise rules: a new small-EV subcategory M1E, and the mandatory low-temperature lab test (Type 6) replaced by real-driving emissions testing. Under review in Parliament and Council, with member states still debating N1/N2 weight thresholds for electric vans. DiversifyEU separately proposes further type-approval changes.",
+  "impact": [
+   "A new M1E small-EV category may ease small EVs into the EU"
+  ],
+  "bi": {
+   "levelNote": "Technical changes affecting vehicle type approval",
+   "segments": [
+    "Exports to the EU"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the M1E category and e-van weight thresholds"
+   ]
+  },
+  "milestones": [
+   "Commission proposes the Automotive Omnibus"
+  ],
+  "act": {
+   "statusNote": "Proposed 16 Dec 2025; before Parliament and Council; procedure number to be confirmed"
+  }
+ },
+ "rfg2": {
+  "name": "Revised network code on generator grid connection (RfG 2.0, covering storage)",
+  "short": "Grid code RfG 2.0",
+  "tags": [
+   "Grid connection",
+   "Storage",
+   "Grid-forming"
+  ],
+  "summary": "The Commission published a draft revision of the grid-connection network code on 8 July 2026, with feedback until 25 August: electricity storage modules are formally brought into the code, with frequency, voltage and grid-forming requirements. Energy Storage Europe welcomed it but asked for clarity on bidirectional storage. Once adopted it applies directly as a Commission regulation, with transition periods.",
+  "impact": [
+   "Storage projects in Europe must meet new grid-connection requirements; plan product certification early"
+  ],
+  "bi": {
+   "levelNote": "Affects grid-connection certification for storage products",
+   "segments": [
+    "Energy storage systems"
+   ],
+   "compliance": [
+    "Storage inverters and systems must meet frequency, voltage and grid-forming requirements"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess product compliance with grid-forming and other new requirements"
+   ]
+  },
+  "milestones": [
+   "Commission publishes draft grid-code revision",
+   "Feedback period closes"
+  ],
+  "act": {
+   "statusNote": "Draft published 8 Jul 2026; feedback closed 25 Aug; awaiting adoption"
+  }
+ },
  "uk-zev": {
   "name": "UK Zero Emission Vehicle (ZEV) Mandate",
   "short": "UK ZEV mandate",
