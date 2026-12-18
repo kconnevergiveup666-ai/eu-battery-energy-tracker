@@ -3235,11 +3235,11 @@ window.CURATED_EN = {
    "E-trucks",
    "Phased manufacturing"
   ],
-  "summary": "PM E-DRIVE is India's current EV demand subsidy, notified on 29 September 2024 with ₹10,900 crore for e-2Ws, e-3Ws, e-buses, e-trucks, e-ambulances and charging. Subsidised models must be certified under the Phased Manufacturing Programme (PMP) by MHI testing agencies, meaning key parts such as batteries, motors and controllers must be made in India on a set timeline. In August 2025 the scheme was extended to 31 March 2028, mainly for e-trucks, e-buses and testing equipment; subsidies for e-2Ws and e-3Ws still ended on 31 March 2026. The scheme closes early if funds run out.",
+  "summary": "PM E-DRIVE is India's current EV demand subsidy, notified on 29 September 2024 with ₹10,900 crore for e-2Ws, e-3Ws, e-buses, e-trucks, e-ambulances and charging. Subsidised models must be certified under the Phased Manufacturing Programme (PMP) by MHI testing agencies, meaning key parts such as batteries, motors and controllers must be made in India on a set timeline. In August 2025 the scheme was extended to 31 March 2028, mainly for e-trucks, e-buses and testing equipment; the e-2W subsidy, first due to end in March 2026, was moved to 31 July 2026 and then in August to 31 March 2028 with an extra ₹1,000 crore, capped at ₹5,000 per vehicle; e-3W support also continues to 2028. The scheme closes early if funds run out.",
   "impact": [
    "Models using imported vehicles or packs get no subsidy, so PMP works as a localisation rule attached to subsidies",
    "E-buses (14,028 units, ₹4,391 crore) and e-trucks are the main subsidy lines left for 2026–2028",
-   "Localisation rules for e-buses and e-trucks reportedly tightened from September 2026 (including traction motors) (to be verified)"
+   "The e-2W subsidy was extended twice in 2026 and now runs to 31 Mar 2028, capped at ₹5,000"
   ],
   "bi": {
    "levelNote": "Packs must be assembled locally for vehicles to qualify",
@@ -3255,20 +3255,22 @@ window.CURATED_EN = {
   },
   "milestones": [
    "PM E-DRIVE notified (₹10,900 crore)",
-   "E-2W and e-3W subsidies end",
+   "E-2W cut-off set at 31 Jul 2026; e-3Ws continue to 2028",
+   "E-2W subsidy extended to 31 Mar 2028 with ₹1,000 crore more",
    "Scheme ends (e-trucks, e-buses, testing agencies)"
   ],
   "tracking": {
    "source": "PIB / Government of India",
    "items": [
     "PM E-DRIVE notified (₹10,900 crore)",
-    "E-2W and e-3W subsidies end"
+    "E-2W cut-off set at 31 Jul 2026; e-3Ws continue to 2028",
+    "E-2W subsidy extended to 31 Mar 2028 with ₹1,000 crore more"
    ],
-   "outlook": "Extended to 31 Mar 2028; e-2W and e-3W subsidies ended 31 Mar 2026"
+   "outlook": "Runs to 31 Mar 2028; e-2W subsidy extended to 31 Mar 2028 with ₹1,000 crore more"
   },
   "act": {
    "ref": "PM E-DRIVE scheme (Ministry of Heavy Industries)",
-   "statusNote": "Extended to 31 Mar 2028; e-2W and e-3W subsidies ended 31 Mar 2026",
+   "statusNote": "Runs to 31 Mar 2028; e-2W subsidy extended in August 2026 to 31 Mar 2028 (₹5,000 cap)",
    "basis": "Notified 29 Sep 2024, outlay ₹10,900 crore, fund-limited"
   }
  },
@@ -5996,7 +5998,7 @@ window.CURATED_EN = {
    "BIS",
    "Lithium batteries"
   ],
-  "summary": "Sealed lithium cells and batteries sold in or imported into India must be registered with BIS under IS 16046 (Part 2), and customs clears imports against the registration. After cases of misdeclared capacity, a MeitY order of 3 February 2026 made rated-capacity verification testing compulsory, and BIS guidelines took effect immediately. BIS registration timelines are long and are one of the main compliance hurdles for Chinese battery makers entering India.",
+  "summary": "Portable sealed lithium cells and batteries sold in or imported into India must be registered with BIS under IS 16046 (Part 2), and customs clears imports against the registration. After cases of misdeclared capacity, a MeitY order of 3 February 2026 added rated-capacity verification to testing; under BIS guidelines new licence applications must include it from 30 April 2027, while existing licences stay valid until expiry. EV and storage batteries are outside this scheme and follow AIS-156 and other standards. BIS registration timelines are long and are one of the main compliance hurdles for Chinese battery makers entering India.",
   "impact": [
    "Lithium cells and batteries for India need BIS registration and capacity testing in advance",
    "Registration timelines shape product launch schedules"
@@ -6014,18 +6016,19 @@ window.CURATED_EN = {
    ]
   },
   "milestones": [
-   "MeitY orders compulsory rated-capacity verification"
+   "MeitY orders compulsory rated-capacity verification",
+   "New BIS licences require rated-capacity verification"
   ],
   "tracking": {
    "source": "MeitY / BIS (India)",
    "items": [
     "MeitY orders compulsory rated-capacity verification"
    ],
-   "outlook": "A MeitY order of 3 Feb 2026 mandates rated-capacity verification testing for lithium cells and batteries"
+   "outlook": "From 30 Apr 2027 new licences need rated-capacity verification; existing licences valid until expiry"
   },
   "act": {
    "ref": "Electronics and IT Goods (Requirement of Compulsory Registration) Order, 2021, and IS 16046 lithium battery standard",
-   "statusNote": "A MeitY order of 3 Feb 2026 mandates rated-capacity verification testing for lithium cells and batteries",
+   "statusNote": "From 30 Apr 2027 new licence applications need rated-capacity verification",
    "basis": "BIS Compulsory Registration Scheme (CRS)"
   }
  }

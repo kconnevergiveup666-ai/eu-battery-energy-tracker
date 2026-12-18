@@ -5500,8 +5500,8 @@ window.IMPACTS = {
    "actions": []
   },
   "storage": {
-   "level": "medium",
-   "levelNote": "储能用电芯同样须注册",
+   "level": "low",
+   "levelNote": "储能电池不适用这一制度",
    "segments": [],
    "compliance": [],
    "access": [],

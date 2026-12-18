@@ -5156,7 +5156,7 @@ window.IMPACTS_EN = {
    "actions": [
     "Track the APDP review and tariff changes"
    ],
-   "level": "medium"
+   "level": "low"
   },
   "storage": {
    "levelNote": "No direct impact",
@@ -5253,7 +5253,7 @@ window.IMPACTS_EN = {
    "level": "low"
   },
   "storage": {
-   "levelNote": "Storage cells also need registration",
+   "levelNote": "Storage batteries are outside this scheme",
    "segments": [],
    "compliance": [],
    "access": [],
