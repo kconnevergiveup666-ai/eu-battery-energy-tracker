@@ -4619,7 +4619,7 @@ window.CURATED = [
     "ref": "总统条例 2023 年第 79 号第 19A 条及投资部实施条例",
     "status": "adopted",
     "url": "https://en.antaranews.com/news/379465/indonesia-to-end-incentives-for-imported-cbu-bevs-in-2026",
-    "statusNote": "整车进口激励 2025-12-31 结束；2026–2027 年须按进口数量 1:1 本地生产",
+    "statusNote": "整车进口激励 2025-12-31 结束；2026–2027 年须按进口数量 1:1 本地生产；比亚迪苏邦工厂 2026-09 投产",
     "basis": "整车进口激励须以本地生产承诺和保函为条件"
    },
    "nameZh": "印尼电动车整车进口激励与 1:1 本地生产承诺",
@@ -4653,13 +4653,18 @@ window.CURATED = [
      "label": "电动车整车进口激励结束"
     },
     {
+     "date": "2026-09-03",
+     "kind": "info",
+     "label": "比亚迪苏邦工厂投产（年产能 15 万辆）"
+    },
+    {
      "date": "2027-12-31",
      "kind": "deadline",
      "label": "1:1 本地生产承诺履约期限"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "印尼政府（JDIH / ESDM）",
     "url": "https://en.antaranews.com/news/379465/indonesia-to-end-incentives-for-imported-cbu-bevs-in-2026",
     "items": [
@@ -4667,9 +4672,14 @@ window.CURATED = [
       "date": "2025-12-31",
       "lane": "id",
       "text": "电动车整车进口激励结束"
+     },
+     {
+      "date": "2026-09-03",
+      "lane": "id",
+      "text": "比亚迪苏邦工厂投产（年产能 15 万辆）"
      }
     ],
-    "outlook": "整车进口激励 2025-12-31 结束；2026–2027 年须按进口数量 1:1 本地生产"
+    "outlook": "整车进口激励 2025-12-31 结束；2026–2027 年须按进口数量 1:1 本地生产；比亚迪苏邦工厂 2026-09 投产"
    }
   },
   {
@@ -4683,7 +4693,7 @@ window.CURATED = [
     "ref": "财政部条例（增值税政府承担 PPN DTP）",
     "status": "draft",
     "url": "https://indonesiabusinesspost.com/6597/energy-and-resources/indonesia-prepares-new-ev-tax-incentives-and-motorcycle-subsidies-starting-june-2026",
-    "statusNote": "2025 年激励已到期；2026 年新方案多次推迟，截至 2026 年 10 月尚未发布",
+    "statusNote": "2025 年激励已到期；2026 年新方案截至 2026 年 9 月仍未发布",
     "basis": "与 TKDN 挂钩的电动车增值税激励"
    },
    "nameZh": "印尼电动车增值税激励（与本地含量挂钩）",
@@ -4695,7 +4705,7 @@ window.CURATED = [
     "TKDN",
     "镍基电池"
    ],
-   "summaryZh": "印尼此前对本地生产、TKDN 达到 40% 的纯电动车给予部分增值税由政府承担（PPN DTP）的优惠，2025 年的优惠已到期。政府计划推出新方案：按本地含量给予 40%–100% 不等的增值税减免，最高档优先给予使用镍基电池的纯电动车，不含混动，设 10 万辆配额。方案原定 2026 年中实施，多次推迟；据报道截至 2026 年 10 月实施条例尚未发布，待核实。",
+   "summaryZh": "印尼此前对本地生产、TKDN 达到 40% 的纯电动车给予部分增值税由政府承担（PPN DTP）的优惠，2025 年的优惠已到期。政府讨论的新方案按电池类型和本地含量给予 40%–100% 的增值税减免，镍基电池最高；8 月另有方案提出全额免除奢侈品销售税并给予 40% 增值税减免。方案原定 2026 年中实施，多次推迟，据报道截至 2026 年 9 月 22 日实施条例仍未发布。",
    "impactZh": [
     "新方案把税收优惠与镍基电池挂钩，对磷酸铁锂车型不利",
     "实施时间不确定，影响印尼电动车定价和销量"
@@ -4720,7 +4730,7 @@ window.CURATED = [
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "印尼政府（JDIH / ESDM）",
     "url": "https://indonesiabusinesspost.com/6597/energy-and-resources/indonesia-prepares-new-ev-tax-incentives-and-motorcycle-subsidies-starting-june-2026",
     "items": [
@@ -4730,7 +4740,7 @@ window.CURATED = [
       "text": "2025 年电动车增值税优惠到期"
      }
     ],
-    "outlook": "2025 年激励已到期；2026 年新方案多次推迟，截至 2026 年 10 月尚未发布"
+    "outlook": "2025 年激励已到期；2026 年新方案截至 2026 年 9 月仍未发布"
    }
   },
   {
@@ -4804,7 +4814,7 @@ window.CURATED = [
     "ref": "采矿工作计划与预算（RKAB）审批",
     "status": "adopted",
     "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2787275-indonesia-to-cut-nickel-mining-quota-in-2026",
-    "statusNote": "2026 年镍矿配额大幅削减，审批改为一年一批",
+    "statusNote": "2026 年配额 10 月上调至约 2.9–3 亿湿吨；2027 年计划降至 2.25–2.5 亿湿吨",
     "basis": "能矿部对矿山年度产量的审批制度"
    },
    "nameZh": "印尼镍矿开采配额（RKAB）收紧",
@@ -4816,7 +4826,7 @@ window.CURATED = [
     "开采配额",
     "供应收紧"
    ],
-   "summaryZh": "印尼通过 RKAB 审批控制矿山年度产量。2026 年政府把镍矿配额设定在约 2.6–2.7 亿湿吨，比 2025 年的 3.79 亿湿吨减少约三成，并把 RKAB 从三年一批改为一年一批，同时调整矿石基准价（HPM）公式。配额低于冶炼厂需求，部分冶炼厂开工率下降、转而进口菲律宾矿石。据报道 2026 年下半年配额有所上调，2027 年配额将进一步下调，待核实。",
+   "summaryZh": "印尼通过 RKAB 审批控制矿山年度产量。2026 年政府最初把镍矿配额设定在约 2.6–2.7 亿湿吨，比 2025 年的 3.79 亿湿吨减少约三成，并把 RKAB 从三年一批改为一年一批。配额低于冶炼厂需求，部分冶炼厂开工率下降、转而进口菲律宾矿石；10 月 29 日政府把 2026 年配额上调至约 2.9–3 亿湿吨。能矿部 12 月 1 日表示 2027 年配额计划为 2.25–2.5 亿湿吨。9 月 15 日起镍矿基准价（HPM）新公式（部长决定 363.K）生效。",
    "impactZh": [
     "镍矿供应收紧推高在印尼冶炼企业的原料成本",
     "配额审批改为一年一批，项目原料保障的不确定性上升"
@@ -4836,10 +4846,25 @@ window.CURATED = [
      "date": "2026-01-01",
      "kind": "apply",
      "label": "2026 年 RKAB 配额（约 2.6–2.7 亿湿吨）执行，改为年度审批"
+    },
+    {
+     "date": "2026-09-15",
+     "kind": "apply",
+     "label": "镍矿基准价新公式（部长决定 363.K）生效"
+    },
+    {
+     "date": "2026-10-29",
+     "kind": "adopt",
+     "label": "2026 年配额上调至约 2.9–3 亿湿吨"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "apply",
+     "label": "2027 年配额（计划 2.25–2.5 亿湿吨）"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "印尼政府（JDIH / ESDM）",
     "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2787275-indonesia-to-cut-nickel-mining-quota-in-2026",
     "items": [
@@ -4847,9 +4872,19 @@ window.CURATED = [
       "date": "2026-01-01",
       "lane": "id",
       "text": "2026 年 RKAB 配额（约 2.6–2.7 亿湿吨）执行，改为年度审批"
+     },
+     {
+      "date": "2026-09-15",
+      "lane": "id",
+      "text": "镍矿基准价新公式（部长决定 363.K）生效"
+     },
+     {
+      "date": "2026-10-29",
+      "lane": "id",
+      "text": "2026 年配额上调至约 2.9–3 亿湿吨"
      }
     ],
-    "outlook": "2026 年镍矿配额大幅削减，审批改为一年一批"
+    "outlook": "2026 年配额 10 月上调至约 2.9–3 亿湿吨；2027 年计划降至 2.25–2.5 亿湿吨"
    }
   },
   {
@@ -4863,7 +4898,7 @@ window.CURATED = [
     "ref": "政府条例 2025 年第 19 号",
     "status": "adopted",
     "url": "https://research.bcasekuritas.co.id/bca-vista/indonesia-finalized-new-royalty-tariffs-for-minerba-under-pp-no-182025-192025",
-    "statusNote": "2025-04-26 起镍矿特许权使用费改为 14%–19% 累进；2026 年 5 月就再次上调征求意见",
+    "statusNote": "2025-04-26 起镍矿 14%–19% 累进；2026 年再上调方案已于 5 月推迟",
     "basis": "矿产非税收入（特许权使用费）费率"
    },
    "nameZh": "印尼镍矿特许权使用费上调（累进费率）",
@@ -4875,7 +4910,7 @@ window.CURATED = [
     "特许权使用费",
     "税费"
    ],
-   "summaryZh": "政府条例 2025 年第 19 号于 2025 年 4 月 26 日生效，把镍矿特许权使用费由固定 10% 改为随镍参考价格（HMA）浮动的累进费率，约 14%–19%；镍铁、镍锍等加工产品的费率也相应上调。2026 年 5 月政府就修订条例举行公众咨询，拟把档位由 5 档增至 6 档，并在部分价格区间上调 1–2 个百分点，尚未定稿。",
+   "summaryZh": "政府条例 2025 年第 19 号于 2025 年 4 月 26 日生效，把镍矿特许权使用费由固定 10% 改为随镍参考价格（HMA）浮动的累进费率，约 14%–19%；镍铁、镍生铁等加工产品上调至约 4%–7%。2026 年政府就修订条例征求意见，拟把 19% 最高档的触发价格由每吨 3.1 万美元降至 2.6 万美元；5 月 11 日政府宣布推迟上调、重新评估公式。",
    "impactZh": [
     "矿石和中间品成本上升，压缩在印尼冶炼项目利润",
     "税费随镍价浮动，项目收益对价格更敏感"
@@ -4899,13 +4934,18 @@ window.CURATED = [
     {
      "date": "2026-05-08",
      "kind": "consult",
-     "label": "修订条例公众咨询（拟增至 6 档）"
+     "label": "修订条例公众咨询（拟降低最高档触发价）"
+    },
+    {
+     "date": "2026-05-11",
+     "kind": "info",
+     "label": "政府推迟上调计划"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "印尼政府（JDIH / ESDM）",
-    "url": "https://research.bcasekuritas.co.id/bca-vista/indonesia-finalized-new-royalty-tariffs-for-minerba-under-pp-no-182025-192025",
+    "url": "https://www.thejakartapost.com/business/2026/05/11/govt-postpones-mining-royalty-hike",
     "items": [
      {
       "date": "2025-04-26",
@@ -4915,10 +4955,15 @@ window.CURATED = [
      {
       "date": "2026-05-08",
       "lane": "id",
-      "text": "修订条例公众咨询（拟增至 6 档）"
+      "text": "修订条例公众咨询（拟降低最高档触发价）"
+     },
+     {
+      "date": "2026-05-11",
+      "lane": "id",
+      "text": "政府推迟上调计划"
      }
     ],
-    "outlook": "2025-04-26 起镍矿特许权使用费改为 14%–19% 累进；2026 年 5 月就再次上调征求意见"
+    "outlook": "2025-04-26 起镍矿 14%–19% 累进；2026 年再上调方案已于 5 月推迟"
    }
   },
   {
@@ -5001,7 +5046,7 @@ window.CURATED = [
     "ref": "印尼—欧盟全面经济伙伴关系协定（IEU-CEPA）",
     "status": "draft",
     "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia_en",
-    "statusNote": "谈判已于 2025 年结束；签署目标 2026 年第四季度，生效目标 2027-01-01，待核实",
+    "statusNote": "2026-11-21 签署；待欧洲议会同意，预计 2027 年初临时适用",
     "basis": "双边自由贸易协定"
    },
    "nameZh": "印尼—欧盟全面经济伙伴关系协定（IEU-CEPA）",
@@ -5014,7 +5059,7 @@ window.CURATED = [
     "镍",
     "电动车"
    ],
-   "summaryZh": "印尼与欧盟 2025 年结束全面经济伙伴关系协定谈判。协定将降低双方大部分商品关税，并涉及原材料贸易和投资。对欧盟而言，获得印尼镍等关键原材料是重要目标；对在印尼投资的企业而言，满足原产地规则的电池材料、电池和电动车出口欧盟可享受关税优惠。印尼官员表示目标在 2026 年第四季度签署、2027 年 1 月 1 日生效，签署情况待核实。",
+   "summaryZh": "印尼与欧盟 2025 年 9 月结束全面经济伙伴关系协定谈判，理事会 2026 年 11 月 18 日授权签署，双方 11 月 21 日在布鲁塞尔签署协定和投资保护协定。协定将取消约 98.5% 的关税细目，并涉及原材料贸易和投资。对欧盟而言，获得印尼镍等关键原材料是重要目标；对在印尼投资的企业而言，满足原产地规则的电池材料、电池和电动车出口欧盟可享受关税优惠。协定须经欧洲议会同意后临时适用，预计 2027 年初生效。",
    "impactZh": [
     "在印尼生产、满足原产地规则的电池材料和电池出口欧盟可能享受关税优惠",
     "原产地规则对中国原料和中间品的容忍度决定实际受益程度"
@@ -5031,18 +5076,33 @@ window.CURATED = [
    "council": [],
    "milestones": [
     {
-     "date": "2027-01-01",
-     "kind": "apply",
-     "label": "目标生效日期（待核实）",
-     "verified": false
+     "date": "2026-11-18",
+     "kind": "adopt",
+     "label": "理事会授权签署和临时适用"
+    },
+    {
+     "date": "2026-11-21",
+     "kind": "adopt",
+     "label": "协定在布鲁塞尔签署"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "印尼政府（JDIH / ESDM）",
-    "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia_en",
-    "items": [],
-    "outlook": "谈判已于 2025 年结束；签署目标 2026 年第四季度，生效目标 2027-01-01，待核实"
+    "url": "https://euronews.com/2026/11/21/european-union-and-indonesia-sign-free-trade-deal-after-decade-of-talks",
+    "items": [
+     {
+      "date": "2026-11-18",
+      "lane": "id",
+      "text": "理事会授权签署和临时适用"
+     },
+     {
+      "date": "2026-11-21",
+      "lane": "id",
+      "text": "协定在布鲁塞尔签署"
+     }
+    ],
+    "outlook": "2026-11-21 签署；待欧洲议会同意，预计 2027 年初临时适用"
    }
   },
   {

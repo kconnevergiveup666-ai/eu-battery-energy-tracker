@@ -3676,18 +3676,20 @@ window.CURATED_EN = {
   },
   "milestones": [
    "CBU EV import incentive ends",
+   "BYD Subang plant opens (150,000 units a year)",
    "Deadline to fulfil the 1:1 local production commitment"
   ],
   "tracking": {
    "source": "Government of Indonesia (JDIH / ESDM)",
    "items": [
-    "CBU EV import incentive ends"
+    "CBU EV import incentive ends",
+    "BYD Subang plant opens (150,000 units a year)"
    ],
-   "outlook": "CBU import incentives ended 31 Dec 2025; 2026–2027 production must match imports 1:1"
+   "outlook": "CBU import incentives ended 31 Dec 2025; 2026–2027 output must match imports 1:1; BYD Subang plant opened Sep 2026"
   },
   "act": {
    "ref": "Art. 19A of Presidential Regulation 79/2023 and investment ministry rules",
-   "statusNote": "CBU import incentives ended 31 Dec 2025; 2026–2027 production must match imports 1:1",
+   "statusNote": "CBU import incentives ended 31 Dec 2025; 2026–2027 output must match imports 1:1; BYD Subang plant opened Sep 2026",
    "basis": "CBU import incentives conditional on a local production commitment and guarantee"
   }
  },
@@ -3699,7 +3701,7 @@ window.CURATED_EN = {
    "TKDN",
    "Nickel-based batteries"
   ],
-  "summary": "Indonesia previously covered part of the VAT (PPN DTP) on locally made battery EVs with at least 40% TKDN; the 2025 incentive has lapsed. The government plans a new package with VAT relief of 40–100% depending on local content, the top tier reserved for BEVs using nickel-based batteries, excluding hybrids, with a 100,000-unit quota. It was due in mid-2026 but has been delayed repeatedly; the implementing regulation was reportedly not issued as of October 2026, to be verified.",
+  "summary": "Indonesia previously covered part of the VAT (PPN DTP) on locally made battery EVs with at least 40% TKDN; the 2025 incentive has lapsed. Proposals under discussion give 40–100% VAT relief by battery type and local content, with nickel-based batteries highest; an August proposal offered a full luxury sales tax exemption plus 40% VAT relief. The package was due in mid-2026 but has been delayed repeatedly; the implementing regulation was reportedly still not issued as of 22 September 2026.",
   "impact": [
    "The new package ties tax relief to nickel-based batteries, disadvantaging LFP models",
    "Uncertain timing weighs on EV pricing and sales in Indonesia"
@@ -3722,11 +3724,11 @@ window.CURATED_EN = {
    "items": [
     "2025 EV VAT incentive expires"
    ],
-   "outlook": "The 2025 incentive lapsed; the 2026 package was delayed repeatedly and not issued as of October 2026"
+   "outlook": "The 2025 incentive lapsed; the 2026 package was still not issued as of September 2026"
   },
   "act": {
    "ref": "Finance ministry regulation (government-borne VAT, PPN DTP)",
-   "statusNote": "The 2025 incentive lapsed; the 2026 package was delayed repeatedly and not issued as of October 2026",
+   "statusNote": "The 2025 incentive lapsed; the 2026 package was still not issued as of September 2026",
    "basis": "EV VAT incentive linked to TKDN"
   }
  },
@@ -3776,7 +3778,7 @@ window.CURATED_EN = {
    "Mining quota",
    "Supply tightening"
   ],
-  "summary": "Indonesia controls annual mine output through RKAB approvals. For 2026 the government set nickel ore quotas at about 260–270 million wet tonnes, down roughly 30% from 379 million in 2025, switched RKAB from three-year to annual approvals and revised the HPM ore benchmark price formula. Quotas fall short of smelter demand, so some smelters have cut runs and imported Philippine ore. Quotas were reportedly raised in the second half of 2026 and are to be cut further in 2027 (to be verified).",
+  "summary": "Indonesia controls annual mine output through RKAB approvals. For 2026 the government initially set nickel ore quotas at about 260–270 million wet tonnes, roughly 30% below 379 million in 2025, and switched RKAB to annual approvals. Quotas fell short of smelter demand, so some smelters cut runs and imported Philippine ore; on 29 October the 2026 quota was raised to about 290–300 million wet tonnes. On 1 December the energy ministry said the 2027 quota is planned at 225–250 million wet tonnes. A new ore benchmark (HPM) formula under Ministerial Decision 363.K took effect on 15 September.",
   "impact": [
    "Tighter ore supply raises feedstock costs for smelters in Indonesia",
    "Annual approvals make feedstock security for projects less certain"
@@ -3790,18 +3792,23 @@ window.CURATED_EN = {
    "actions": []
   },
   "milestones": [
-   "2026 RKAB quotas (about 260–270 Mwmt) apply; approvals become annual"
+   "2026 RKAB quotas (about 260–270 Mwmt) apply; approvals become annual",
+   "New ore benchmark formula (Decision 363.K) takes effect",
+   "2026 quota raised to about 290–300 Mwmt",
+   "2027 quota (planned 225–250 Mwmt)"
   ],
   "tracking": {
    "source": "Government of Indonesia (JDIH / ESDM)",
    "items": [
-    "2026 RKAB quotas (about 260–270 Mwmt) apply; approvals become annual"
+    "2026 RKAB quotas (about 260–270 Mwmt) apply; approvals become annual",
+    "New ore benchmark formula (Decision 363.K) takes effect",
+    "2026 quota raised to about 290–300 Mwmt"
    ],
-   "outlook": "2026 nickel ore quotas cut sharply; approvals now annual"
+   "outlook": "2026 quota raised in October to about 290–300 Mwmt; 2027 planned at 225–250 Mwmt"
   },
   "act": {
    "ref": "Mining work plan and budget (RKAB) approvals",
-   "statusNote": "2026 nickel ore quotas cut sharply; approvals now annual",
+   "statusNote": "2026 quota raised in October to about 290–300 Mwmt; 2027 planned at 225–250 Mwmt",
    "basis": "ESDM approval of annual mine output"
   }
  },
@@ -3813,7 +3820,7 @@ window.CURATED_EN = {
    "Royalty",
    "Fiscal"
   ],
-  "summary": "Government Regulation 19/2025, effective 26 April 2025, replaced the flat 10% nickel ore royalty with a progressive rate of about 14–19% linked to the reference price (HMA), with higher rates for ferronickel, matte and other processed products as well. In May 2026 the government consulted on an amendment adding a sixth tier and raising rates by 1–2 points in some price bands; it has not been finalised.",
+  "summary": "Government Regulation 19/2025, effective 26 April 2025, replaced the flat 10% nickel ore royalty with progressive rates of about 14–19% linked to the reference price (HMA), and raised ferronickel, NPI and other processed products to about 4–7%. In 2026 the government consulted on lowering the price triggering the 19% top band from USD 31,000 to USD 26,000 a tonne; on 11 May it postponed the increase to re-evaluate the formulas.",
   "impact": [
    "Higher ore and intermediate costs squeeze Indonesian smelter margins",
    "Price-linked royalties make project returns more sensitive to nickel prices"
@@ -3828,19 +3835,21 @@ window.CURATED_EN = {
   },
   "milestones": [
    "GR 19/2025 takes effect (nickel ore 14–19%)",
-   "Public consultation on amendment (six tiers proposed)"
+   "Public consultation on amendment (lower top-band trigger)",
+   "Government postpones the increase"
   ],
   "tracking": {
    "source": "Government of Indonesia (JDIH / ESDM)",
    "items": [
     "GR 19/2025 takes effect (nickel ore 14–19%)",
-    "Public consultation on amendment (six tiers proposed)"
+    "Public consultation on amendment (lower top-band trigger)",
+    "Government postpones the increase"
    ],
-   "outlook": "Nickel ore royalty became progressive 14–19% from 26 Apr 2025; a further rise consulted in May 2026"
+   "outlook": "Nickel ore 14%–19% progressive since 26 Apr 2025; a further 2026 increase was postponed in May"
   },
   "act": {
    "ref": "Government Regulation 19/2025",
-   "statusNote": "Nickel ore royalty became progressive 14–19% from 26 Apr 2025; a further rise consulted in May 2026",
+   "statusNote": "Nickel ore 14%–19% progressive since 26 Apr 2025; a further 2026 increase was postponed in May",
    "basis": "Non-tax state revenue (royalty) rates on minerals"
   }
  },
@@ -3892,7 +3901,7 @@ window.CURATED_EN = {
    "Nickel",
    "EVs"
   ],
-  "summary": "Indonesia and the EU concluded CEPA negotiations in 2025. The agreement cuts most tariffs on both sides and covers raw-material trade and investment. For the EU, access to Indonesian nickel and other critical raw materials is a key aim; for investors in Indonesia, battery materials, batteries and EVs that meet the rules of origin could enter the EU at preferential tariffs. Indonesian officials target signature in Q4 2026 and entry into force on 1 January 2027 (signature status to be verified).",
+  "summary": "Indonesia and the EU concluded CEPA talks in September 2025; the Council authorised signature on 18 November 2026 and the parties signed the agreement and an Investment Protection Agreement in Brussels on 21 November. It removes about 98.5% of tariff lines and covers raw-material trade and investment. For the EU, access to Indonesian nickel and other critical raw materials is a key aim; for investors in Indonesia, battery materials, batteries and EVs meeting the rules of origin could enter the EU at preferential tariffs. Provisional application follows European Parliament consent, expected in early 2027.",
   "impact": [
    "Battery materials and batteries made in Indonesia that meet the rules of origin may enter the EU at preferential rates",
    "How rules of origin treat Chinese inputs will decide the real benefit"
@@ -3906,16 +3915,20 @@ window.CURATED_EN = {
    "actions": []
   },
   "milestones": [
-   "Target entry into force (to be verified)"
+   "Council authorises signature and provisional application",
+   "Agreement signed in Brussels"
   ],
   "tracking": {
    "source": "Government of Indonesia (JDIH / ESDM)",
-   "items": [],
-   "outlook": "Talks concluded in 2025; signature targeted for Q4 2026 and entry into force for 1 Jan 2027, to be verified"
+   "items": [
+    "Council authorises signature and provisional application",
+    "Agreement signed in Brussels"
+   ],
+   "outlook": "Signed 21 Nov 2026; awaiting European Parliament consent, provisional application expected in early 2027"
   },
   "act": {
    "ref": "Indonesia–EU Comprehensive Economic Partnership Agreement (IEU-CEPA)",
-   "statusNote": "Talks concluded in 2025; signature targeted for Q4 2026 and entry into force for 1 Jan 2027, to be verified",
+   "statusNote": "Signed 21 Nov 2026; awaiting European Parliament consent, provisional application expected in early 2027",
    "basis": "Bilateral free trade agreement"
   }
  },
