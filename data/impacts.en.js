@@ -3669,7 +3669,7 @@ window.IMPACTS_EN = {
   }
  },
  "vn-sct": {
-  "chain": "Excise relief ends → EV prices rise → demand growth may slow",
+  "chain": "Low excise extended to end-2030 → stable EV tax costs → supports demand",
   "auto": {
    "levelNote": "Directly affects EV prices",
    "segments": [],
@@ -3677,7 +3677,7 @@ window.IMPACTS_EN = {
    "access": [],
    "support": [],
    "actions": [
-    "Leave pricing room for a possible rise in March 2027"
+    "Price 2027–2030 at 3% and plan for the rise to 11% in 2031"
    ],
    "level": "high"
   },

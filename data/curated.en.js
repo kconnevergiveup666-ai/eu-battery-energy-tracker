@@ -3367,7 +3367,7 @@ window.CURATED_EN = {
    "Chinese investment",
    "Prior approval"
   ],
-  "summary": "Since April 2020, investment from countries sharing a land border with India (China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar, Afghanistan), or whose beneficial owner is there, needs prior government approval in every sector and at any size, with long and uncertain reviews. On 10 March 2026 the Cabinet eased this: non-controlling beneficial ownership of up to 10% from these countries may use the automatic route, and proposals in certain manufacturing sectors are to be decided within 60 days (implemented by DPIIT Press Note 2, 2026 series). Entities registered in China or Hong Kong still need prior approval.",
+  "summary": "Since April 2020, investment from countries sharing a land border with India (China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar, Afghanistan), or whose beneficial owner is there, needs prior government approval in every sector and at any size, with long and uncertain reviews. On 10 March 2026 the Cabinet eased this: non-controlling beneficial ownership of up to 10% from these countries may use the automatic route, and proposals in capital goods, electronic components, polysilicon and ingot-wafer manufacturing under majority Indian control are to be decided within 60 days (batteries are not listed) (implemented by DPIIT Press Note 2, 2026 series). Entities registered in China or Hong Kong still need prior approval.",
   "impact": [
    "Chinese plants, joint ventures and capital increases in India still need case-by-case approval, the first hurdle to entering India",
    "Global funds with up to 10% non-controlling Chinese ownership can use the automatic route",
@@ -4050,11 +4050,11 @@ window.CURATED_EN = {
   "tags": [
    "Special consumption tax",
    "EVs",
-   "Rate increase"
+   "Rate extension"
   ],
-  "summary": "Vietnam levies 3% special consumption tax on battery EVs with up to nine seats (ICE cars pay 35–150% by engine size) until 28 February 2027; under current law it rises to 11% from 1 March 2027. The finance ministry has reportedly proposed extending the lower rate to 2030 (to be verified).",
+  "summary": "Vietnam levies 3% special consumption tax on battery EVs with up to nine seats (ICE cars pay 35–150% by engine size). On 24 April 2026 the National Assembly passed Law 09/2026/QH16, extending the low rate from end-February 2027 to 31 December 2030; it rises to 11% from 1 January 2031 (10 to under 16 seats: 2% to 7%).",
   "impact": [
-   "The rate may rise from 3% to 11% in March 2027, lifting EV prices",
+   "The planned March 2027 increase is cancelled; 3% stays until end-2030",
    "EVs still keep a clear tax edge over ICE cars"
   ],
   "bi": {
@@ -4066,16 +4066,16 @@ window.CURATED_EN = {
    "actions": []
   },
   "milestones": [
-   "EV excise for up to 9 seats rises from 3% to 11% (unless extended)"
+   "EV excise for up to 9 seats rises from 3% to 11%"
   ],
   "tracking": {
-   "source": "Government of Vietnam (chinhphu.vn)",
+   "source": "Vietnam National Assembly Law 09/2026/QH16 (reported by VnExpress)",
    "items": [],
-   "outlook": "EVs up to 9 seats pay 3% until 28 Feb 2027, then scheduled to rise to 11%"
+   "outlook": "EVs up to 9 seats pay 3% until 31 Dec 2030, 11% from 2031"
   },
   "act": {
-   "ref": "Special Consumption Tax Law (as amended by Law 03/2022/QH15)",
-   "statusNote": "EVs up to 9 seats pay 3% until 28 Feb 2027, then scheduled to rise to 11%",
+   "ref": "Special Consumption Tax Law (as amended by Laws 03/2022/QH15 and 09/2026/QH16)",
+   "statusNote": "Law 09/2026/QH16 keeps 3% for EVs up to 9 seats until 31 Dec 2030; 11% from 2031",
    "basis": "Lower special consumption tax rates for EVs by seat count"
   }
  },
@@ -6031,7 +6031,7 @@ window.CURATED_EN = {
    "BIS",
    "Lithium batteries"
   ],
-  "summary": "Portable sealed lithium cells and batteries sold in or imported into India must be registered with BIS under IS 16046 (Part 2), and customs clears imports against the registration. After cases of misdeclared capacity, a MeitY order of 3 February 2026 added rated-capacity verification to testing; under BIS guidelines new licence applications must include it from 30 April 2027, while existing licences stay valid until expiry. EV and storage batteries are outside this scheme and follow AIS-156 and other standards. BIS registration timelines are long and are one of the main compliance hurdles for Chinese battery makers entering India.",
+  "summary": "Portable sealed lithium cells and batteries sold in or imported into India must be registered with BIS under IS 16046 (Part 2), and customs clears imports against the registration. After cases of misdeclared capacity, a MeitY order of 3 February 2026 added rated-capacity verification to testing; under BIS guidelines new licence applications must include it from 1 May 2027, while existing licences stay valid until expiry. EV and storage batteries are outside this scheme and follow AIS-156 and other standards. BIS registration timelines are long and are one of the main compliance hurdles for Chinese battery makers entering India.",
   "impact": [
    "Lithium cells and batteries for India need BIS registration and capacity testing in advance",
    "Registration timelines shape product launch schedules"
@@ -6057,11 +6057,11 @@ window.CURATED_EN = {
    "items": [
     "MeitY orders compulsory rated-capacity verification"
    ],
-   "outlook": "From 30 Apr 2027 new licences need rated-capacity verification; existing licences valid until expiry"
+   "outlook": "From 1 May 2027 new licences need rated-capacity verification (transition ends 30 Apr); existing licences valid until expiry"
   },
   "act": {
    "ref": "Electronics and IT Goods (Requirement of Compulsory Registration) Order, 2021, and IS 16046 lithium battery standard",
-   "statusNote": "From 30 Apr 2027 new licence applications need rated-capacity verification",
+   "statusNote": "From 1 May 2027 new licence applications need rated-capacity verification",
    "basis": "BIS Compulsory Registration Scheme (CRS)"
   }
  }
