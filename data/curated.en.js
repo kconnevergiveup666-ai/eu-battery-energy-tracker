@@ -434,18 +434,19 @@ window.CURATED_EN = {
    "Black mass",
    "Single market"
   ],
-  "summary": "Flagship law announced in the Clean Industrial Deal, proposed by the Commission as a package on 15 December 2026, to create a single market for secondary raw materials and circular products. The Commission has evaluated the WEEE Directive (almost half of e-waste is not collected) and plans to revise it in this context. Battery recyclers are calling for a harmonised EU definition and technical specification of black mass, a single customs code and a revision of the Waste Shipment Regulation. The proposal would also let the Commission restrict exports of waste containing critical raw materials, and lists the non-OECD countries allowed to import non-hazardous EU waste from May 2027.",
+  "summary": "Flagship law from the Clean Industrial Deal. On 15 December 2026 the Commission proposed a package to create a single market for secondary raw materials and circular products, including the Circular Economy Act regulation (reportedly COM(2026) 1162) and a WEEE Regulation replacing the WEEE Directive (COM(2026) 1163). Key measures: EU-level end-of-waste and by-product criteria, with mutual recognition of national decisions where EU criteria are missing; harmonised extended producer responsibility, with lower fees for recycled content; a Commission power to restrict exports of waste rich in critical raw materials when supply security is at risk (export duties or quantitative limits, possibly by country, not a blanket ban); minimum treatment requirements for metal and CRM-bearing waste; and EU end-of-waste criteria for battery black mass by end-2030. The Commission expects 42 Mt more recycling and 280,000 t more critical raw materials recovered a year, and EUR 3.8bn a year in compliance savings.",
   "impact": [
-   "May harmonise end-of-waste criteria for black mass and recycled materials, affecting battery recycling and recycled-material supply",
-   "A WEEE revision may be folded in, affecting take-back obligations for storage systems, inverters and other electrical equipment"
+   "Exports of black mass and other CRM-rich waste could face duties or quotas; with black mass now hazardous waste, battery scrap recycled in the EU will find it harder to go back to China",
+   "Harmonised end-of-waste and EPR rules cut the cost of selling recycled materials and meeting take-back duties across member states",
+   "WEEE becomes a directly applicable regulation, harmonising producer responsibility for storage electronics, inverters and chargers"
   ],
   "bi": {
    "levelNote": "Now proposed; will reshape the rules for battery recycling and recycled materials",
    "compliance": [
-    "If the WEEE revision is included, producer responsibility for storage systems and other electrical equipment may change"
+    "The proposed WEEE Regulation harmonises producer responsibility; inverters and storage electronics still need registration and take-back financing"
    ],
    "access": [
-    "Harmonised definitions and customs codes for black mass and recycled materials will decide whether they can circulate freely in the EU and be exported"
+    "The Commission may restrict exports of CRM-rich waste including black mass, further narrowing export routes for EU plant scrap and recyclates"
    ],
    "support": [
     "A single market for secondary raw materials favours recycling and recycled-material sourcing in the EU"
@@ -461,10 +462,11 @@ window.CURATED_EN = {
    ]
   },
   "act": {
-   "statusNote": "Proposed by the Commission on 15 Dec 2026; now before Parliament and Council"
+   "statusNote": "Package proposed by the Commission on 15 Dec 2026 (Circular Economy Act regulation, WEEE Regulation and more); now before Parliament and Council"
   },
   "milestones": [
-   "Commission proposes the Circular Economy Act"
+   "Commission proposes the Circular Economy Act",
+   "EU end-of-waste criteria for battery black mass planned"
   ]
  },
  "wsr": {
@@ -617,9 +619,10 @@ window.CURATED_EN = {
    "Storage systems",
    "Inverters"
   ],
-  "summary": "Directive 2012/19/EU (recast). Producers of electrical and electronic equipment are responsible for end-of-life take-back: registration in each member state, separate-collection marking, financing collection and treatment, and collection and recovery targets. Batteries are covered by the Batteries Regulation, but electronics in storage systems, inverters and charging equipment fall under WEEE. The Commission has evaluated the directive and plans to revise it through the Circular Economy Act.",
+  "summary": "Directive 2012/19/EU (recast). Producers of electrical and electronic equipment are responsible for end-of-life take-back: registration in each member state, separate-collection marking, financing collection and treatment, and collection and recovery targets. Batteries are covered by the Batteries Regulation, but electronics in storage systems, inverters and charging equipment fall under WEEE. On 15 December 2026, alongside the Circular Economy Act, the Commission proposed a WEEE Regulation (COM(2026) 1163) to replace the directive: it keeps the six existing categories and reportedly adds four (PV panels, wind turbines, cables, data-centre equipment), sets a 65% collection target for each of categories 1–6 based on the average placed on the market over the previous three years, and reportedly applies two years after entry into force. The current directive applies until then.",
   "impact": [
-   "Makers of storage systems, inverters and chargers must register and meet take-back obligations in each country of sale"
+   "Makers of storage systems, inverters and chargers must register and meet take-back obligations in each country of sale",
+   "The proposed regulation harmonises national rules and raises collection targets, which may increase producers' take-back fees"
   ],
   "bi": {
    "levelNote": "Covers take-back for storage systems, inverters and other electrical equipment",
@@ -633,7 +636,7 @@ window.CURATED_EN = {
    "support": [],
    "actions": [
     "Determine which parts of a storage system fall under WEEE and which under the Batteries Regulation",
-    "Track the WEEE revision under the Circular Economy Act"
+    "Track the proposed WEEE Regulation (COM(2026) 1163) in Parliament and Council"
    ],
    "segments": [
     "Energy storage systems",
@@ -642,7 +645,8 @@ window.CURATED_EN = {
   },
   "milestones": [
    "Entry into force",
-   "Transposition deadline"
+   "Transposition deadline",
+   "Commission proposes a WEEE Regulation to replace the directive (COM(2026) 1163)"
   ]
  },
  "weee-2024": {
