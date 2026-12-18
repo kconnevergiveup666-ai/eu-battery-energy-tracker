@@ -2987,7 +2987,7 @@ window.CURATED_EN = {
   "summary": "Under the UK–EU Trade and Cooperation Agreement, EVs and traction batteries trade tariff-free only if they meet the rules of origin. In December 2023 both sides extended the looser transitional rules to the end of 2026: EVs may contain up to 60% non-originating materials (ex-works); battery packs may be assembled from non-originating cells or modules, or contain up to 70% non-originating materials; cells and modules need a change of tariff heading or up to 70% non-originating materials. From 1 January 2027 the final rules in Annex 3 apply, with much higher local-content requirements for vehicles and batteries; the decision states there will be no further postponement and no changes before 2032.",
   "impact": [
    "From 2027, UK-built EVs using imported Asian cells or packs exported to the EU (and EU-built EVs exported to the UK) may lose tariff-free access and pay the 10% car tariff",
-   "Exact final thresholds are in TCA Annex 3 (commonly understood as about 45% maximum non-originating content for vehicles plus an originating battery; to be verified)",
+   "Final rules from 2027: no more than 45% non-originating content for vehicles (at least 55% local value), 70% local value for battery packs and 65% for cells and modules",
    "Cell and pack production in the UK or EU becomes much more valuable",
    "Council documents of December 2026 (ST 16490/16494 2026) show the Commission proposing a Partnership Council decision allowing temporary accounting segregation for EV batteries and cells and supplier declarations, easing the final rules; the final rules still apply from 1 January 2027, and adoption is unconfirmed"
   ],
