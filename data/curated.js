@@ -5176,7 +5176,7 @@ window.CURATED = [
     "ref": "政府第 26/2023/NĐ-CP 号议定（汽车零部件优惠关税）",
     "status": "adopted",
     "url": "https://thuvienphapluat.vn/van-ban/EN/Xuat-nhap-khau/Decree-26-2023-ND-CP-Schedule-of-Preferential-Export-Import-Tariffs/570099/tieng-anh.aspx",
-    "statusNote": "对符合产量条件的本地汽车制造商零部件进口 0% 关税，适用至 2027-12-31",
+    "statusNote": "对达到产量条件的本地汽车制造商零部件进口 0% 关税，适用至 2027-12-31；2025-07-08 起按实际产量退税；拟延至 2032 年",
     "basis": "进出口税则及汽车零部件 0% 关税计划"
    },
    "nameZh": "越南汽车零部件进口 0% 关税计划（本地生产条件）",
@@ -5205,17 +5205,28 @@ window.CURATED = [
    "council": [],
    "milestones": [
     {
+     "date": "2025-07-08",
+     "kind": "amend",
+     "label": "第 199/2025/NĐ-CP 号议定生效：按实际产量退税"
+    },
+    {
      "date": "2027-12-31",
      "kind": "deadline",
      "label": "汽车零部件 0% 关税计划到期（拟延至 2032 年，未定）"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "越南政府（chinhphu.vn）",
     "url": "https://thuvienphapluat.vn/van-ban/EN/Xuat-nhap-khau/Decree-26-2023-ND-CP-Schedule-of-Preferential-Export-Import-Tariffs/570099/tieng-anh.aspx",
-    "items": [],
-    "outlook": "对符合产量条件的本地汽车制造商零部件进口 0% 关税，适用至 2027-12-31"
+    "items": [
+     {
+      "date": "2025-07-08",
+      "lane": "id",
+      "text": "第 199/2025/NĐ-CP 号议定生效：按实际产量退税"
+     }
+    ],
+    "outlook": "对达到产量条件的本地汽车制造商零部件进口 0% 关税，适用至 2027-12-31；2025-07-08 起按实际产量退税；拟延至 2032 年"
    }
   },
   {
@@ -5340,7 +5351,7 @@ window.CURATED = [
     "ref": "政府总理第 20/CT-TTg 号指示",
     "status": "adopted",
     "url": "https://marketresearchvietnam.com/insights/articles/hanois-2026-petrol-motorbike-ban-inside-the-vietnam-electric-motorbike-transition",
-    "statusNote": "要求河内 2026-07-01 起在一环内限制燃油摩托车，具体执行待核实",
+    "statusNote": "2026-07-01 起在一环内部分街区试点分时段限行，未实行全面禁行",
     "basis": "治理城市空气污染的紧急措施"
    },
    "nameZh": "越南河内燃油摩托车限行（第 20/CT-TTg 号指示）",
@@ -5352,7 +5363,7 @@ window.CURATED = [
     "城市限行",
     "空气污染"
    ],
-   "summaryZh": "越南政府总理 2025 年 7 月发布第 20/CT-TTg 号指示，要求河内自 2026 年 7 月 1 日起在一环以内限制燃油摩托车通行，并逐步扩大到二环等区域、限制私人燃油汽车。越南是全球摩托车保有量最大的国家之一，此举将带动电动两轮车和换电需求。实际执行范围和进度据报道有所调整，待核实。",
+   "summaryZh": "越南政府总理 2025 年 7 月发布第 20/CT-TTg 号指示，要求河内自 2026 年 7 月 1 日起禁止燃油摩托车进入一环，2028 年扩大到二环并限制燃油汽车，2030 年扩大到三环。考虑到民生影响，河内 2025 年 12 月改为分阶段试点低排放区：2026 年 7 月 1 日起在一环内部分街区按时段限制燃油摩托车，并配套一环内免费公交和换车补贴。越南是全球摩托车保有量最大的国家之一，限行将持续带动电动两轮车和换电需求。",
    "impactZh": [
     "电动两轮车和小型动力电池需求有望快速增长",
     "换电和充电基础设施需求增加"
@@ -5371,21 +5382,21 @@ window.CURATED = [
     {
      "date": "2026-07-01",
      "kind": "apply",
-     "label": "河内一环内限制燃油摩托车（指示目标日期）"
+     "label": "河内一环内部分街区试点分时段限行燃油摩托车"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "越南政府（chinhphu.vn）",
-    "url": "https://marketresearchvietnam.com/insights/articles/hanois-2026-petrol-motorbike-ban-inside-the-vietnam-electric-motorbike-transition",
+    "url": "https://en.baochinhphu.vn/ha-noi-begins-restricting-fossil-fuel-vehicles-in-low-emission-zones-111260701094757196.htm",
     "items": [
      {
       "date": "2026-07-01",
       "lane": "vn",
-      "text": "河内一环内限制燃油摩托车（指示目标日期）"
+      "text": "河内一环内部分街区试点分时段限行燃油摩托车"
      }
     ],
-    "outlook": "要求河内 2026-07-01 起在一环内限制燃油摩托车，具体执行待核实"
+    "outlook": "2026-07-01 起在一环内部分街区试点分时段限行，未实行全面禁行"
    }
   },
   {
@@ -5522,7 +5533,7 @@ window.CURATED = [
     "ref": "政府第 57/2025/NĐ-CP、58/2025/NĐ-CP 号议定",
     "status": "adopted",
     "url": "https://www.vietnam-briefing.com/news/vietnam-renewable-energy-decree-57.html/",
-    "statusNote": "2025-03-03 起实行直购电；2026 年 6 月据报道修订放宽余电上网比例，待核实",
+    "statusNote": "2026-06-26 第 243/2026 号议定生效：屋顶光伏余电上网上限提高到 50%，直购电价可协商",
     "basis": "直购电（DPPA）和屋顶光伏自发自用机制"
    },
    "nameZh": "越南直购电与屋顶光伏自用机制",
@@ -5534,7 +5545,7 @@ window.CURATED = [
     "屋顶光伏",
     "工商业储能"
    ],
-   "summaryZh": "第 57/2025/NĐ-CP 号议定（2025 年 3 月 3 日）建立完整的直购电机制，允许可再生能源发电企业通过专线或国家电网直接向大用户售电，取代此前的试点。第 58/2025/NĐ-CP 号议定规范屋顶光伏自发自用，余电上网比例上限 20%。据报道 2026 年 6 月 26 日的第 243/2026/NĐ-CP 号议定修订两项议定，把余电上网上限提高到 50%，待核实。机制有利于工业园区光伏加储能项目。",
+   "summaryZh": "第 57/2025/NĐ-CP 号议定（2025 年 3 月 3 日）建立直购电机制，允许可再生能源发电企业通过专线或国家电网直接向大用户售电；第 58/2025/NĐ-CP 号议定规范屋顶光伏自发自用，余电上网上限 20%。2026 年 6 月 26 日的第 243/2026/NĐ-CP 号议定即日生效，把余电上网上限提高到实际发电量的 50%，允许光伏充电的储能放电计入余电，并放开直购电价由买卖双方协商。机制有利于工业园区光伏加储能项目。",
    "impactZh": [
     "工业园区外资工厂（含中国企业）可直接采购绿电",
     "屋顶光伏配储需求增加"
@@ -5554,10 +5565,15 @@ window.CURATED = [
      "date": "2025-03-03",
      "kind": "adopt",
      "label": "第 57/2025/NĐ-CP 号议定发布"
+    },
+    {
+     "date": "2026-06-26",
+     "kind": "amend",
+     "label": "第 243/2026/NĐ-CP 号议定生效（余电上网 50%）"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "越南政府（chinhphu.vn）",
     "url": "https://www.vietnam-briefing.com/news/vietnam-renewable-energy-decree-57.html/",
     "items": [
@@ -5565,9 +5581,14 @@ window.CURATED = [
       "date": "2025-03-03",
       "lane": "vn",
       "text": "第 57/2025/NĐ-CP 号议定发布"
+     },
+     {
+      "date": "2026-06-26",
+      "lane": "id",
+      "text": "第 243/2026/NĐ-CP 号议定生效（余电上网 50%）"
      }
     ],
-    "outlook": "2025-03-03 起实行直购电；2026 年 6 月据报道修订放宽余电上网比例，待核实"
+    "outlook": "2026-06-26 第 243/2026 号议定生效：屋顶光伏余电上网上限提高到 50%，直购电价可协商"
    }
   },
   {
@@ -5578,10 +5599,10 @@ window.CURATED = [
    "local": false,
    "act": {
     "kind": "nat-rule",
-    "ref": "政府第 08/2022/NĐ-CP 号议定（经第 05/2025/NĐ-CP 号修订）",
+    "ref": "《环境保护法（2020）》及政府第 110/2026/NĐ-CP 号议定",
     "status": "adopted",
-    "url": "https://kpmg.com/vn/en/home/insights/2025/02/key-amendments-to-vietnam-environment-protection-regulations.html",
-    "statusNote": "电池、蓄电池生产和进口企业须履行回收义务或缴纳回收资助",
+    "url": "https://en.vneconomy.vn/vietnam-sets-mandatory-recycling-rates-for-products-and-packaging.htm",
+    "statusNote": "第 110/2026 号议定 2026-05-25 施行：其他充电电池回收率 8%，车用锂电池暂为 0%",
     "basis": "《环境保护法（2020）》生产者责任延伸"
    },
    "nameZh": "越南生产者责任延伸（含电池回收义务）",
@@ -5593,7 +5614,7 @@ window.CURATED = [
     "电池回收",
     "进口商义务"
    ],
-   "summaryZh": "根据《环境保护法（2020）》和第 08/2022/NĐ-CP 号议定，在越南生产或进口电池、蓄电池等产品的企业须按法定回收率组织回收，或向越南环境保护基金缴纳回收资助，电池类义务自 2024 年起适用。第 05/2025/NĐ-CP 号议定于 2025 年 1 月修订生产者责任延伸规定，调整豁免范围和申报程序。",
+   "summaryZh": "根据《环境保护法（2020）》，在越南生产或进口电池等产品的企业须按法定回收率组织回收，或向越南环境保护基金缴纳回收资助，电池类义务自 2024 年起适用。2026 年 4 月 1 日发布、5 月 25 日施行的第 110/2026/NĐ-CP 号议定整合生产者责任延伸规定，确定强制回收率：铅酸电池 12%，其他蓄电池和充电电池 8%，车用锂电池和镍氢电池暂为 0%。年度相关产品收入低于 300 亿越南盾的企业可豁免。",
    "impactZh": [
     "向越南出口电池和含电池产品须由进口商履行回收义务",
     "在越生产电池的企业须建立回收或缴费安排"
@@ -5618,12 +5639,17 @@ window.CURATED = [
      "date": "2025-01-06",
      "kind": "amend",
      "label": "第 05/2025/NĐ-CP 号议定修订"
+    },
+    {
+     "date": "2026-05-25",
+     "kind": "apply",
+     "label": "第 110/2026/NĐ-CP 号议定施行，确定各类回收率"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "越南政府（chinhphu.vn）",
-    "url": "https://kpmg.com/vn/en/home/insights/2025/02/key-amendments-to-vietnam-environment-protection-regulations.html",
+    "url": "https://en.vneconomy.vn/vietnam-sets-mandatory-recycling-rates-for-products-and-packaging.htm",
     "items": [
      {
       "date": "2024-01-01",
@@ -5634,9 +5660,14 @@ window.CURATED = [
       "date": "2025-01-06",
       "lane": "vn",
       "text": "第 05/2025/NĐ-CP 号议定修订"
+     },
+     {
+      "date": "2026-05-25",
+      "lane": "id",
+      "text": "第 110/2026/NĐ-CP 号议定施行，确定各类回收率"
      }
     ],
-    "outlook": "电池、蓄电池生产和进口企业须履行回收义务或缴纳回收资助"
+    "outlook": "第 110/2026 号议定 2026-05-25 施行：其他充电电池回收率 8%，车用锂电池暂为 0%"
    }
   },
   {
@@ -5650,7 +5681,7 @@ window.CURATED = [
     "ref": "《地质与矿产法》修订（2025 年 12 月通过）",
     "status": "adopted",
     "url": "https://e.vnexpress.net/news/news/environment/vietnam-bans-raw-rare-earth-export-in-new-mineral-law-4992790.html",
-    "statusNote": "2026-01-01 起禁止稀土原矿出口",
+    "statusNote": "2026-01-01 起禁止原矿出口；允许深加工产品出口的议定草案已公布纯度标准，尚未发布",
     "basis": "稀土列为国家严格管控的战略矿产"
    },
    "nameZh": "越南禁止稀土原矿出口",
@@ -5662,7 +5693,7 @@ window.CURATED = [
     "出口禁令",
     "下游加工"
    ],
-   "summaryZh": "越南国会 2025 年 12 月 11 日通过《地质与矿产法》修订，2026 年 1 月 1 日起禁止出口稀土原矿，并把稀土置于国家严格管控之下，鼓励在国内分离和深加工。工贸部起草的配套议定拟只允许出口分离氧化物、金属、合金、合金粉末和永磁体等形式，尚未定稿。越南稀土储量居全球前列，政策意在发展本国稀土加工。",
+   "summaryZh": "越南国会 2025 年 12 月 11 日通过《地质与矿产法》修订，2026 年 1 月 1 日起禁止出口稀土原矿，并把稀土置于国家严格管控之下。工贸部起草的配套议定拟只允许出口分离氧化物、金属、合金、合金粉末和永磁体；2026 年 11 月公布的草案要求分离氧化物稀土总量一般不低于 99%（氧化铈 98%），矿石、精矿和中间产品仍禁止出口。议定尚未正式发布。越南目前缺乏可规模化生产高纯氧化物的工厂。",
    "impactZh": [
     "从越南采购稀土原料须转向采购加工产品或在越投资分离",
     "越南可能成为稀土加工的新竞争者"
@@ -5687,10 +5718,15 @@ window.CURATED = [
      "date": "2026-01-01",
      "kind": "apply",
      "label": "稀土原矿出口禁令生效"
+    },
+    {
+     "date": "2026-11-18",
+     "kind": "consult",
+     "label": "稀土出口议定草案公布纯度标准"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "越南政府（chinhphu.vn）",
     "url": "https://e.vnexpress.net/news/news/environment/vietnam-bans-raw-rare-earth-export-in-new-mineral-law-4992790.html",
     "items": [
@@ -5703,9 +5739,14 @@ window.CURATED = [
       "date": "2026-01-01",
       "lane": "vn",
       "text": "稀土原矿出口禁令生效"
+     },
+     {
+      "date": "2026-11-18",
+      "lane": "id",
+      "text": "稀土出口议定草案公布纯度标准"
      }
     ],
-    "outlook": "2026-01-01 起禁止稀土原矿出口"
+    "outlook": "2026-01-01 起禁止原矿出口；允许深加工产品出口的议定草案已公布纯度标准，尚未发布"
    }
   },
   {
@@ -5869,7 +5910,7 @@ window.CURATED = [
     "ref": "国家电动车政策委员会关于进口电芯计入本地含量的决议",
     "status": "adopted",
     "url": "https://www.boi.go.th/upload/content/PR168_2568EN.pdf",
-    "statusNote": "进口电芯计入本地含量延至 2026-06-30，2026 年起上限降至出厂价 10%",
+    "statusNote": "进口电芯计入本地含量的过渡期已于 2026-06-30 结束，未见再次延长",
     "basis": "EV 3 / EV 3.5 本地含量要求的配套规则"
    },
    "nameZh": "泰国进口电芯计入本地含量的过渡规则",
@@ -5913,7 +5954,7 @@ window.CURATED = [
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "泰国 BOI / 政府",
     "url": "https://www.boi.go.th/upload/content/PR168_2568EN.pdf",
     "items": [
@@ -5928,7 +5969,7 @@ window.CURATED = [
       "text": "进口电芯计入本地含量的过渡期结束"
      }
     ],
-    "outlook": "进口电芯计入本地含量延至 2026-06-30，2026 年起上限降至出厂价 10%"
+    "outlook": "进口电芯计入本地含量的过渡期已于 2026-06-30 结束，未见再次延长"
    }
   },
   {
@@ -5942,7 +5983,7 @@ window.CURATED = [
     "ref": "车辆消费税结构调整（原则同意）",
     "status": "draft",
     "url": "https://www.boi.go.th/upload/content/PR153_2569EN.pdf",
-    "statusNote": "按本地增值分四档征收消费税，具体税率待公布",
+    "statusNote": "内阁 2026-11-03 批准：无本地生产的进口纯电/增程车消费税 2027-01-01 起升至 35%；分档细则待定",
     "basis": "国家电动车政策委员会 2026-09-10 会议"
    },
    "nameZh": "泰国车辆消费税按本地增值分档改革",
@@ -5954,7 +5995,7 @@ window.CURATED = [
     "本地增值",
     "进口车"
    ],
-   "summaryZh": "2026 年 1–7 月纯电、混动和插混车型占泰国新车销量的 55%。2026 年 9 月 10 日，国家电动车政策委员会原则同意全面调整车辆消费税：税率与车企在泰国创造的经济价值（资本投资、本地组装、本地供应链和高技能就业）挂钩，分为四档。没有本地工厂的进口商税率更高；已有泰国工厂的车企可进口部分车型试水市场，进口数量按其上一年在泰创造的价值确定；本地组装车辆享受较低税率，关键电子部件深度本地化的车型税率最低。具体税率和实施时间待财政部公布。",
+   "summaryZh": "2026 年 1–7 月纯电、混动和插混车型占泰国新车销量的 55%。2026 年 9 月 10 日，国家电动车政策委员会原则同意按车企在泰国创造的经济价值分档征收车辆消费税。11 月 3 日内阁批准第一步：2027 年 1 月 1 日起，在泰国没有生产、不使用本地零部件的进口纯电动车消费税由 10% 升至 35%，增程式电动车由 15% 升至 35%；在泰国生产的电动车维持 2%。已有泰国工厂的车企进口车型的配额安排和其余档位税率尚未最终确定。",
    "impactZh": [
     "没有泰国工厂的品牌进口成本将上升",
     "关键电子部件（电池、电驱、电控）本地化程度决定最低税率",
@@ -5975,20 +6016,35 @@ window.CURATED = [
      "date": "2026-09-10",
      "kind": "adopt",
      "label": "国家电动车政策委员会原则同意消费税分档改革"
+    },
+    {
+     "date": "2026-11-03",
+     "kind": "adopt",
+     "label": "内阁批准进口电动车消费税升至 35%"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "apply",
+     "label": "无本地生产的进口电动车 35% 消费税生效"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "泰国 BOI / 政府",
-    "url": "https://www.boi.go.th/upload/content/PR153_2569EN.pdf",
+    "url": "https://www.nationthailand.com/business/automobile/40073054",
     "items": [
      {
       "date": "2026-09-10",
       "lane": "th",
       "text": "国家电动车政策委员会原则同意消费税分档改革"
+     },
+     {
+      "date": "2026-11-03",
+      "lane": "id",
+      "text": "内阁批准进口电动车消费税升至 35%"
      }
     ],
-    "outlook": "按本地增值分四档征收消费税，具体税率待公布"
+    "outlook": "内阁 2026-11-03 批准：无本地生产的进口纯电/增程车消费税 2027-01-01 起升至 35%；分档细则待定"
    }
   },
   {
@@ -6120,10 +6176,10 @@ window.CURATED = [
    "local": false,
    "act": {
     "kind": "nat-policy",
-    "ref": "泰国电力发展规划（PDP）草案",
+    "ref": "泰国电力发展规划（PDP 2026）草案",
     "status": "draft",
     "url": "https://www.eppo.go.th/",
-    "statusNote": "草案规划到 2037 年约 10.5–14.5 GW 电池储能；尚未获内阁批准",
+    "statusNote": "PDP 2026 草案 2026-09 公众咨询，2037 年前规划电池储能 14.5 GW；尚未获最终批准",
     "basis": "能源政策与规划办公室编制的长期电力规划"
    },
    "nameZh": "泰国电力发展规划草案（储能目标）",
@@ -6135,7 +6191,7 @@ window.CURATED = [
     "电力规划",
     "可再生能源"
    ],
-   "summaryZh": "泰国新一轮电力发展规划草案计划大幅增加可再生能源和电池储能，据不同版本报道，到 2037 年规划电池储能约 10,485 MW/26,010 MWh 至约 14,500 MW。规划尚待国家能源政策委员会和内阁批准，发布时间多次推迟。泰国目前尚无完整的独立储能监管框架，储能收益主要依靠与泰国电力局签订的购电协议。",
+   "summaryZh": "泰国新一轮电力发展规划草案（PDP 2026，覆盖 2026–2050 年）于 2026 年 9 月 8 日起公众咨询，第一阶段（2026–2037 年）规划新增约 50.9 GW 电源，其中电池储能 14,500 MW，高于此前 PDP 2024 草案的 10,485 MW/26,010 MWh。规划尚待国家能源政策委员会和内阁批准。泰国目前尚无完整的独立储能监管框架，储能项目主要通过泰国发电局招标或可再生能源配储购电协议实施。",
    "impactZh": [
     "规划获批后将带来十吉瓦级储能需求",
     "收益机制不完善，近期需求集中在光伏配储项目"
@@ -6150,13 +6206,25 @@ window.CURATED = [
     "actions": []
    },
    "council": [],
-   "milestones": [],
+   "milestones": [
+    {
+     "date": "2026-09-08",
+     "kind": "consult",
+     "label": "PDP 2026 草案公众咨询"
+    }
+   ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "泰国 BOI / 政府",
-    "url": "https://www.eppo.go.th/",
-    "items": [],
-    "outlook": "草案规划到 2037 年约 10.5–14.5 GW 电池储能；尚未获内阁批准"
+    "url": "https://www.nationthailand.com/business/banking-finance/40070547",
+    "items": [
+     {
+      "date": "2026-09-08",
+      "lane": "id",
+      "text": "PDP 2026 草案公众咨询"
+     }
+    ],
+    "outlook": "PDP 2026 草案 2026-09 公众咨询，2037 年前规划电池储能 14.5 GW；尚未获最终批准"
    }
   },
   {
@@ -8460,7 +8528,7 @@ window.CURATED = [
     "ref": "电动车整车（CBU）进口免税期结束与散件（CKD）免税延续",
     "status": "adopted",
     "url": "https://www.lowyat.net/2026/398651/miti-no-plans-to-reverse-cbu-ev-policy/",
-    "statusNote": "CBU 免税 2025-12-31 结束；CKD 免除进口税、消费税和销售税至 2027-12-31",
+    "statusNote": "CBU 免税 2025-12-31 结束；2026-07-01 起进口 CBU 电动车须到岸价 ≥20 万林吉特并满足功率门槛；CKD 免税至 2027-12-31",
     "basis": "投资贸易工业部电动车激励政策"
    },
    "nameZh": "马来西亚电动车进口免税调整：整车收紧、散件延续",
@@ -8472,7 +8540,7 @@ window.CURATED = [
     "本地组装",
     "CKD"
    ],
-   "summaryZh": "马来西亚对整车进口电动车的全额免税于 2025 年 12 月 31 日结束。中国产整车依《中国—东盟自贸协定》适用较低进口税（据报道 5%），另加 10% 消费税和 10% 销售税；本地组装（CKD）电动车继续免除进口税、消费税和销售税至 2027 年 12 月 31 日。另有报道称 2026 年起整车进口电动车设最低售价 25 万林吉特（待核实）。投资贸易工业部表示无意撤回新政策。",
+   "summaryZh": "马来西亚对整车进口电动车的全额免税于 2025 年 12 月 31 日结束，中国产整车依《中国—东盟自贸协定》适用较低进口税，另加消费税和销售税。投资贸易工业部 2026 年 1 月起要求新进口整车电动车车型售价高于 25 万林吉特、功率不低于 200 kW；7 月 1 日起改为申报到岸价不低于 20 万林吉特并设最低功率要求。本地组装（CKD）电动车继续免除进口税、消费税和销售税至 2027 年 12 月 31 日。投资贸易工业部表示无意撤回新政策。",
    "impactZh": [
     "中国品牌转向在马来西亚本地组装",
     "2027 年底前是 CKD 免税窗口期"
@@ -8494,23 +8562,43 @@ window.CURATED = [
      "label": "CBU 电动车免税结束"
     },
     {
+     "date": "2026-01-21",
+     "kind": "adopt",
+     "label": "投资贸易工业部规定新进口整车电动车售价 >25 万林吉特"
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "apply",
+     "label": "改为到岸价 ≥20 万林吉特并设功率门槛"
+    },
+    {
      "date": "2027-12-31",
      "kind": "deadline",
      "label": "CKD 电动车免税结束"
     }
    ],
    "tracking": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "source": "马来西亚投资贸易工业部（MITI）",
-    "url": "https://www.lowyat.net/2026/398651/miti-no-plans-to-reverse-cbu-ev-policy/",
+    "url": "https://paultan.org/2026/05/06/miti-confirms-changes-to-cbu-ev-policy-minimum-cif-value-of-rm200k-at-least-245-ps-effective-july-1-2026/",
     "items": [
      {
       "date": "2025-12-31",
       "lane": "my",
       "text": "CBU 电动车免税结束"
+     },
+     {
+      "date": "2026-01-21",
+      "lane": "id",
+      "text": "投资贸易工业部规定新进口整车电动车售价 >25 万林吉特"
+     },
+     {
+      "date": "2026-07-01",
+      "lane": "id",
+      "text": "改为到岸价 ≥20 万林吉特并设功率门槛"
      }
     ],
-    "outlook": "CBU 免税 2025-12-31 结束；CKD 免除进口税、消费税和销售税至 2027-12-31"
+    "outlook": "CBU 免税 2025-12-31 结束；2026-07-01 起进口 CBU 电动车须到岸价 ≥20 万林吉特并满足功率门槛；CKD 免税至 2027-12-31"
    }
   },
   {

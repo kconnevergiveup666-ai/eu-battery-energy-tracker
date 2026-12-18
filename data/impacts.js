@@ -4076,7 +4076,7 @@ window.IMPACTS = {
   "chain": "生产者承担回收义务 → 回收成本纳入产品价格 → 本地回收业逐步发展",
   "auto": {
    "level": "low",
-   "levelNote": "整车电池适用",
+   "levelNote": "车用锂电池回收率暂为 0%",
    "segments": [],
    "compliance": [],
    "access": [],
@@ -4085,7 +4085,7 @@ window.IMPACTS = {
   },
   "storage": {
    "level": "low",
-   "levelNote": "储能电池适用",
+   "levelNote": "储能电池可能按其他充电电池适用 8%",
    "segments": [],
    "compliance": [],
    "access": [],

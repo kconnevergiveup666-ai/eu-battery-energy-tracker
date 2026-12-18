@@ -3992,16 +3992,19 @@ window.CURATED_EN = {
    "actions": []
   },
   "milestones": [
+   "Decree 199/2025 in force: refunds by actual output",
    "0% auto parts duty programme expires (extension to 2032 proposed)"
   ],
   "tracking": {
    "source": "Government of Vietnam (chinhphu.vn)",
-   "items": [],
-   "outlook": "0% duty on parts for local carmakers meeting volume conditions, until 31 Dec 2027"
+   "items": [
+    "Decree 199/2025 in force: refunds by actual output"
+   ],
+   "outlook": "0% duty on parts for local carmakers meeting output conditions, to 31 Dec 2027; refunds by actual output since 8 Jul 2025; extension to 2032 proposed"
   },
   "act": {
    "ref": "Decree 26/2023/ND-CP (auto parts preferential duty)",
-   "statusNote": "0% duty on parts for local carmakers meeting volume conditions, until 31 Dec 2027",
+   "statusNote": "0% duty on parts for local carmakers meeting output conditions, to 31 Dec 2027; refunds by actual output since 8 Jul 2025; extension to 2032 proposed",
    "basis": "Import tariff schedule and 0% duty programme for auto parts"
   }
  },
@@ -4084,7 +4087,7 @@ window.CURATED_EN = {
    "Urban restrictions",
    "Air pollution"
   ],
-  "summary": "In July 2025 the Prime Minister issued Directive 20/CT-TTg asking Hanoi to restrict fuel motorbikes inside Ring Road 1 from 1 July 2026 and later extend curbs to Ring Road 2 and to private fuel cars. With one of the world's largest motorbike fleets, Vietnam's move would drive demand for e-two-wheelers and battery swapping. The actual scope and pace have reportedly been adjusted (to be verified).",
+  "summary": "Vietnam's Prime Minister issued Directive 20/CT-TTg in July 2025, requiring Hanoi to ban petrol motorbikes inside Ring Road 1 from 1 July 2026, extend to Ring Road 2 with curbs on petrol cars in 2028, and to Ring Road 3 by 2030. Given livelihood concerns, Hanoi switched in December 2025 to phased low-emission zone pilots: from 1 July 2026 petrol motorbikes are restricted at set times in some wards inside Ring Road 1, with free buses and replacement subsidies. Vietnam has one of the world's largest motorbike fleets, so the curbs will keep driving demand for electric two-wheelers and battery swapping.",
   "impact": [
    "Demand for e-two-wheelers and small traction batteries could grow fast",
    "Demand for swapping and charging infrastructure rises"
@@ -4098,18 +4101,18 @@ window.CURATED_EN = {
    "actions": []
   },
   "milestones": [
-   "Fuel motorbike curbs inside Hanoi Ring Road 1 (target date)"
+   "Time-based petrol motorbike curbs piloted in parts of Ring Road 1"
   ],
   "tracking": {
    "source": "Government of Vietnam (chinhphu.vn)",
    "items": [
-    "Fuel motorbike curbs inside Hanoi Ring Road 1 (target date)"
+    "Time-based petrol motorbike curbs piloted in parts of Ring Road 1"
    ],
-   "outlook": "Asks Hanoi to restrict fuel motorbikes inside Ring Road 1 from 1 Jul 2026 (implementation to be verified)"
+   "outlook": "Time-based curbs piloted in parts of Ring Road 1 from 1 Jul 2026; no blanket ban"
   },
   "act": {
    "ref": "Prime Minister's Directive 20/CT-TTg",
-   "statusNote": "Asks Hanoi to restrict fuel motorbikes inside Ring Road 1 from 1 Jul 2026 (implementation to be verified)",
+   "statusNote": "Time-based curbs piloted in parts of Ring Road 1 from 1 Jul 2026; no blanket ban",
    "basis": "Urgent measures on urban air pollution"
   }
  },
@@ -4196,7 +4199,7 @@ window.CURATED_EN = {
    "Rooftop solar",
    "C&I storage"
   ],
-  "summary": "Decree 57/2025 (3 March 2025) set up a full DPPA regime letting renewable generators sell directly to large users via private lines or the national grid, replacing the pilot. Decree 58/2025 governs rooftop self-consumption, capping grid export at 20%. Decree 243/2026 of 26 June 2026 reportedly amended both and raised the export cap to 50% (to be verified). The rules favour solar-plus-storage at industrial parks.",
+  "summary": "Decree 57/2025/ND-CP (3 March 2025) created a DPPA mechanism letting renewable generators sell directly to large users via private lines or the national grid; Decree 58/2025/ND-CP governs rooftop solar self-consumption with a 20% surplus cap. Decree 243/2026/ND-CP of 26 June 2026, effective immediately, raised the surplus cap to 50% of actual generation, let discharge from solar-charged storage count as surplus, and freed DPPA prices for negotiation. The mechanism favours solar-plus-storage in industrial parks.",
   "impact": [
    "Foreign plants in industrial parks, including Chinese ones, can buy green power directly",
    "Rooftop solar-plus-storage demand grows"
@@ -4210,18 +4213,20 @@ window.CURATED_EN = {
    "actions": []
   },
   "milestones": [
-   "Decree 57/2025 issued"
+   "Decree 57/2025 issued",
+   "Decree 243/2026 in force (50% surplus cap)"
   ],
   "tracking": {
    "source": "Government of Vietnam (chinhphu.vn)",
    "items": [
-    "Decree 57/2025 issued"
+    "Decree 57/2025 issued",
+    "Decree 243/2026 in force (50% surplus cap)"
    ],
-   "outlook": "DPPA regime since 3 Mar 2025; reportedly amended in June 2026 to raise the export cap, to be verified"
+   "outlook": "Decree 243/2026 in force 26 Jun 2026: rooftop surplus cap raised to 50%, DPPA prices negotiable"
   },
   "act": {
    "ref": "Decrees 57/2025/ND-CP and 58/2025/ND-CP",
-   "statusNote": "DPPA regime since 3 Mar 2025; reportedly amended in June 2026 to raise the export cap, to be verified",
+   "statusNote": "Decree 243/2026 in force 26 Jun 2026: rooftop surplus cap raised to 50%, DPPA prices negotiable",
    "basis": "Direct power purchase (DPPA) and rooftop self-consumption"
   }
  },
@@ -4233,7 +4238,7 @@ window.CURATED_EN = {
    "Battery recycling",
    "Importer obligations"
   ],
-  "summary": "Under the Law on Environmental Protection 2020 and Decree 08/2022, firms producing or importing batteries and accumulators in Vietnam must recycle at mandatory rates or pay into the Vietnam Environment Protection Fund, with battery obligations applying from 2024. Decree 05/2025 (January 2025) amended the EPR rules, adjusting exemptions and reporting.",
+  "summary": "Under the Law on Environmental Protection 2020, producers and importers of batteries and other products in Vietnam must recycle at statutory rates or pay contributions to the Vietnam Environmental Protection Fund, with battery obligations applying since 2024. Decree 110/2026/ND-CP, issued on 1 April 2026 and in force from 25 May, consolidates EPR and sets mandatory rates: 12% for lead-acid batteries, 8% for other accumulators and rechargeable batteries, and 0% for now for vehicle lithium and NiMH batteries. Firms with annual covered revenue under VND 30 billion may be exempt.",
   "impact": [
    "Batteries and battery-containing products exported to Vietnam carry recycling duties through the importer",
    "Battery makers in Vietnam need recycling or fund-payment arrangements"
@@ -4248,19 +4253,21 @@ window.CURATED_EN = {
   },
   "milestones": [
    "Recycling obligations for batteries apply",
-   "Decree 05/2025 amendment"
+   "Decree 05/2025 amendment",
+   "Decree 110/2026 in force with recycling rates"
   ],
   "tracking": {
    "source": "Government of Vietnam (chinhphu.vn)",
    "items": [
     "Recycling obligations for batteries apply",
-    "Decree 05/2025 amendment"
+    "Decree 05/2025 amendment",
+    "Decree 110/2026 in force with recycling rates"
    ],
-   "outlook": "Battery producers and importers must recycle or pay into the recycling fund"
+   "outlook": "Decree 110/2026 in force 25 May 2026: 8% for other rechargeable batteries, 0% for vehicle lithium batteries for now"
   },
   "act": {
-   "ref": "Decree 08/2022/ND-CP (as amended by Decree 05/2025/ND-CP)",
-   "statusNote": "Battery producers and importers must recycle or pay into the recycling fund",
+   "ref": "Law on Environmental Protection 2020 and Decree 110/2026/ND-CP",
+   "statusNote": "Decree 110/2026 in force 25 May 2026: 8% for other rechargeable batteries, 0% for vehicle lithium batteries for now",
    "basis": "EPR under the Law on Environmental Protection 2020"
   }
  },
@@ -4272,7 +4279,7 @@ window.CURATED_EN = {
    "Export ban",
    "Downstream processing"
   ],
-  "summary": "On 11 December 2025 Vietnam's National Assembly amended the Law on Geology and Minerals, banning raw rare earth exports from 1 January 2026 and placing rare earths under strict state control to encourage domestic separation and processing. A draft MOIT decree would allow exports only as separated oxides, metals, alloys, alloy powders or permanent magnets; it is not final. Vietnam holds some of the world's largest rare earth reserves.",
+  "summary": "Vietnam's National Assembly amended the Law on Geology and Minerals on 11 December 2025, banning raw rare earth ore exports from 1 January 2026 under strict state control. MOIT's draft decree would allow only separated oxides, metals, alloys, alloy powders and permanent magnets to be exported; the November 2026 draft requires separated oxides of generally at least 99% total rare earth oxide (cerium oxide 98%), with ore, concentrate and intermediates still banned. The decree has not been issued. Vietnam lacks plants able to produce high-purity oxides at scale.",
   "impact": [
    "Sourcing rare earths from Vietnam now means buying processed products or investing in local separation",
    "Vietnam may emerge as a new rare earth processing competitor"
@@ -4287,19 +4294,21 @@ window.CURATED_EN = {
   },
   "milestones": [
    "National Assembly adopts amended mineral law",
-   "Raw rare earth export ban takes effect"
+   "Raw rare earth export ban takes effect",
+   "Draft rare earth export decree sets purity thresholds"
   ],
   "tracking": {
    "source": "Government of Vietnam (chinhphu.vn)",
    "items": [
     "National Assembly adopts amended mineral law",
-    "Raw rare earth export ban takes effect"
+    "Raw rare earth export ban takes effect",
+    "Draft rare earth export decree sets purity thresholds"
    ],
-   "outlook": "Raw rare earth exports banned from 1 Jan 2026"
+   "outlook": "Raw ore exports banned from 1 Jan 2026; draft decree allowing processed exports sets purity thresholds, not yet issued"
   },
   "act": {
    "ref": "Amended Law on Geology and Minerals (adopted Dec 2025)",
-   "statusNote": "Raw rare earth exports banned from 1 Jan 2026",
+   "statusNote": "Raw ore exports banned from 1 Jan 2026; draft decree allowing processed exports sets purity thresholds, not yet issued",
    "basis": "Rare earths placed under strict state control as strategic minerals"
   }
  },
@@ -4420,11 +4429,11 @@ window.CURATED_EN = {
     "Countable imported-cell value capped at 10% of factory price",
     "Transition for counting imported cells ends"
    ],
-   "outlook": "Imported cells may count until 30 Jun 2026, capped at 10% of factory price from 2026"
+   "outlook": "The transition counting imported cells as local content ended on 30 Jun 2026; no further extension reported"
   },
   "act": {
    "ref": "National EV Policy Board resolution on counting imported cells",
-   "statusNote": "Imported cells may count until 30 Jun 2026, capped at 10% of factory price from 2026",
+   "statusNote": "The transition counting imported cells as local content ended on 30 Jun 2026; no further extension reported",
    "basis": "Rule under EV 3 / EV 3.5 local content requirements"
   }
  },
@@ -4436,7 +4445,7 @@ window.CURATED_EN = {
    "Local value added",
    "Imported vehicles"
   ],
-  "summary": "Battery-electric, hybrid and plug-in hybrid vehicles took 55% of Thai new-car sales in January–July 2026. On 10 September 2026 the National EV Policy Committee agreed in principle to overhaul vehicle excise, linking rates to the economic value carmakers create in Thailand (investment, local assembly, local supply chains and skilled jobs) in four tiers. Importers without local plants will pay more; makers with Thai plants may import some models for market testing, with volumes set by the value they created locally in the previous year; locally assembled vehicles get lower rates, the lowest for models with deep localisation of critical electronic components. Rates and timing await the finance ministry.",
+  "summary": "BEVs, hybrids and plug-ins took 55% of Thai new car sales in January–July 2026. On 10 September 2026 the EV Policy Committee agreed in principle to tier vehicle excise by the economic value carmakers create in Thailand. On 3 November the Cabinet approved the first step: from 1 January 2027, imported BEVs with no Thai production or local parts go from 10% to 35% excise, and EREVs from 15% to 35%; EVs made in Thailand stay at 2%. Import quotas for carmakers with Thai plants and the remaining tier rates are not final.",
   "impact": [
    "Brands without Thai plants will face higher import costs",
    "Localising critical electronics (battery, drive unit, controls) decides access to the lowest rate",
@@ -4451,18 +4460,21 @@ window.CURATED_EN = {
    "actions": []
   },
   "milestones": [
-   "Policy committee agrees excise overhaul in principle"
+   "Policy committee agrees excise overhaul in principle",
+   "Cabinet approves 35% excise on imported EVs",
+   "35% excise on imported EVs without local production takes effect"
   ],
   "tracking": {
    "source": "Thailand BOI / government",
    "items": [
-    "Policy committee agrees excise overhaul in principle"
+    "Policy committee agrees excise overhaul in principle",
+    "Cabinet approves 35% excise on imported EVs"
    ],
-   "outlook": "Four excise tiers by local value added; rates to be published"
+   "outlook": "Cabinet approved on 3 Nov 2026: imported BEVs/EREVs without local production pay 35% excise from 1 Jan 2027; tier details pending"
   },
   "act": {
    "ref": "Vehicle excise restructuring (agreed in principle)",
-   "statusNote": "Four excise tiers by local value added; rates to be published",
+   "statusNote": "Cabinet approved on 3 Nov 2026: imported BEVs/EREVs without local production pay 35% excise from 1 Jan 2027; tier details pending",
    "basis": "National EV Policy Committee meeting of 10 Sep 2026"
   }
  },
@@ -4551,7 +4563,7 @@ window.CURATED_EN = {
    "Power planning",
    "Renewables"
   ],
-  "summary": "Thailand's draft new PDP plans a large build-out of renewables and battery storage, with reported drafts ranging from about 10,485 MW/26,010 MWh to about 14,500 MW of BESS by 2037. It awaits approval by the National Energy Policy Council and the Cabinet after repeated delays. Thailand still lacks a full regulatory framework for standalone storage, so revenue relies mainly on PPAs with EGAT.",
+  "summary": "Thailand's new PDP draft (PDP 2026, covering 2026–2050) went to public consultation on 8 September 2026; its first phase (2026–2037) adds about 50.9 GW, including 14,500 MW of battery storage, up from 10,485 MW/26,010 MWh in the earlier PDP 2024 draft. It still needs National Energy Policy Council and Cabinet approval. Thailand lacks a full standalone storage framework; storage is mainly procured via EGAT tenders or renewable-plus-storage PPAs.",
   "impact": [
    "Approval would bring storage demand of over 10 GW",
    "With weak revenue rules, near-term demand centres on solar-plus-storage PPAs"
@@ -4564,15 +4576,19 @@ window.CURATED_EN = {
    "support": [],
    "actions": []
   },
-  "milestones": [],
+  "milestones": [
+   "PDP 2026 draft public consultation"
+  ],
   "tracking": {
    "source": "Thailand BOI / government",
-   "items": [],
-   "outlook": "Draft plans about 10.5–14.5 GW of battery storage by 2037; not yet Cabinet-approved"
+   "items": [
+    "PDP 2026 draft public consultation"
+   ],
+   "outlook": "PDP 2026 draft consulted in Sep 2026, planning 14.5 GW of battery storage by 2037; not yet finally approved"
   },
   "act": {
-   "ref": "Draft Thailand Power Development Plan (PDP)",
-   "statusNote": "Draft plans about 10.5–14.5 GW of battery storage by 2037; not yet Cabinet-approved",
+   "ref": "Thailand Power Development Plan (PDP 2026) draft",
+   "statusNote": "PDP 2026 draft consulted in Sep 2026, planning 14.5 GW of battery storage by 2037; not yet finally approved",
    "basis": "Long-term power plan prepared by EPPO"
   }
  },
@@ -5854,7 +5870,7 @@ window.CURATED_EN = {
    "Local assembly",
    "CKD"
   ],
-  "summary": "Malaysia's full exemption for imported CBU EVs ended on 31 December 2025. Chinese-built CBUs pay a lower import duty under ACFTA (reportedly 5%) plus 10% excise and 10% sales tax, while locally assembled CKD EVs remain exempt from import duty, excise and sales tax until 31 December 2027. A minimum price of RM250,000 for CBU EVs from 2026 has also been reported (to be verified). MITI says it will not reverse the policy.",
+  "summary": "Malaysia's full tax exemption on CBU EVs ended on 31 December 2025; Chinese CBUs pay a lower ACFTA import duty plus excise and sales tax. From January 2026 MITI required new CBU EV models to be priced above RM250,000 with at least 200 kW; from 1 July this became a declared CIF value of at least RM200,000 plus a minimum power. CKD EVs remain exempt from import duty, excise and sales tax until 31 December 2027. MITI says it has no plans to reverse the policy.",
   "impact": [
    "Chinese brands shift to local assembly in Malaysia",
    "End-2027 is the CKD tax-free window"
@@ -5869,18 +5885,22 @@ window.CURATED_EN = {
   },
   "milestones": [
    "CBU EV exemption ends",
+   "MITI sets RM250,000 minimum price for new CBU EVs",
+   "Switch to CIF ≥ RM200,000 plus power threshold",
    "CKD EV exemption ends"
   ],
   "tracking": {
    "source": "MITI (Malaysia)",
    "items": [
-    "CBU EV exemption ends"
+    "CBU EV exemption ends",
+    "MITI sets RM250,000 minimum price for new CBU EVs",
+    "Switch to CIF ≥ RM200,000 plus power threshold"
    ],
-   "outlook": "CBU exemptions ended 31 Dec 2025; CKD exempt from import, excise and sales tax to 31 Dec 2027"
+   "outlook": "CBU exemption ended 31 Dec 2025; from 1 Jul 2026 CBU EVs need CIF ≥ RM200,000 and a power threshold; CKD exemption to 31 Dec 2027"
   },
   "act": {
    "ref": "End of CBU EV import exemptions and continued CKD exemptions",
-   "statusNote": "CBU exemptions ended 31 Dec 2025; CKD exempt from import, excise and sales tax to 31 Dec 2027",
+   "statusNote": "CBU exemption ended 31 Dec 2025; from 1 Jul 2026 CBU EVs need CIF ≥ RM200,000 and a power threshold; CKD exemption to 31 Dec 2027",
    "basis": "MITI EV incentive policy"
   }
  },

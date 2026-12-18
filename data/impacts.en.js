@@ -3828,7 +3828,7 @@ window.IMPACTS_EN = {
  "vn-epr": {
   "chain": "Producers carry recycling duties → recycling costs enter prices → local recycling grows",
   "auto": {
-   "levelNote": "Applies to vehicle batteries",
+   "levelNote": "Vehicle lithium battery recycling rate is 0% for now",
    "segments": [],
    "compliance": [],
    "access": [],
@@ -3837,7 +3837,7 @@ window.IMPACTS_EN = {
    "level": "low"
   },
   "storage": {
-   "levelNote": "Applies to storage batteries",
+   "levelNote": "Storage batteries may face the 8% rate for other rechargeables",
    "segments": [],
    "compliance": [],
    "access": [],
