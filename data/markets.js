@@ -376,51 +376,71 @@ window.MARKETS = {
     "law": "《电池法实施法》（BattDG），取代原《电池法》",
     "date": "2025-10-07",
     "authority": "登记：stiftung ear（受联邦环境署委托）",
-    "note": "须按品牌和电池类别登记并加入获批的生产者责任组织（OfH）；2026-01-15 前未提交加入证明的登记追溯撤销；非德国企业须以德文书面指定唯一授权代表；零售商销售未登记产品视同生产者",
+    "note": "须按品牌和电池类别登记并加入获批的生产者责任组织（OfH）；据报道 2026-01-15 前未提交加入证明的登记追溯撤销；未在德国设立、直接卖给德国终端用户的生产者须以德文书面指定唯一授权代表；零售商销售未登记产品视同生产者",
     "url": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/10/germany-new-act-aligns-with-eu-battery-rules"
    },
    "fr": {
     "status": "info",
-    "law": "2025-08-18 起各类电池生产者须履行 EPR",
+    "law": "《环境法典》电池生产者责任（REP），2025-08-18 起按新电池法执行",
     "authority": "登记：ADEME 的 SYDEREP 系统",
-    "note": "通过获批生态组织（如 Corepile、ecosystem）履行回收义务；外国卖家通常需本地代表",
-    "url": "https://www.repax.io/epr-registers"
+    "note": "通过获批生态组织履行回收义务（便携电池：ecosystem（已并入 Corepile）、Screlec/Batribox）；每类产品单独取得唯一识别号（IDU）；直接卖给法国终端用户的境外企业须指定授权代表（新电池法第 56 条第 3 款）；工业和 EV 电池由哪家组织承担待核实",
+    "url": "https://pro.ecosystem.eco/en/profil/producer/obligations-producers",
+    "verified": false
    },
    "it": {
     "status": "info",
-    "law": "全国电池与蓄电池生产者登记",
-    "authority": "登记：国家登记册（商会体系），CDCNPA 负责协调",
-    "note": "登记机构名称各来源说法不一，办理前请以官方网站为准",
-    "url": "https://www.repax.io/epr-registers",
-    "verified": false
+    "law": "第 29/2026 号立法令（2026-02-10 签署，2026-03-07 生效）",
+    "authority": "登记：国家生产者登记（RENAP）内的电池生产者登记，由商会运营",
+    "note": "便携和 LMT 电池须加入集体回收体系，不得自行履行；电商平台可查询登记数据以识别未登记卖家；旧登记册的过渡期安排各来源说法不一",
+    "url": "https://www.loc.gov/item/global-legal-monitor/2026-05-18/italy-new-law-implements-eu-legislation-on-battery-waste",
+    "verified": false,
+    "date": "2026-03-07"
    },
    "es": {
     "status": "info",
-    "law": "工业综合登记册中的电池生产者专区（RII-PYA）",
-    "authority": "登记：RII-PYA",
-    "note": "可通过 Ecopilas 等生产者责任组织履行义务",
-    "url": "https://www.repax.io/epr-registers",
+    "law": "现行第 106/2008 号皇家法令；新电池法令草案 2026 年 9 月结束征求意见",
+    "authority": "登记：工业综合登记册电池专区（RII-PYA，工业部）",
+    "note": "可加入集体体系或自行履行；据报道草案拟自 2028 年起改由生态转型部（MITECO）登记，尚未成为法律",
+    "url": "https://rev-log.com/epr-developments-2026-2027/",
     "verified": false
    },
    "nl": {
     "status": "info",
-    "law": "《电池管理法令》相关规定",
-    "authority": "登记：Rijkswaterstaat 或加入生产者组织",
-    "note": "执法机构为环境与交通监察局（ILT）；生产者组织名称（Stibat / Stichting OPEN）各来源说法不一",
-    "url": "https://www.repax.io/epr-registers",
+    "law": "新电池法直接适用，国内配套规定",
+    "authority": "登记：基础设施和水管理部执行局（Rijkswaterstaat）",
+    "note": "官方登记系统尚未上线，暂由 Stichting OPEN（已整合原 Stibat）出具登记确认；2025 年 8 月起 5 公斤以下电池向 Stichting OPEN 报告；执法机构为人居环境与交通监察局（ILT）",
+    "url": "https://business.gov.nl/regulation/collecting-batteries-accumulators",
     "verified": false
    },
    "pl": {
     "status": "info",
-    "law": "电池生产者须单独登记",
-    "authority": "登记：BDO 系统",
-    "url": "https://www.repax.io/epr-registers"
+    "law": "现行 2009 年电池法（合并文本 Dz.U. 2025 poz. 809）；新电池法草案 UC107 尚未通过",
+    "authority": "登记：BDO 系统（各省政府办理）",
+    "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-bateriach-i-zuzytych-bateriach",
+    "note": "BDO 号为各 EPR 类别通用登记号；新法草案保留多家回收组织竞争的模式",
+    "verified": false
    },
    "hu": {
     "status": "info",
     "law": "国家 EPR 体系（2023 年起由 MOHU 特许运营）",
     "authority": "登记：OKIR / OKIRkapu（国家废物管理局）",
-    "url": "https://www.repax.io/epr-registers",
+    "url": "https://www.forvismazars.com/hu/en/insights/newsletters/tax-newsletters-2025/significant-increase-in-epr-fees",
+    "verified": false,
+    "note": "费率由政府法令规定：车用电池 2025-10-01 起由 238 上调至 390 福林/公斤，2026 年沿用；2026-01-01 起启用新的电池分类代码；回收统一由 MOHU 负责，生产者不能选择回收组织"
+   },
+   "sk": {
+    "status": "info",
+    "law": "新电池法直接适用，国内配套规定",
+    "authority": "登记：环境部保留产品生产者登记册（RVVV），经 ISOH 系统提交",
+    "note": "据服务商资料须指定授权代表；回收组织如 NATUR-PACK",
+    "verified": false
+   },
+   "pt": {
+    "status": "info",
+    "law": "UNILEX 法令（第 152-D/2017 号）",
+    "authority": "登记：葡萄牙环境署（APA）SILiAmb 平台",
+    "note": "可加入获许可的综合管理系统（如 ERP Portugal）；APA 于 2026-01-30 举办电池生产者登记说明会",
+    "url": "https://apambiente.pt/sites/default/files/_Residuos/FluxosEspecificosResiduos/Produtores/Apresentacoes/registo-de-produtores_bat30.01.2026.pdf",
     "verified": false
    }
   },
@@ -526,7 +546,7 @@ window.MARKETS = {
    "items": [
     {
      "t": "电池",
-     "x": "BattDG 已于 2025-10-07 生效，须在 stiftung ear 登记并加入 OfH，非德国企业须指定德文授权代表",
+     "x": "BattDG 已于 2025-10-07 生效，须在 stiftung ear 登记并加入 OfH；直接卖给德国终端用户的境外企业须指定德文授权代表",
      "u": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/10/germany-new-act-aligns-with-eu-battery-rules"
     },
     {

@@ -58,7 +58,7 @@ window.CURATED_EN = {
    "levelNote": "Regulates the battery itself — the baseline law for selling any battery in the EU",
    "compliance": [
     "Since 18 August 2024 batteries need conformity assessment, CE marking and an EU declaration of conformity; non-EU manufacturers need an EU-established economic operator (importer or authorised representative)",
-    "Extended producer responsibility (EPR): register as a producer in every member state of sale and finance collection and treatment; non-EU producers must appoint an EPR authorised representative",
+    "Extended producer responsibility (EPR): producers register in each member state where they first make batteries available and finance collection and treatment; firms selling by distance contract directly to end-users in a member state where they are not established must appoint an EPR authorised representative there by written mandate (Art. 56(3)); when selling through an EU importer or distributor, that party is the producer",
     "Carbon-footprint declaration: phased in by category (EV, rechargeable industrial >2 kWh, LMT) and starting 12 months after the relevant delegated act; the EV methodology act was still not adopted in 2026",
     "Stationary battery energy storage systems must meet the Article 12 safety requirements with test documentation; industrial batteries must state electrochemical performance and durability parameters",
     "Labelling applies from 18 August 2026; the battery passport and QR code from 18 February 2027 (EV, LMT, >2 kWh industrial)",
@@ -627,7 +627,7 @@ window.CURATED_EN = {
   "bi": {
    "levelNote": "Covers take-back for storage systems, inverters and other electrical equipment",
    "compliance": [
-    "Register as a WEEE producer in each country of sale (non-EU companies need an authorised representative), mark products and finance take-back",
+    "Register as a WEEE producer in each country of sale, mark products and finance take-back; Art. 17 requires EU-based distance sellers to appoint an authorised representative in other member states, while rules for third-country firms are set nationally (Germany, France and others require one)",
     "Battery parts fall under the Batteries Regulation's EPR, registered separately from WEEE"
    ],
    "access": [

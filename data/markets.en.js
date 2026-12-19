@@ -242,35 +242,47 @@ window.MARKETS_EN = {
    "de": {
     "law": "Battery Law Implementation Act (BattDG), replacing the former Battery Act",
     "authority": "Registry: stiftung ear (on behalf of the Federal Environment Agency)",
-    "note": "Register by brand and battery category and join an approved producer responsibility organisation (OfH); registrations without proof of OfH membership by 2026-01-15 are revoked retroactively; non-German companies must appoint one authorised representative in writing in German; retailers selling unregistered batteries are treated as producers"
+    "note": "Register by brand and battery category and join an approved producer responsibility organisation (OfH); registrations without proof of OfH membership by 2026-01-15 are reportedly revoked retroactively; producers not established in Germany that sell directly to German end-users must appoint one authorised representative in writing in German; retailers selling unregistered batteries are treated as producers"
    },
    "fr": {
-    "law": "EPR for all battery categories from 2025-08-18",
+    "law": "Environmental Code battery EPR (REP), applied under the Batteries Regulation from 2025-08-18",
     "authority": "Registry: ADEME SYDEREP",
-    "note": "Take-back through approved eco-organisations (e.g. Corepile, ecosystem); foreign sellers usually need a local representative"
+    "note": "Take-back through approved eco-organisations (portable batteries: ecosystem, which absorbed Corepile, and Screlec/Batribox); a separate unique identifier (IDU) per product stream; foreign firms selling directly to French end-users must appoint an authorised representative (Batteries Regulation Art. 56(3)); which bodies cover industrial and EV batteries is unconfirmed"
    },
    "it": {
-    "law": "National register of battery and accumulator producers",
-    "authority": "Registry: national register (Chambers of Commerce), coordinated by CDCNPA",
-    "note": "Sources differ on the registry name; check the official site before registering"
+    "law": "Legislative Decree 29/2026 (signed 2026-02-10, in force 2026-03-07)",
+    "authority": "Registry: battery producer register within the national producer register (RENAP), run by the Chambers of Commerce",
+    "note": "Portable and LMT batteries must join a collective scheme (no individual fulfilment); online platforms can query the register to spot unregistered sellers; sources differ on transitional use of the old register"
    },
    "es": {
-    "law": "Battery producer section of the Integrated Industrial Register (RII-PYA)",
-    "authority": "Registry: RII-PYA",
-    "note": "Obligations can be met through PROs such as Ecopilas"
+    "law": "Royal Decree 106/2008 still applies; a draft new battery decree closed consultation in September 2026",
+    "authority": "Registry: battery section of the Integrated Industrial Register (RII-PYA, Ministry of Industry)",
+    "note": "Collective schemes or individual fulfilment; the draft reportedly moves registration to MITECO from 2028, not yet law"
    },
    "nl": {
-    "law": "Battery management decree provisions",
-    "authority": "Registry: Rijkswaterstaat or a producer organisation",
-    "note": "Enforced by the Human Environment and Transport Inspectorate (ILT); PRO names (Stibat / Stichting OPEN) differ between sources"
+    "law": "Batteries Regulation applies directly, with national implementing rules",
+    "authority": "Registry: Rijkswaterstaat",
+    "note": "The official register is not yet live; Stichting OPEN (which absorbed Stibat) issues interim registration confirmations; batteries up to 5 kg are reported to Stichting OPEN from August 2025; enforced by the Human Environment and Transport Inspectorate (ILT)"
    },
    "pl": {
-    "law": "Separate registration of battery producers",
-    "authority": "Registry: BDO system"
+    "law": "2009 Batteries Act still applies (consolidated text Dz.U. 2025 item 809); draft new act UC107 not yet adopted",
+    "authority": "Registry: BDO system (run by voivodeship offices)",
+    "note": "The BDO number serves as the registration number for all EPR streams; the draft keeps competing PROs"
    },
    "hu": {
     "law": "National EPR system (MOHU concession since 2023)",
-    "authority": "Registry: OKIR / OKIRkapu (National Waste Management Authority)"
+    "authority": "Registry: OKIR / OKIRkapu (National Waste Management Authority)",
+    "note": "Fees are set by government decree: vehicle batteries rose from 238 to 390 HUF/kg on 2025-10-01 and stay there in 2026; new battery classification codes from 2026-01-01; MOHU handles all collection, so producers cannot choose a PRO"
+   },
+   "sk": {
+    "law": "Batteries Regulation applies directly, with national implementing rules",
+    "authority": "Registry: Ministry of Environment register of producers of reserved products (RVVV), filed via ISOH",
+    "note": "Per service-provider sources an authorised representative is required; PROs include NATUR-PACK"
+   },
+   "pt": {
+    "law": "UNILEX Decree-Law 152-D/2017",
+    "authority": "Registry: Portuguese Environment Agency (APA) SILiAmb platform",
+    "note": "Producers can join a licensed integrated management system (e.g. ERP Portugal); APA held a battery producer registration briefing on 2026-01-30"
    }
   },
   "emd-reg": {
@@ -340,7 +352,7 @@ window.MARKETS_EN = {
    "items": [
     {
      "t": "Batteries",
-     "x": "BattDG in force since 2025-10-07: register with stiftung ear, join an OfH; non-German companies need a German-language authorised representative"
+     "x": "BattDG in force since 2025-10-07: register with stiftung ear and join an OfH; foreign firms selling directly to German end-users need a German-language authorised representative"
     },
     {
      "t": "Cybersecurity",
