@@ -1,12 +1,12 @@
 /*
- * markets.js —— 成员国落实情况（人工整理层）：第一批 7 国（德、法、意、西、荷、波、匈）
+ * markets.js —— 成员国落实情况（人工整理层）：德、法、意、西、荷、波、匈，及斯洛伐克、葡萄牙（投资概况）
  *   dossiers[id][country]: { status: done|partial|late|court|pending|direct|info|unknown, law, date, authority, note, url, verified }
  *   profiles[country]: 国家概况（summary + items[{t 主题, x 内容, u 来源, v:false 待核实}]）
  *   dates[]: 本国特有的时间节点 { c 国家, d 法规 id, date, label, v:false 待核实 }
  *   指令转化状态以欧委会侵权程序与公开追踪为依据，来源不一致处标记 verified:false。
  */
 window.MARKETS = {
- "asOf": "2026-11-20",
+ "asOf": "2026-12-17",
  "countries": [
   {
    "id": "de",
@@ -35,6 +35,14 @@ window.MARKETS = {
   {
    "id": "hu",
    "zh": "匈牙利"
+  },
+  {
+   "id": "sk",
+   "zh": "斯洛伐克"
+  },
+  {
+   "id": "pt",
+   "zh": "葡萄牙"
   }
  ],
  "statusLabels": {
@@ -368,51 +376,71 @@ window.MARKETS = {
     "law": "《电池法实施法》（BattDG），取代原《电池法》",
     "date": "2025-10-07",
     "authority": "登记：stiftung ear（受联邦环境署委托）",
-    "note": "须按品牌和电池类别登记并加入获批的生产者责任组织（OfH）；2026-01-15 前未提交加入证明的登记追溯撤销；非德国企业须以德文书面指定唯一授权代表；零售商销售未登记产品视同生产者",
+    "note": "须按品牌和电池类别登记并加入获批的生产者责任组织（OfH）；据报道 2026-01-15 前未提交加入证明的登记追溯撤销；未在德国设立、直接卖给德国终端用户的生产者须以德文书面指定唯一授权代表；零售商销售未登记产品视同生产者",
     "url": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/10/germany-new-act-aligns-with-eu-battery-rules"
    },
    "fr": {
     "status": "info",
-    "law": "2025-08-18 起各类电池生产者须履行 EPR",
+    "law": "《环境法典》电池生产者责任（REP），2025-08-18 起按新电池法执行",
     "authority": "登记：ADEME 的 SYDEREP 系统",
-    "note": "通过获批生态组织（如 Corepile、ecosystem）履行回收义务；外国卖家通常需本地代表",
-    "url": "https://www.repax.io/epr-registers"
+    "note": "通过获批生态组织履行回收义务（便携电池：ecosystem（已并入 Corepile）、Screlec/Batribox）；每类产品单独取得唯一识别号（IDU）；直接卖给法国终端用户的境外企业须指定授权代表（新电池法第 56 条第 3 款）；工业和 EV 电池由哪家组织承担待核实",
+    "url": "https://pro.ecosystem.eco/en/profil/producer/obligations-producers",
+    "verified": false
    },
    "it": {
     "status": "info",
-    "law": "全国电池与蓄电池生产者登记",
-    "authority": "登记：国家登记册（商会体系），CDCNPA 负责协调",
-    "note": "登记机构名称各来源说法不一，办理前请以官方网站为准",
-    "url": "https://www.repax.io/epr-registers",
-    "verified": false
+    "law": "第 29/2026 号立法令（2026-02-10 签署，2026-03-07 生效）",
+    "authority": "登记：国家生产者登记（RENAP）内的电池生产者登记，由商会运营",
+    "note": "便携和 LMT 电池须加入集体回收体系，不得自行履行；电商平台可查询登记数据以识别未登记卖家；旧登记册的过渡期安排各来源说法不一",
+    "url": "https://www.loc.gov/item/global-legal-monitor/2026-05-18/italy-new-law-implements-eu-legislation-on-battery-waste",
+    "verified": false,
+    "date": "2026-03-07"
    },
    "es": {
     "status": "info",
-    "law": "工业综合登记册中的电池生产者专区（RII-PYA）",
-    "authority": "登记：RII-PYA",
-    "note": "可通过 Ecopilas 等生产者责任组织履行义务",
-    "url": "https://www.repax.io/epr-registers",
+    "law": "现行第 106/2008 号皇家法令；新电池法令草案 2026 年 9 月结束征求意见",
+    "authority": "登记：工业综合登记册电池专区（RII-PYA，工业部）",
+    "note": "可加入集体体系或自行履行；据报道草案拟自 2028 年起改由生态转型部（MITECO）登记，尚未成为法律",
+    "url": "https://rev-log.com/epr-developments-2026-2027/",
     "verified": false
    },
    "nl": {
     "status": "info",
-    "law": "《电池管理法令》相关规定",
-    "authority": "登记：Rijkswaterstaat 或加入生产者组织",
-    "note": "执法机构为环境与交通监察局（ILT）；生产者组织名称（Stibat / Stichting OPEN）各来源说法不一",
-    "url": "https://www.repax.io/epr-registers",
+    "law": "新电池法直接适用，国内配套规定",
+    "authority": "登记：基础设施和水管理部执行局（Rijkswaterstaat）",
+    "note": "官方登记系统尚未上线，暂由 Stichting OPEN（已整合原 Stibat）出具登记确认；2025 年 8 月起 5 公斤以下电池向 Stichting OPEN 报告；执法机构为人居环境与交通监察局（ILT）",
+    "url": "https://business.gov.nl/regulation/collecting-batteries-accumulators",
     "verified": false
    },
    "pl": {
     "status": "info",
-    "law": "电池生产者须单独登记",
-    "authority": "登记：BDO 系统",
-    "url": "https://www.repax.io/epr-registers"
+    "law": "现行 2009 年电池法（合并文本 Dz.U. 2025 poz. 809）；新电池法草案 UC107 尚未通过",
+    "authority": "登记：BDO 系统（各省政府办理）",
+    "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-bateriach-i-zuzytych-bateriach",
+    "note": "BDO 号为各 EPR 类别通用登记号；新法草案保留多家回收组织竞争的模式",
+    "verified": false
    },
    "hu": {
     "status": "info",
     "law": "国家 EPR 体系（2023 年起由 MOHU 特许运营）",
     "authority": "登记：OKIR / OKIRkapu（国家废物管理局）",
-    "url": "https://www.repax.io/epr-registers",
+    "url": "https://www.forvismazars.com/hu/en/insights/newsletters/tax-newsletters-2025/significant-increase-in-epr-fees",
+    "verified": false,
+    "note": "费率由政府法令规定：车用电池 2025-10-01 起由 238 上调至 390 福林/公斤，2026 年沿用；2026-01-01 起启用新的电池分类代码；回收统一由 MOHU 负责，生产者不能选择回收组织"
+   },
+   "sk": {
+    "status": "info",
+    "law": "新电池法直接适用，国内配套规定",
+    "authority": "登记：环境部保留产品生产者登记册（RVVV），经 ISOH 系统提交",
+    "note": "据服务商资料须指定授权代表；回收组织如 NATUR-PACK",
+    "verified": false
+   },
+   "pt": {
+    "status": "info",
+    "law": "UNILEX 法令（第 152-D/2017 号）",
+    "authority": "登记：葡萄牙环境署（APA）SILiAmb 平台",
+    "note": "可加入获许可的综合管理系统（如 ERP Portugal）；APA 于 2026-01-30 举办电池生产者登记说明会",
+    "url": "https://apambiente.pt/sites/default/files/_Residuos/FluxosEspecificosResiduos/Produtores/Apresentacoes/registo-de-produtores_bat30.01.2026.pdf",
     "verified": false
    }
   },
@@ -518,7 +546,7 @@ window.MARKETS = {
    "items": [
     {
      "t": "电池",
-     "x": "BattDG 已于 2025-10-07 生效，须在 stiftung ear 登记并加入 OfH，非德国企业须指定德文授权代表",
+     "x": "BattDG 已于 2025-10-07 生效，须在 stiftung ear 登记并加入 OfH；直接卖给德国终端用户的境外企业须指定德文授权代表",
      "u": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/10/germany-new-act-aligns-with-eu-battery-rules"
     },
     {
@@ -614,6 +642,11 @@ window.MARKETS = {
     {
      "t": "产业布局",
      "x": "Stellantis 与宁德时代萨拉戈萨合资电池厂、远景 AESC 等项目"
+    },
+    {
+     "t": "投资补贴",
+     "x": "宁德时代与 Stellantis 萨拉戈萨 LFP 电池合资厂：投资最高 41 亿欧元、产能最高 50 GWh，原定 2026 年底投产；政府对 Stellantis 电池项目的支持累计近 3 亿欧元（含 1.33 亿欧元补贴）；中方派遣工人引发劳工和技术转移讨论",
+     "u": "https://www.prnewswire.com/news-releases/stellantis-and-catl-to-invest-up-to-4-1-billion-in-joint-venture-for-large-scale-lfp-battery-plant-in-spain-302327479.html"
     }
    ]
   },
@@ -660,6 +693,12 @@ window.MARKETS = {
     {
      "t": "产业布局",
      "x": "LG 新能源弗罗茨瓦夫电池工厂等"
+    },
+    {
+     "t": "投资补贴",
+     "x": "中国企业以电池材料项目为主：新宙邦（Capchem）什雷姆电解液工厂 2026 年 1 月宣布二期扩产，容百科技在科宁布局正极材料（待核实）；波兰投资区（PSI）为新项目提供企业所得税减免",
+     "u": "https://www.yicaiglobal.com/news/chinas-capchem-to-build-lithium-battery-materials-plant-in-saudi-arabia-for-usd260-million-boost-polish-factory-capacity",
+     "v": false
     }
    ]
   },
@@ -690,6 +729,46 @@ window.MARKETS = {
      "t": "电动车",
      "x": "无个人购车补贴，纯电车免注册税和年度车辆税",
      "u": "https://www.euronews.com/business/2026/04/17/electric-cars-which-european-countries-offer-the-most-support-in-2026"
+    },
+    {
+     "t": "投资与许可",
+     "x": "2026 年新政府收紧电池产业监管：8 月 1 日起开展全国电池产业专项检查，8 月 16 日取消“重点投资项目”豁免环保、自然保护和城市规划规定的安排；恩捷（Semcorp）德布勒森隔膜厂 6 月被责令停产，宁德时代 8 月因危废存储被罚款",
+     "u": "https://www.electrive.com/2026/09/16/hungary-increases-pressure-on-byd-and-catl/"
+    },
+    {
+     "t": "投资与许可",
+     "x": "德布勒森法院 2026-10-29 驳回居民对宁德时代环境许可的诉讼，判决为终审；主管机关仍可修改、暂停或撤销许可",
+     "u": "https://batteryindustry.net/hungarian-court-dismisses-challenge-to-catls-debrecen-battery-plant-chinese-state-media-reports/"
+    },
+    {
+     "t": "投资与许可",
+     "x": "新政府表示不支持宁德时代德布勒森二期扩建（待核实）",
+     "u": "https://kr-asia.com/hungarys-new-government-turns-up-pressure-on-chinas-byd-catl",
+     "v": false
+    }
+   ]
+  },
+  "sk": {
+   "summary": "人均汽车产量最高的欧盟国家；国轩高科与 InoBat 合资电池厂获政府援助。",
+   "items": [
+    {
+     "t": "投资补贴",
+     "x": "国轩高科与 InoBat 合资的舒拉尼电池厂（约 12 亿欧元、20 GWh）获政府援助 2.14 亿欧元，其中补贴 1.5 亿欧元、税收减免 6,400 万欧元，计划 2027 年全面投产",
+     "u": "https://batteriesnews.com/slovak-government-signed-an-investment-agreement-with-gotion-inobat-batteries-gib-to-build-an-advanced-gigafactory-in-slovakia/"
+    },
+    {
+     "t": "产业布局",
+     "x": "大众、起亚、Stellantis、捷豹路虎等整车厂，沃尔沃新电动车工厂在建"
+    }
+   ]
+  },
+  "pt": {
+   "summary": "中创新航锡尼什电池厂获国家利益项目认定和约 3.5 亿欧元激励。",
+   "items": [
+    {
+     "t": "投资补贴",
+     "x": "中创新航（CALB）锡尼什电池厂投资约 20.7 亿欧元，2026-01-20 签署投资合同，获约 3.5 亿欧元激励，被认定为国家利益项目；一期由 Mota-Engil 承建",
+     "u": "https://www.ess-news.com/2026/01/28/portugal-signs-off-e350-million-incentives-for-calbs-e2-07-billion-sines-battery-plant/"
     }
    ]
   }
