@@ -2920,7 +2920,7 @@ window.CURATED_EN = {
     "Review consultation closes",
     "Government committed to completing the VETS review by early 2027 (date not fixed)"
    ],
-   "outlook": "The review may change post-2027 targets and flexibilities; watch credit prices and any further easing"
+   "outlook": "No outcome yet. December 2026 media reports say the government is considering cutting the 2030 zero-emission share from 80% to 53% (other reports say 60%) while keeping the 2035 end date; the government says no decision has been taken. The outcome will drive credit prices"
   },
   "act": {
    "ref": "SI 2023/1394 (VETS Order)",
@@ -2989,7 +2989,7 @@ window.CURATED_EN = {
    "From 2027, UK-built EVs using imported Asian cells or packs exported to the EU (and EU-built EVs exported to the UK) may lose tariff-free access and pay the 10% car tariff",
    "Final rules from 2027: no more than 45% non-originating content for vehicles (at least 55% local value), 70% local value for battery packs and 65% for cells and modules",
    "Cell and pack production in the UK or EU becomes much more valuable",
-   "Council documents of December 2026 (ST 16490/16494 2026) show the Commission proposing a Partnership Council decision allowing temporary accounting segregation for EV batteries and cells and supplier declarations, easing the final rules; the final rules still apply from 1 January 2027, and adoption is unconfirmed"
+   "The Partnership Council reportedly adopted Decision No 2/2026 on 21 Dec 2026: vehicles count as originating if the year's originating batteries at least equal those needed for exported vehicles (accounting segregation, reportedly until end-2029, covering cells, modules, packs and cathode active materials), and some origin statements stay valid longer; the final rules still apply from 1 Jan 2027, official text to be checked"
   ],
   "bi": {
    "levelNote": "Battery origin decides whether the vehicle trades tariff-free between the UK and EU",
@@ -3017,13 +3017,14 @@ window.CURATED_EN = {
   },
   "milestones": [
    "Partnership Council extends transitional rules to end-2026",
+   "Partnership Council adopts Decision No 2/2026: accounting segregation and other transitional flexibilities (reported)",
    "Transitional rules of origin expire",
    "Final Annex 3 rules apply to EVs and batteries",
    "No changes to EV and battery rules of origin before this date"
   ],
   "act": {
    "ref": "TCA Partnership Council Decision No 1/2023",
-   "statusNote": "Transitional rules expire 31 Dec 2026; final Annex 3 rules apply from 1 Jan 2027; no amendments before 2032 (except HS updates)",
+   "statusNote": "Transitional rules expire 31 Dec 2026; final Annex 3 rules apply from 1 Jan 2027; no amendments before 2032 (except HS updates); the Partnership Council reportedly adopted Decision No 2/2026 on 21 Dec 2026, allowing temporary accounting segregation for batteries and EVs (reportedly until end-2029; the Commission proposed end-2028) and extending some origin statements, while the final rules apply as planned",
    "basis": "UK–EU Trade and Cooperation Agreement, Article 68 and Annexes 3 and 5"
   }
  },
@@ -3069,10 +3070,12 @@ window.CURATED_EN = {
     "HMRC publishes commodity-code lists of goods in scope (aluminium, cement, fertiliser, hydrogen, iron and steel)",
     "CBAM (Emissions and Verification) Regulations 2026 and interest appointed-day order published",
     "Guidance for overseas installations monitoring emissions of CBAM goods exported to the UK",
+    "HMRC publishes default values: 570 commodity codes, one value for all origins in 2027–2028, with a 10% mark-up except fertiliser (notice still in draft)",
     "Confirmed: records from 1 Jan 2027, registration opens 1 Jan 2028",
-    "Draft legislation exempting EU, EEA and Swiss-origin goods from CBAM"
+    "Draft legislation exempting EU, EEA and Swiss-origin goods from CBAM",
+    "UK CBAM rates for Q1 2027 reportedly published: from £1.55 (fertiliser) to £10.43 (aluminium) per tCO2e"
    ],
-   "outlook": "Watch default values, verification requirements for actual emissions and the first return and payment dates"
+   "outlook": "Starts 1 Jan 2027; watch for the default-value notice taking effect, quarterly rates and the first return and payment; country-specific defaults from 2029"
   },
   "act": {
    "ref": "UK CBAM (HMRC)",
@@ -5155,6 +5158,61 @@ window.CURATED_EN = {
    "ref": "Forced-labour Section 301 duties (from 24 Jul 2026) and excess-capacity Section 301 investigations (proposed action, 3 Dec 2026)",
    "statusNote": "Proposed excess-capacity duty on China up to 20% (alternative up to 40%), stacking on existing China Section 301 duties; comments and hearing requests due 5 Jan 2027, hearings from 25 Jan 2027",
    "basis": "After the Supreme Court ruled on 20 Feb 2026 that IEEPA does not authorise tariffs, the US moved to Section 122 and Section 301"
+  }
+ },
+ "us-232-battery": {
+  "name": "US Section 232 national security investigation of imported batteries and storage",
+  "short": "US battery Section 232 probe",
+  "tags": [
+   "Section 232",
+   "Tariffs",
+   "Energy storage",
+   "Inverters"
+  ],
+  "summary": "The US Commerce Department is investigating under Section 232 of the Trade Expansion Act of 1962 whether imports of batteries and their derivatives threaten national security. It was initiated on 3 November 2026, announced on 11 December and published in the Federal Register for comment on 16 December. The scope covers the whole battery chain: materials such as cathodes, anodes and electrolytes, cells and finished batteries, energy storage systems, and grid equipment such as inverters, power conversion systems and battery management systems, for grid, EV and defence uses. The findings could lead to tariffs, quotas or other import restrictions; no new duty has been imposed yet. Section 232 measures usually apply regardless of origin, unlike the China-only Section 301 duties.",
+  "impact": [
+   "Any measures would stack on existing China Section 301 duties (25% on lithium-ion batteries since 2026) and the newly proposed Section 301 action",
+   "Section 232 measures usually cover all origins, so production in South-East Asia or Mexico for export to the US could also be affected",
+   "Inverters, power conversion systems and battery management systems are in scope, so whole storage systems are covered",
+   "Written comments close on 6 Jan 2027, the only formal window for companies and associations"
+  ],
+  "bi": {
+   "levelNote": "Covers cells, materials and storage systems; tariffs or quotas could apply to all origins",
+   "segments": [
+    "Cells",
+    "Cathode and anode materials",
+    "Storage systems"
+   ],
+   "compliance": [],
+   "access": [
+    "Tariffs or quotas would raise costs and cap volumes of batteries and storage exported to the US"
+   ],
+   "support": [],
+   "actions": [
+    "Decide by 6 Jan 2027 whether to comment via US customers, subsidiaries or associations",
+    "Model US export costs under tariff and quota scenarios",
+    "Assess US assembly or sourcing options"
+   ]
+  },
+  "milestones": [
+   "Commerce initiates the Section 232 investigation",
+   "Federal Register notice and request for comments",
+   "Deadline for written comments",
+   "Statutory latest date for Commerce's report to the President (270 days after initiation)"
+  ],
+  "tracking": {
+   "source": "Federal Register / Bureau of Industry and Security",
+   "items": [
+    "Commerce initiates a Section 232 investigation of imported batteries and their derivatives",
+    "Investigation announced",
+    "Federal Register notice requesting comments (due 6 Jan 2027)"
+   ],
+   "outlook": "Watch for Commerce's report and the President's decision; recent Section 232 cases often finished before the 270-day limit"
+  },
+  "act": {
+   "ref": "Section 232 national security investigation: imports of batteries and their derivatives (Federal Register 2026-25552, docket BIS-2026-0199)",
+   "statusNote": "Initiated 3 Nov 2026, announced 11 Dec, published for comment 16 Dec; written comments due 6 Jan 2027; Commerce must report to the President by 31 Jul 2027 at the latest and may recommend tariffs or quotas",
+   "basis": "Section 232 of the Trade Expansion Act of 1962 (national security)"
   }
  },
  "us-icts-cv": {
