@@ -4320,6 +4320,43 @@ window.IMPACTS_EN = {
    "level": "medium"
   }
  },
+ "us-232-battery": {
+  "chain": "Section 232 investigation → possible tariffs or quotas on batteries, materials and storage from all origins → stacking on Section 301 duties → higher costs for US exports and third-country routes",
+  "auto": {
+   "level": "medium",
+   "levelNote": "EV batteries and materials are in scope, affecting battery costs for US-bound vehicles",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess tariff risk in the battery supply chain of North American models"
+   ]
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "Storage systems, inverters, power conversion systems and battery management systems are all in scope",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Agree tariff-sharing clauses with US customers",
+    "Assess US assembly of storage systems"
+   ]
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "Cathode and anode materials and electrolytes are in scope",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check whether materials exported to the US are in scope"
+   ]
+  }
+ },
  "us-icts-cv": {
   "chain": "Connected-vehicle ban → Chinese carmakers and suppliers exit the US → North American de-risking extends to electronics and software",
   "auto": {

@@ -4567,6 +4567,43 @@ window.IMPACTS = {
    ]
   }
  },
+ "us-232-battery": {
+  "chain": "232 国家安全调查 → 可能对所有来源国的电池、材料和储能系统加征关税或配额 → 叠加 301 关税 → 对美出口和第三国转口成本上升",
+  "auto": {
+   "level": "medium",
+   "levelNote": "电动车电池和材料在调查范围内，影响对美供货的电池成本",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "评估北美车型电池供应链的关税风险"
+   ]
+  },
+  "storage": {
+   "level": "high",
+   "levelNote": "储能系统、逆变器、变流器和电池管理系统都在调查范围内",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "与美国客户约定关税变动分担条款",
+    "评估在美组装储能系统"
+   ]
+  },
+  "upstream": {
+   "level": "high",
+   "levelNote": "正负极材料和电解液都在调查范围内",
+   "segments": [],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "核对出口美国的材料是否在调查范围内"
+   ]
+  }
+ },
  "us-icts-cv": {
   "chain": "网联车软硬件禁令 → 中国车企和车联网供应商退出美国 → 北美供应链去中国化扩展到电子与软件",
   "auto": {

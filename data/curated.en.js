@@ -1990,7 +1990,7 @@ window.CURATED_EN = {
   "summary": "Requires CBAM certificates, priced in line with the EU carbon price, for imports of iron and steel, aluminium, cement, fertilisers, electricity and hydrogen. A reporting-only transitional period ran from October 2023; the definitive period with payment began on 1 January 2026.",
   "impact": [
    "Aluminium and steel for battery casings and structural parts, and imported electricity, are affected",
-   "The Commission is assessing extension to downstream products (possibly battery-related)"
+   "A provisional agreement extends CBAM to 417 steel and aluminium downstream products from 2028 (whether battery parts are included must be checked against the final list)"
   ],
   "bi": {
    "levelNote": "Batteries are not covered, but steel and aluminium costs rise for EU plants",
@@ -1998,7 +1998,7 @@ window.CURATED_EN = {
     "EU plants importing steel and aluminium (casings, structural parts, foil) must declare through an authorised declarant and buy CBAM certificates (definitive period from 2026)"
    ],
    "access": [
-    "Batteries are not CBAM goods today; the Commission is assessing extension to downstream products — watch whether batteries or battery parts are included (to verify)"
+    "Batteries are not CBAM goods today; the provisional downstream agreement covers 417 steel and aluminium products from 2028 — check the final list for batteries or battery parts"
    ],
    "support": [],
    "actions": [
@@ -2060,7 +2060,7 @@ window.CURATED_EN = {
    "Steel & aluminium products",
    "Anti-circumvention"
   ],
-  "summary": "Proposed on 17 December 2025 (COM(2025) 989): from 1 January 2028 CBAM would cover about 180 steel- and aluminium-intensive downstream products, with anti-circumvention measures and a new method for embedded emissions in imported electricity. The Council agreed its general approach on 12 June 2026; Parliament's position was expected at the September 2026 plenary, followed by trilogues.",
+  "summary": "Proposed on 17 December 2025 (COM(2025) 989) to extend CBAM to steel- and aluminium-intensive downstream products, with anti-circumvention measures and a new method for embedded emissions in imported electricity. The Council agreed its general approach on 12 June 2026 and Parliament its first-reading position on 15 September 2026. A provisional agreement on 1 December 2026 covers 417 steel and aluminium downstream products from 1 January 2028 (about 180 proposed, 457 in Parliament's position); Parliament's lead committee approved the text on 10 December, and formal adoption by the plenary and the Council is pending.",
   "impact": [
    "Check whether battery casings, structural parts and module frames are on the downstream product list"
   ],
@@ -2881,6 +2881,7 @@ window.CURATED_EN = {
   ],
   "summary": "The UK ZEV mandate requires each manufacturer to make a set share of its new UK car and van registrations zero-emission each year: cars 22% in 2024 rising to 80% in 2030 and 100% in 2035; vans 10% in 2024, 70% in 2030 and 100% in 2035. Manufacturers can comply through CO2 conversion, borrowing (repaid by 2030 at 3.5% compound interest), banking (up to three years), car–van transfers and trading; shortfalls cost £12,000 per car and £15,000 per van. In April 2025 the government confirmed that new pure-ICE cars end in 2030, with hybrids and plug-in hybrids allowed until 2035.",
   "impact": [
+   "No review outcome yet: December 2026 media reports say the government is considering cutting the 2030 zero-emission share from 80% to 53% (others say 60%) while keeping the 2035 end date; the government says no decision has been taken",
    "Unlike the EU's fleet-average CO2 targets, the UK sets a zero-emission sales share and lets manufacturers trade credits",
    "Manufacturers with high BEV sales (including most Chinese brands) generate surplus credits they can sell to legacy carmakers",
    "The 2026 review may change annual targets and flexibilities; the outcome is expected by early 2027 and will drive credit prices",
@@ -2920,11 +2921,11 @@ window.CURATED_EN = {
     "Review consultation closes",
     "Government committed to completing the VETS review by early 2027 (date not fixed)"
    ],
-   "outlook": "The review may change post-2027 targets and flexibilities; watch credit prices and any further easing"
+   "outlook": "No outcome yet. December 2026 media reports say the government is considering cutting the 2030 zero-emission share from 80% to 53% (other reports say 60%) while keeping the 2035 end date; the government says no decision has been taken. The outcome will drive credit prices"
   },
   "act": {
    "ref": "SI 2023/1394 (VETS Order)",
-   "statusNote": "In force since 1 Jan 2024; flexibilities widened in early 2026; review consultation 14 Aug–23 Oct 2026, review to finish by early 2027",
+   "statusNote": "In force since 1 Jan 2024; flexibilities widened in early 2026; review consultation 14 Aug–23 Oct 2026, review to finish by early 2027; no outcome yet, December 2026 media reports say the government is considering cutting the 2030 target from 80% to 53% (others say 60%); the government says no decision has been taken",
    "basis": "Vehicle Emissions Trading Schemes Order, made jointly by the UK, Scottish and Welsh governments and Northern Ireland"
   }
  },
@@ -2989,7 +2990,7 @@ window.CURATED_EN = {
    "From 2027, UK-built EVs using imported Asian cells or packs exported to the EU (and EU-built EVs exported to the UK) may lose tariff-free access and pay the 10% car tariff",
    "Final rules from 2027: no more than 45% non-originating content for vehicles (at least 55% local value), 70% local value for battery packs and 65% for cells and modules",
    "Cell and pack production in the UK or EU becomes much more valuable",
-   "Council documents of December 2026 (ST 16490/16494 2026) show the Commission proposing a Partnership Council decision allowing temporary accounting segregation for EV batteries and cells and supplier declarations, easing the final rules; the final rules still apply from 1 January 2027, and adoption is unconfirmed"
+   "The Partnership Council reportedly adopted Decision No 2/2026 on 21 Dec 2026: vehicles count as originating if the year's originating batteries at least equal those needed for exported vehicles (accounting segregation, reportedly until end-2029, covering cells, modules, packs and cathode active materials), and some origin statements stay valid longer; the final rules still apply from 1 Jan 2027, official text to be checked"
   ],
   "bi": {
    "levelNote": "Battery origin decides whether the vehicle trades tariff-free between the UK and EU",
@@ -3017,13 +3018,14 @@ window.CURATED_EN = {
   },
   "milestones": [
    "Partnership Council extends transitional rules to end-2026",
+   "Partnership Council adopts Decision No 2/2026: accounting segregation and other transitional flexibilities (reported)",
    "Transitional rules of origin expire",
    "Final Annex 3 rules apply to EVs and batteries",
    "No changes to EV and battery rules of origin before this date"
   ],
   "act": {
    "ref": "TCA Partnership Council Decision No 1/2023",
-   "statusNote": "Transitional rules expire 31 Dec 2026; final Annex 3 rules apply from 1 Jan 2027; no amendments before 2032 (except HS updates)",
+   "statusNote": "Transitional rules expire 31 Dec 2026; final Annex 3 rules apply from 1 Jan 2027; no amendments before 2032 (except HS updates); the Partnership Council reportedly adopted Decision No 2/2026 on 21 Dec 2026, allowing temporary accounting segregation for batteries and EVs (reportedly until end-2029; the Commission proposed end-2028) and extending some origin statements, while the final rules apply as planned",
    "basis": "UK–EU Trade and Cooperation Agreement, Article 68 and Annexes 3 and 5"
   }
  },
@@ -3038,6 +3040,7 @@ window.CURATED_EN = {
   ],
   "summary": "From 1 January 2027 the UK taxes the embodied emissions of specific imported goods in five sectors: aluminium, cement, fertiliser, hydrogen, and iron and steel (glass and ceramics are not included). Importers must keep records from 2027, and registration opens on 1 January 2028. HMRC has published guidance for overseas installations on monitoring emissions, on obtaining emissions intensity, and a commodity-code list of goods in scope. Once the UK–EU ETS link is fully operational, both sides will exempt each other from their CBAMs; the UK has published draft legislation exempting EU, EEA and Swiss-origin goods.",
   "impact": [
+   "HMRC has published default values (570 commodity codes, one value for all origins in 2027–2028, 10% mark-up except fertiliser); Q1 2027 rates are reportedly £1.55–10.43 per tCO2e (to be verified with HMRC)",
    "Chinese aluminium (including foil) and steel products exported to the UK need embodied-emissions data, or default values apply",
    "UK CBAM starts close to the EU CBAM's definitive phase (2026), but rules, default values and reporting systems are separate",
    "EU goods will be exempt, widening the cost gap between Chinese and EU products"
@@ -3060,6 +3063,7 @@ window.CURATED_EN = {
    ]
   },
   "milestones": [
+   "HMRC publishes default values: 570 commodity codes, one value for all origins in 2027–2028 (notice still in draft)",
    "UK CBAM starts; importers keep records",
    "CBAM registration opens"
   ],
@@ -3069,14 +3073,16 @@ window.CURATED_EN = {
     "HMRC publishes commodity-code lists of goods in scope (aluminium, cement, fertiliser, hydrogen, iron and steel)",
     "CBAM (Emissions and Verification) Regulations 2026 and interest appointed-day order published",
     "Guidance for overseas installations monitoring emissions of CBAM goods exported to the UK",
+    "HMRC publishes default values: 570 commodity codes, one value for all origins in 2027–2028, with a 10% mark-up except fertiliser (notice still in draft)",
     "Confirmed: records from 1 Jan 2027, registration opens 1 Jan 2028",
-    "Draft legislation exempting EU, EEA and Swiss-origin goods from CBAM"
+    "Draft legislation exempting EU, EEA and Swiss-origin goods from CBAM",
+    "UK CBAM rates for Q1 2027 reportedly published: from £1.55 (fertiliser) to £10.43 (aluminium) per tCO2e"
    ],
-   "outlook": "Watch default values, verification requirements for actual emissions and the first return and payment dates"
+   "outlook": "Starts 1 Jan 2027; watch for the default-value notice taking effect, quarterly rates and the first return and payment; country-specific defaults from 2029"
   },
   "act": {
    "ref": "UK CBAM (HMRC)",
-   "statusNote": "Applies from 1 Jan 2027 with record-keeping; registration opens 1 Jan 2028; CBAM (Emissions and Verification) Regulations 2026 published Sep 2026; draft exemption for EU, EEA and Swiss goods published 23 Nov 2026",
+   "statusNote": "Applies from 1 Jan 2027 with record-keeping; registration opens 1 Jan 2028; CBAM (Emissions and Verification) Regulations 2026 published Sep 2026; draft exemption for EU, EEA and Swiss goods published 23 Nov 2026; on 16 Oct 2026 HMRC published default values (570 commodity codes, one value for all origins in 2027–2028, 10% mark-up except fertiliser, notice still in draft); Q1 2027 rates of £1.55–10.43 per tCO2e were reportedly published on 18 Dec (to be verified with HMRC)",
    "basis": "Tax legislation administered by HMRC"
   }
  },
@@ -5155,6 +5161,61 @@ window.CURATED_EN = {
    "ref": "Forced-labour Section 301 duties (from 24 Jul 2026) and excess-capacity Section 301 investigations (proposed action, 3 Dec 2026)",
    "statusNote": "Proposed excess-capacity duty on China up to 20% (alternative up to 40%), stacking on existing China Section 301 duties; comments and hearing requests due 5 Jan 2027, hearings from 25 Jan 2027",
    "basis": "After the Supreme Court ruled on 20 Feb 2026 that IEEPA does not authorise tariffs, the US moved to Section 122 and Section 301"
+  }
+ },
+ "us-232-battery": {
+  "name": "US Section 232 national security investigation of imported batteries and storage",
+  "short": "US battery Section 232 probe",
+  "tags": [
+   "Section 232",
+   "Tariffs",
+   "Energy storage",
+   "Inverters"
+  ],
+  "summary": "The US Commerce Department is investigating under Section 232 of the Trade Expansion Act of 1962 whether imports of batteries and their derivatives threaten national security. It was initiated on 3 November 2026, announced on 11 December and published in the Federal Register for comment on 16 December. The scope covers the whole battery chain: materials such as cathodes, anodes and electrolytes, cells and finished batteries, energy storage systems, and grid equipment such as inverters, power conversion systems and battery management systems, for grid, EV and defence uses. The findings could lead to tariffs, quotas or other import restrictions; no new duty has been imposed yet. Section 232 measures usually apply regardless of origin, unlike the China-only Section 301 duties.",
+  "impact": [
+   "Any measures would stack on existing China Section 301 duties (25% on lithium-ion batteries since 2026) and the newly proposed Section 301 action",
+   "Section 232 measures usually cover all origins, so production in South-East Asia or Mexico for export to the US could also be affected",
+   "Inverters, power conversion systems and battery management systems are in scope, so whole storage systems are covered",
+   "Written comments close on 6 Jan 2027, the only formal window for companies and associations"
+  ],
+  "bi": {
+   "levelNote": "Covers cells, materials and storage systems; tariffs or quotas could apply to all origins",
+   "segments": [
+    "Cells",
+    "Cathode and anode materials",
+    "Storage systems"
+   ],
+   "compliance": [],
+   "access": [
+    "Tariffs or quotas would raise costs and cap volumes of batteries and storage exported to the US"
+   ],
+   "support": [],
+   "actions": [
+    "Decide by 6 Jan 2027 whether to comment via US customers, subsidiaries or associations",
+    "Model US export costs under tariff and quota scenarios",
+    "Assess US assembly or sourcing options"
+   ]
+  },
+  "milestones": [
+   "Commerce initiates the Section 232 investigation",
+   "Federal Register notice and request for comments",
+   "Deadline for written comments",
+   "Statutory latest date for Commerce's report to the President (270 days after initiation)"
+  ],
+  "tracking": {
+   "source": "Federal Register / Bureau of Industry and Security",
+   "items": [
+    "Commerce initiates a Section 232 investigation of imported batteries and their derivatives",
+    "Investigation announced",
+    "Federal Register notice requesting comments (due 6 Jan 2027)"
+   ],
+   "outlook": "Watch for Commerce's report and the President's decision; recent Section 232 cases often finished before the 270-day limit"
+  },
+  "act": {
+   "ref": "Section 232 national security investigation: imports of batteries and their derivatives (Federal Register 2026-25552, docket BIS-2026-0199)",
+   "statusNote": "Initiated 3 Nov 2026, announced 11 Dec, published for comment 16 Dec; written comments due 6 Jan 2027; Commerce must report to the President by 31 Jul 2027 at the latest and may recommend tariffs or quotas",
+   "basis": "Section 232 of the Trade Expansion Act of 1962 (national security)"
   }
  },
  "us-icts-cv": {
