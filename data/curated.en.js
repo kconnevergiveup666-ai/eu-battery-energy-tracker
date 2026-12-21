@@ -1990,7 +1990,7 @@ window.CURATED_EN = {
   "summary": "Requires CBAM certificates, priced in line with the EU carbon price, for imports of iron and steel, aluminium, cement, fertilisers, electricity and hydrogen. A reporting-only transitional period ran from October 2023; the definitive period with payment began on 1 January 2026.",
   "impact": [
    "Aluminium and steel for battery casings and structural parts, and imported electricity, are affected",
-   "The Commission is assessing extension to downstream products (possibly battery-related)"
+   "A provisional agreement extends CBAM to 417 steel and aluminium downstream products from 2028 (whether battery parts are included must be checked against the final list)"
   ],
   "bi": {
    "levelNote": "Batteries are not covered, but steel and aluminium costs rise for EU plants",
@@ -1998,7 +1998,7 @@ window.CURATED_EN = {
     "EU plants importing steel and aluminium (casings, structural parts, foil) must declare through an authorised declarant and buy CBAM certificates (definitive period from 2026)"
    ],
    "access": [
-    "Batteries are not CBAM goods today; the Commission is assessing extension to downstream products — watch whether batteries or battery parts are included (to verify)"
+    "Batteries are not CBAM goods today; the provisional downstream agreement covers 417 steel and aluminium products from 2028 — check the final list for batteries or battery parts"
    ],
    "support": [],
    "actions": [
@@ -2060,7 +2060,7 @@ window.CURATED_EN = {
    "Steel & aluminium products",
    "Anti-circumvention"
   ],
-  "summary": "Proposed on 17 December 2025 (COM(2025) 989): from 1 January 2028 CBAM would cover about 180 steel- and aluminium-intensive downstream products, with anti-circumvention measures and a new method for embedded emissions in imported electricity. The Council agreed its general approach on 12 June 2026; Parliament's position was expected at the September 2026 plenary, followed by trilogues.",
+  "summary": "Proposed on 17 December 2025 (COM(2025) 989) to extend CBAM to steel- and aluminium-intensive downstream products, with anti-circumvention measures and a new method for embedded emissions in imported electricity. The Council agreed its general approach on 12 June 2026 and Parliament its first-reading position on 15 September 2026. A provisional agreement on 1 December 2026 covers 417 steel and aluminium downstream products from 1 January 2028 (about 180 proposed, 457 in Parliament's position); Parliament's lead committee approved the text on 10 December, and formal adoption by the plenary and the Council is pending.",
   "impact": [
    "Check whether battery casings, structural parts and module frames are on the downstream product list"
   ],
