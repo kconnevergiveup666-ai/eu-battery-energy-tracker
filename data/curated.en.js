@@ -2924,7 +2924,7 @@ window.CURATED_EN = {
   },
   "act": {
    "ref": "SI 2023/1394 (VETS Order)",
-   "statusNote": "In force since 1 Jan 2024; flexibilities widened in early 2026; review consultation 14 Aug–23 Oct 2026, review to finish by early 2027",
+   "statusNote": "In force since 1 Jan 2024; flexibilities widened in early 2026; review consultation 14 Aug–23 Oct 2026, review to finish by early 2027; no outcome yet, December 2026 media reports say the government is considering cutting the 2030 target from 80% to 53% (others say 60%); the government says no decision has been taken",
    "basis": "Vehicle Emissions Trading Schemes Order, made jointly by the UK, Scottish and Welsh governments and Northern Ireland"
   }
  },
@@ -3079,7 +3079,7 @@ window.CURATED_EN = {
   },
   "act": {
    "ref": "UK CBAM (HMRC)",
-   "statusNote": "Applies from 1 Jan 2027 with record-keeping; registration opens 1 Jan 2028; CBAM (Emissions and Verification) Regulations 2026 published Sep 2026; draft exemption for EU, EEA and Swiss goods published 23 Nov 2026",
+   "statusNote": "Applies from 1 Jan 2027 with record-keeping; registration opens 1 Jan 2028; CBAM (Emissions and Verification) Regulations 2026 published Sep 2026; draft exemption for EU, EEA and Swiss goods published 23 Nov 2026; on 16 Oct 2026 HMRC published default values (570 commodity codes, one value for all origins in 2027–2028, 10% mark-up except fertiliser, notice still in draft); Q1 2027 rates of £1.55–10.43 per tCO2e were reportedly published on 18 Dec (to be verified with HMRC)",
    "basis": "Tax legislation administered by HMRC"
   }
  },
