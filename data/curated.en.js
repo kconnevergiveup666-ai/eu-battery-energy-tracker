@@ -2881,6 +2881,7 @@ window.CURATED_EN = {
   ],
   "summary": "The UK ZEV mandate requires each manufacturer to make a set share of its new UK car and van registrations zero-emission each year: cars 22% in 2024 rising to 80% in 2030 and 100% in 2035; vans 10% in 2024, 70% in 2030 and 100% in 2035. Manufacturers can comply through CO2 conversion, borrowing (repaid by 2030 at 3.5% compound interest), banking (up to three years), car–van transfers and trading; shortfalls cost £12,000 per car and £15,000 per van. In April 2025 the government confirmed that new pure-ICE cars end in 2030, with hybrids and plug-in hybrids allowed until 2035.",
   "impact": [
+   "No review outcome yet: December 2026 media reports say the government is considering cutting the 2030 zero-emission share from 80% to 53% (others say 60%) while keeping the 2035 end date; the government says no decision has been taken",
    "Unlike the EU's fleet-average CO2 targets, the UK sets a zero-emission sales share and lets manufacturers trade credits",
    "Manufacturers with high BEV sales (including most Chinese brands) generate surplus credits they can sell to legacy carmakers",
    "The 2026 review may change annual targets and flexibilities; the outcome is expected by early 2027 and will drive credit prices",
@@ -3039,6 +3040,7 @@ window.CURATED_EN = {
   ],
   "summary": "From 1 January 2027 the UK taxes the embodied emissions of specific imported goods in five sectors: aluminium, cement, fertiliser, hydrogen, and iron and steel (glass and ceramics are not included). Importers must keep records from 2027, and registration opens on 1 January 2028. HMRC has published guidance for overseas installations on monitoring emissions, on obtaining emissions intensity, and a commodity-code list of goods in scope. Once the UK–EU ETS link is fully operational, both sides will exempt each other from their CBAMs; the UK has published draft legislation exempting EU, EEA and Swiss-origin goods.",
   "impact": [
+   "HMRC has published default values (570 commodity codes, one value for all origins in 2027–2028, 10% mark-up except fertiliser); Q1 2027 rates are reportedly £1.55–10.43 per tCO2e (to be verified with HMRC)",
    "Chinese aluminium (including foil) and steel products exported to the UK need embodied-emissions data, or default values apply",
    "UK CBAM starts close to the EU CBAM's definitive phase (2026), but rules, default values and reporting systems are separate",
    "EU goods will be exempt, widening the cost gap between Chinese and EU products"
@@ -3061,6 +3063,7 @@ window.CURATED_EN = {
    ]
   },
   "milestones": [
+   "HMRC publishes default values: 570 commodity codes, one value for all origins in 2027–2028 (notice still in draft)",
    "UK CBAM starts; importers keep records",
    "CBAM registration opens"
   ],
