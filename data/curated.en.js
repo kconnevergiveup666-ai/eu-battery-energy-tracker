@@ -6408,5 +6408,265 @@ window.CURATED_EN = {
    "statusNote": "From 1 May 2027 new licence applications need rated-capacity verification",
    "basis": "BIS Compulsory Registration Scheme (CRS)"
   }
+ },
+ "us-adcvd-sea4": {
+  "name": "US antidumping and countervailing duties on solar cells and modules from four South-East Asian countries",
+  "short": "US solar AD/CVD on SE Asia four",
+  "tags": [
+   "AD/CVD",
+   "Solar modules",
+   "South-East Asia"
+  ],
+  "summary": "The US imposes antidumping and countervailing duties on crystalline silicon PV cells, including those assembled into modules, from Cambodia, Malaysia, Thailand and Vietnam. Commerce issued final determinations in April 2025 and orders took effect in June; combined rates for some Cambodian producers exceed 3,500%. The four countries had been the main production base for Chinese solar companies exporting to the US.",
+  "impact": [
+   "Chinese-owned cell and module capacity in the four countries is largely shut out of the US; most companies have cut output or relocated",
+   "Rates are set per producer-exporter pair and vary widely within a country",
+   "After capacity moved to Indonesia, Laos, the Middle East and elsewhere, the US opened new AD/CVD cases on India, Indonesia and Laos"
+  ],
+  "milestones": [
+   "Commerce final determinations published in the Federal Register",
+   "ITC final injury determinations",
+   "Antidumping and countervailing duty orders published"
+  ],
+  "tracking": {
+   "source": "Federal Register / International Trade Administration",
+   "items": [
+    "Commerce publishes final rates",
+    "ITC final injury determinations",
+    "Orders published, with some rates amended for ministerial errors"
+   ],
+   "outlook": "Annual administrative reviews can be requested after each anniversary, which may change rates; watch for anti-circumvention inquiries"
+  },
+  "act": {
+   "ref": "US antidumping and countervailing duty orders on crystalline silicon PV cells (including modules) from Cambodia, Malaysia, Thailand and Vietnam",
+   "statusNote": "Commerce final determinations in April 2025, ITC final injury determinations on 9 June 2025, orders published in the Federal Register on 24 June 2025",
+   "basis": "Tariff Act of 1930, sections 701 and 731 (countervailing and antidumping duties)"
+  }
+ },
+ "us-adcvd-iil": {
+  "name": "US antidumping and countervailing duties on solar cells and modules from India, Indonesia and Laos",
+  "short": "US solar AD/CVD on India, Indonesia, Laos",
+  "tags": [
+   "AD/CVD",
+   "Solar modules",
+   "Indonesia"
+  ],
+  "summary": "After the orders on the four South-East Asian countries, the US opened new AD/CVD cases on solar cells and modules from India, Indonesia and Laos. Commerce's September 2026 finals set an Indian dumping margin of 123.04% and subsidy rate of 126.09% (a reported combined maximum of about 249%), Indonesian dumping of 94.36% and subsidies of 73.20%–173.70%, and Laotian dumping of about 65%. The ITC found injury on 14 October and orders were issued on 9 November.",
+  "impact": [
+   "New Chinese-owned cell and module capacity in Indonesia and Laos is shut out of the US",
+   "Indian module exports to the US are also restricted, pushing Indian makers back to their home market",
+   "US solar imports shift further to uninvestigated origins such as the Middle East and Africa, and to US domestic capacity"
+  ],
+  "milestones": [
+   "Commerce final determinations published in the Federal Register",
+   "ITC votes affirmatively on injury",
+   "Antidumping and countervailing duty orders published"
+  ],
+  "tracking": {
+   "source": "Federal Register",
+   "items": [
+    "Commerce final determinations published",
+    "ITC affirmative injury vote",
+    "Orders published"
+   ],
+   "outlook": "Watch annual reviews and any new cases against other countries"
+  },
+  "act": {
+   "ref": "US antidumping and countervailing duty orders on crystalline silicon PV cells (including modules) from India, Indonesia and Laos",
+   "statusNote": "Commerce final determinations in September 2026, ITC affirmative injury vote on 14 October 2026, orders published on 9 November 2026",
+   "basis": "Tariff Act of 1930, sections 701 and 731"
+  }
+ },
+ "us-232-poly": {
+  "name": "US Section 232 action on polysilicon and derivatives: minimum import prices plus a 15% tariff",
+  "short": "US polysilicon Section 232",
+  "tags": [
+   "Section 232",
+   "Polysilicon",
+   "Minimum import price"
+  ],
+  "summary": "Proclamation 11052 of 6 August 2026 sets minimum import prices and a 15% tariff on polysilicon and its derivatives from 4 December 2026: USD 21/kg for polysilicon, USD 100/kg for ingots and wafers, USD 0.22/W for cells and USD 0.38/W for modules; ingots, wafers, cells and modules also pay a 15% tariff (15% combined with the normal duty for the EU, Japan, Korea and others; 10% for the UK). It replaces the Section 201 safeguard that expired in February 2026.",
+  "impact": [
+   "Applies to all origins, so products from South-East Asia, the Middle East and India also face the price floors",
+   "Importers must show the first arm's-length US sale was at or above the minimum import price",
+   "Companies investing in US polysilicon, ingot, wafer and cell capacity can apply for waivers"
+  ],
+  "milestones": [
+   "Section 201 solar safeguard expires",
+   "President signs Proclamation 11052",
+   "Minimum import prices and 15% tariff take effect"
+  ],
+  "tracking": {
+   "source": "Presidential proclamation / US Customs",
+   "items": [
+    "Proclamation 11052 signed",
+    "CBP issues filing guidance CSMS #70580692",
+    "Measures take effect"
+   ],
+   "outlook": "Watch the waiver programme rules and how the measure stacks with Section 301 and AD/CVD duties"
+  },
+  "act": {
+   "ref": "Proclamation 11052: Adjusting Imports of Polysilicon and Its Derivatives (Section 232)",
+   "statusNote": "Signed 6 August 2026, in effect from 4 December 2026; replaces the Section 201 safeguard that expired in February 2026",
+   "basis": "Trade Expansion Act of 1962, Section 232 (national security)"
+  }
+ },
+ "eu-inverter-security": {
+  "name": "EU measures against high-risk solar inverters",
+  "short": "EU inverter security measures",
+  "tags": [
+   "Inverters",
+   "Cybersecurity",
+   "High-risk suppliers"
+  ],
+  "summary": "The EU is restricting solar inverters from high-risk suppliers along several tracks: the Commission's April 2026 interim guidance bars EU funding, including EIB and EBRD finance, for projects using inverters from high-risk countries; the Cybersecurity Act revision (COM(2026) 11) would let the Commission designate high-risk suppliers; and in October 2026 an expert group recommended making inverters Class II important products under the Cyber Resilience Act. Lithuania legislated in 2024 to block remote access from high-risk countries to solar, wind and storage installations above 100 kW.",
+  "impact": [
+   "Projects using Chinese inverters will struggle to get EU funds and development-bank finance",
+   "The Cybersecurity Act revision and national measures could extend restrictions to projects without public money",
+   "Storage power conversion systems are affected too"
+  ],
+  "milestones": [
+   "Lithuanian parliament adopts law blocking remote access to energy installations from high-risk countries",
+   "Commission proposes the Cybersecurity Act revision COM(2026) 11",
+   "Commission interim guidance restricts EU funding for projects with high-risk inverters (press reports)",
+   "Reported deadline for pipeline projects to be submitted for decision under the previous framework",
+   "Reported end of the transition for projects outside the EU or not grid-connected"
+  ],
+  "tracking": {
+   "source": "Commission spokesperson / industry associations / press reports",
+   "items": [
+    "EU economic security doctrine flags PV inverters as a high-risk dependency",
+    "Commission interim guidance issued",
+    "Smart Energy Expert Group recommends curbs on high-risk suppliers"
+   ],
+   "outlook": "Watch the Commission's solar cybersecurity risk assessment, the Cybersecurity Act negotiations and further national measures"
+  },
+  "act": {
+   "ref": "Commission interim guidance restricting EU funding for projects using inverters from high-risk suppliers (April 2026)",
+   "statusNote": "Adopted April 2026 and reportedly extended to storage power conversion systems; the full text has not been published, so details come from Commission statements and press reports",
+   "basis": "EU economic security strategy; conditions for EU funding"
+  }
+ },
+ "eu-pv-ecodesign": {
+  "name": "EU ecodesign and energy labelling for PV modules and inverters (in preparation)",
+  "short": "EU PV ecodesign and energy label",
+  "tags": [
+   "Ecodesign",
+   "Energy label",
+   "Carbon footprint"
+  ],
+  "summary": "The Commission has been studying ecodesign and energy-labelling requirements for PV modules and inverters since 2019; 2022 working drafts covered efficiency, degradation, durability, repairability and information requirements (they were not adopted by the Commission). The Commission planned to adopt the energy-labelling delegated act in Q2 2026, but it had not been adopted by December 2026. Under transitional arrangements, the general ESPR framework does not apply to PV products until the end of 2026.",
+  "impact": [
+   "Once adopted, modules and inverters sold in the EU must meet minimum performance requirements and carry an energy label",
+   "Carbon-footprint requirements, if introduced, could disadvantage polysilicon and modules made with high-carbon power",
+   "European PV manufacturers back mandatory rules, while some companies oppose an energy label for modules"
+  ],
+  "milestones": [
+   "Planned adoption of the energy-labelling act (Q2; not met)",
+   "Transitional exclusion of PV products from the general ESPR framework ends"
+  ],
+  "tracking": {
+   "source": "Commission Have Your Say",
+   "items": [
+    "Energy-labelling act planned for Q2 adoption; not met"
+   ],
+   "outlook": "Watch for the formal draft, WTO notification and whether the file moves under ESPR"
+  },
+  "act": {
+   "ref": "Ecodesign regulation and energy-labelling delegated regulation for PV modules and inverters (in preparation)",
+   "statusNote": "The Commission's Have Your Say page planned adoption of the energy-labelling act in Q2 2026; it had not been adopted by December 2026",
+   "basis": "Ecodesign Directive 2009/125/EC and Energy Labelling Framework Regulation (EU) 2017/1369"
+  }
+ },
+ "id-tkdn-solar": {
+  "name": "Indonesia's local content (TKDN) requirements for solar plants and modules",
+  "short": "Indonesia solar TKDN",
+  "tags": [
+   "Local content",
+   "Solar modules"
+  ],
+  "summary": "Indonesia requires electricity infrastructure projects, including solar plants, to use domestic goods that meet TKDN local-content thresholds. MEMR Regulation 11 of 2024 moved enforcement from the Ministry of Industry to the Energy Ministry, while the Ministry of Industry still certifies TKDN values for individual products. According to the IEA policy database, the minimum module TKDN has been 60% since January 2025; the Energy Ministry proposed cutting it to 40%, but no adoption has been confirmed. The temporary relaxation for solar plants (imported modules until 30 June 2025) has lapsed.",
+  "impact": [
+   "Government and PLN projects must use TKDN-compliant modules, effectively excluding imports",
+   "Domestic modules reportedly reach 33%–59% TKDN, making the 60% threshold hard to meet",
+   "Chinese-owned module plants in Indonesia can use TKDN to access the local market, but US exports face AD/CVD duties"
+  ],
+  "milestones": [
+   "Minimum 60% module TKDN applies (per IEA)",
+   "Temporary relaxation for imported modules in solar plants expires"
+  ],
+  "tracking": {
+   "source": "Indonesian Energy Ministry / IEA policy database",
+   "items": [
+    "Temporary relaxation expires"
+   ],
+   "outlook": "Watch whether the module TKDN threshold is cut and the procurement rules for the 100 GW solar plan"
+  },
+  "act": {
+   "ref": "MEMR Regulation 11 of 2024 (domestic goods in electricity infrastructure) and MOI Regulation 34 of 2024 (TKDN calculation for PV modules)",
+   "statusNote": "The transitional relaxation has lapsed; no official text confirms whether the module threshold was lowered",
+   "basis": "Indonesia's local content (TKDN) regime"
+  }
+ },
+ "vn-rooftop-solar": {
+  "name": "Vietnam's self-consumption rooftop solar rules",
+  "short": "Vietnam rooftop solar rules",
+  "tags": [
+   "Rooftop solar",
+   "Self-consumption"
+  ],
+  "summary": "Vietnam's Decree 58/2025 sets the self-consumption rooftop solar regime, with or without grid connection. Decree 243/2026 of 26 June 2026 amended both Decree 57/2025 (DPPA) and Decree 58/2025, raising the surplus that can be sold to the grid from 20% to 50% of output, allowing more than 50% until end-2030 where the grid permits, and widening the eligible buyers.",
+  "impact": [
+   "Rooftop solar demand at industrial parks and exporters rises, driving module and inverter sales",
+   "The higher surplus cap improves project economics",
+   "Vietnam still has large solar capacity after the US AD/CVD orders, intensifying local competition"
+  ],
+  "milestones": [
+   "Decree 58/2025 issued (March 2025)",
+   "Decree 243/2026 issued and in force; surplus-sale cap raised to 50%"
+  ],
+  "tracking": {
+   "source": "Law-firm briefings (Baker McKenzie, VTN Partners and others)",
+   "items": [
+    "Decree 243/2026 issued"
+   ],
+   "outlook": "Watch EVN's implementing rules for buying surplus power"
+  },
+  "act": {
+   "ref": "Decree 58/2025/ND-CP (self-consumption rooftop solar), as amended by Decree 243/2026/ND-CP",
+   "statusNote": "Decree 58/2025 took effect in March 2025, replacing Decree 135/2024; Decree 243/2026 was issued on 26 June 2026 with immediate effect and raised the surplus-sale cap from 20% to 50%",
+   "basis": "Electricity Law 2024"
+  }
+ },
+ "my-lss6": {
+  "name": "Malaysia's sixth Large Scale Solar tender (LSS6)",
+  "short": "Malaysia LSS6 tender",
+  "tags": [
+   "Tender",
+   "Solar plus storage",
+   "Local modules"
+  ],
+  "summary": "Malaysia's Energy Commission launched the sixth Large Scale Solar tender in July 2026 for 2,650 MW, paired with 1,250 MW of battery storage (sources give 5,000 or 6,000 MWh). Evaluation reportedly favours bids using locally made modules, and bidders must be Malaysian-incorporated companies or consortium members with at least 51% local equity.",
+  "impact": [
+   "Local-module preference and local-equity rules favour module makers with Malaysian plants and local partners",
+   "Storage is mandatory in the main packages for the first time, driving storage demand",
+   "With Malaysian solar capacity hit by US AD/CVD duties, the home market matters more"
+  ],
+  "milestones": [
+   "Tender documents go on sale",
+   "Tender document sales close"
+  ],
+  "tracking": {
+   "source": "Energy Commission of Malaysia / trade press",
+   "items": [
+    "LSS6 tender launched"
+   ],
+   "outlook": "Shortlist and awards expected in Q1 2027"
+  },
+  "act": {
+   "ref": "Malaysia's sixth Large Scale Solar tender (LSS6)",
+   "statusNote": "Launched July 2026, with tender documents sold 27 July–28 August; no award published by mid-December 2026, expected Q1 2027",
+   "basis": "Energy Commission of Malaysia tender"
+  }
  }
 };

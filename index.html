@@ -818,6 +818,8 @@ window.EN_UI = {
 "指令转化滞后时，本国规则尚未确定，但欧盟层面的要求仍然有效": "When transposition is late, national rules are not yet settled, but EU-level requirements still apply",
 "国未完成": "countries not done"
 };
+/* Solar-only entries feed the overseas policy site's solar view; this tracker stays battery-focused */
+if(window.CURATED) window.CURATED = window.CURATED.filter(function(c){ return !c.solarOnly; });
 (function(){
   /* search text in both languages, so Chinese and English queries work in either mode */
   var E0 = window.CURATED_EN || {}, S0 = window.STAKEHOLDERS, SE0 = window.STAKEHOLDERS_EN || {};

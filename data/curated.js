@@ -9409,6 +9409,532 @@ window.CURATED = [
     ],
     "outlook": "2027-05-01 起新申请证书须附额定容量核查（过渡期至 4 月 30 日）；现有证书到期前有效"
    }
+  },
+  {
+   "id": "us-adcvd-sea4",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "trade",
+   "local": false,
+   "solarOnly": true,
+   "act": {
+    "kind": "nat-trade",
+    "ref": "美国对柬埔寨、马来西亚、泰国、越南晶体硅光伏电池（含组件）的反倾销和反补贴令",
+    "status": "adopted",
+    "url": "https://www.federalregister.gov/documents/2025/06/24/2025-11589",
+    "statusNote": "商务部 2025 年 4 月终裁，国际贸易委员会 2025 年 6 月 9 日作出损害终裁，征税令 2025 年 6 月 24 日在联邦公报发布",
+    "basis": "1930 年《关税法》第 701 条、第 731 条（反补贴、反倾销）"
+   },
+   "nameZh": "美国对东南亚四国光伏电池和组件的双反关税",
+   "shortZh": "美国东南亚四国光伏双反",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "双反",
+    "光伏组件",
+    "东南亚"
+   ],
+   "summaryZh": "美国对柬埔寨、马来西亚、泰国、越南产晶体硅光伏电池（含组装成组件的产品）征收反倾销税和反补贴税。2025 年 4 月商务部终裁、6 月征税令生效，部分柬埔寨企业合并税率超过 3,500%。这四国曾是中国光伏企业对美出口的主要生产基地。",
+   "impactZh": [
+    "中资企业在东南亚四国的电池片和组件产能对美出口基本受阻，多数企业已减产或转移",
+    "税率按生产商和出口商组合确定，同一国家内企业间差异很大",
+    "产能转向印度尼西亚、老挝、中东等地后，美国又对印度、印尼、老挝发起新一轮双反"
+   ],
+   "batteryImpact": null,
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-04-25",
+     "kind": "info",
+     "label": "商务部终裁在联邦公报发布"
+    },
+    {
+     "date": "2025-06-09",
+     "kind": "info",
+     "label": "国际贸易委员会作出损害终裁"
+    },
+    {
+     "date": "2025-06-24",
+     "kind": "apply",
+     "label": "反倾销和反补贴征税令发布"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-24",
+    "source": "美国联邦公报 / 商务部国际贸易管理局",
+    "url": "https://www.federalregister.gov/documents/2025/06/24/2025-11589",
+    "items": [
+     {
+      "date": "2025-04-25",
+      "lane": "us",
+      "text": "商务部公布终裁税率"
+     },
+     {
+      "date": "2025-06-09",
+      "lane": "us",
+      "text": "国际贸易委员会损害终裁"
+     },
+     {
+      "date": "2025-06-24",
+      "lane": "us",
+      "text": "征税令发布，部分税率因计算错误被修正"
+     }
+    ],
+    "outlook": "征税令生效满一年后可申请年度复审，实际税率可能调整；关注规避调查"
+   }
+  },
+  {
+   "id": "us-adcvd-iil",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "trade",
+   "local": false,
+   "solarOnly": true,
+   "act": {
+    "kind": "nat-trade",
+    "ref": "美国对印度、印度尼西亚、老挝晶体硅光伏电池（含组件）的反倾销和反补贴令",
+    "status": "adopted",
+    "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22825/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-the-lao-peoples",
+    "statusNote": "商务部 2026 年 9 月终裁，国际贸易委员会 2026 年 10 月 14 日表决认定损害，征税令 2026 年 11 月 9 日发布",
+    "basis": "1930 年《关税法》第 701 条、第 731 条"
+   },
+   "nameZh": "美国对印度、印尼、老挝光伏电池和组件的双反关税",
+   "shortZh": "美国印度、印尼、老挝光伏双反",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "双反",
+    "光伏组件",
+    "印尼"
+   ],
+   "summaryZh": "东南亚四国双反生效后，美国对印度、印度尼西亚和老挝产光伏电池和组件发起新一轮双反。商务部 2026 年 9 月终裁：印度反倾销幅度 123.04%、反补贴 126.09%（据报道合并最高约 249%），印尼反倾销 94.36%、反补贴 73.20%–173.70%，老挝反倾销约 65%；国际贸易委员会 10 月 14 日认定损害，征税令 11 月 9 日发布。",
+   "impactZh": [
+    "中资企业在印尼、老挝的新建电池片和组件产能对美出口受阻",
+    "印度组件对美出口同样受限，印度企业转向本国市场",
+    "美国光伏进口来源进一步转向中东、非洲等未被调查的地区，以及美国本土产能"
+   ],
+   "batteryImpact": null,
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-09-16",
+     "kind": "info",
+     "label": "商务部终裁在联邦公报发布"
+    },
+    {
+     "date": "2026-10-14",
+     "kind": "info",
+     "label": "国际贸易委员会表决认定损害"
+    },
+    {
+     "date": "2026-11-09",
+     "kind": "apply",
+     "label": "反倾销和反补贴征税令发布"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-24",
+    "source": "美国联邦公报",
+    "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22825/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-the-lao-peoples",
+    "items": [
+     {
+      "date": "2026-09-16",
+      "lane": "us",
+      "text": "商务部终裁公布"
+     },
+     {
+      "date": "2026-10-14",
+      "lane": "us",
+      "text": "国际贸易委员会表决认定损害"
+     },
+     {
+      "date": "2026-11-09",
+      "lane": "us",
+      "text": "征税令发布"
+     }
+    ],
+    "outlook": "关注年度复审和对其他国家的新一轮调查"
+   }
+  },
+  {
+   "id": "us-232-poly",
+   "oeil": "",
+   "jurisdiction": "us",
+   "ptype": "trade",
+   "local": false,
+   "solarOnly": true,
+   "act": {
+    "kind": "nat-trade",
+    "ref": "第 11052 号总统公告：调整多晶硅及其衍生产品进口（232 条款）",
+    "status": "adopted",
+    "url": "https://www.presidency.ucsb.edu/documents/proclamation-11052-adjusting-imports-polysilicon-and-its-derivatives-into-the-united",
+    "statusNote": "2026 年 8 月 6 日签署，2026 年 12 月 4 日起实施；取代 2026 年 2 月到期的 201 保障措施",
+    "basis": "1962 年《贸易扩展法》第 232 条（国家安全）"
+   },
+   "nameZh": "美国多晶硅及衍生产品 232 措施：最低进口价格加 15% 关税",
+   "shortZh": "美国多晶硅 232 措施",
+   "category": "us",
+   "relevance": "core",
+   "tags": [
+    "232 调查",
+    "多晶硅",
+    "最低进口价格"
+   ],
+   "summaryZh": "2026 年 8 月 6 日第 11052 号总统公告对多晶硅及其衍生产品实行最低进口价格并加征 15% 关税，12 月 4 日起实施：多晶硅 21 美元/千克、硅锭和硅片 100 美元/千克、电池片 0.22 美元/瓦、组件 0.38 美元/瓦；硅锭、硅片、电池片和组件另加 15% 关税（欧盟、日本、韩国等与普通关税合计 15%，英国 10%）。措施取代 2026 年 2 月到期的 201 保障措施。",
+   "impactZh": [
+    "适用所有来源国，东南亚、中东、印度等地产品同样受最低价格约束",
+    "进口商须证明在美首次正常交易价格不低于最低进口价格",
+    "在美投资多晶硅、硅锭、硅片和电池片产能的企业可申请豁免"
+   ],
+   "batteryImpact": null,
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-02-06",
+     "kind": "info",
+     "label": "201 光伏保障措施到期"
+    },
+    {
+     "date": "2026-08-06",
+     "kind": "info",
+     "label": "总统签署第 11052 号公告"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "apply",
+     "label": "最低进口价格和 15% 关税开始实施"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-24",
+    "source": "总统公告 / 美国海关",
+    "url": "https://www.presidency.ucsb.edu/documents/proclamation-11052-adjusting-imports-polysilicon-and-its-derivatives-into-the-united",
+    "items": [
+     {
+      "date": "2026-08-06",
+      "lane": "us",
+      "text": "签署第 11052 号公告"
+     },
+     {
+      "date": "2026-12-03",
+      "lane": "us",
+      "text": "美国海关发布申报指引 CSMS #70580692"
+     },
+     {
+      "date": "2026-12-04",
+      "lane": "us",
+      "text": "措施开始实施"
+     }
+    ],
+    "outlook": "关注豁免计划细则和与 301、双反关税的叠加规则"
+   }
+  },
+  {
+   "id": "eu-inverter-security",
+   "oeil": "",
+   "solarOnly": true,
+   "act": {
+    "kind": "guideline",
+    "ref": "欧委会关于限制欧盟资金支持使用高风险供应商逆变器项目的临时指引（2026 年 4 月）",
+    "status": "adopted",
+    "url": "https://www.solarpowereurope.org/press-releases/statement-seeking-clarity-on-the-european-commission-s-funding-restrictions",
+    "statusNote": "2026 年 4 月通过，据报道已扩展到储能变流器；全文未公开，细节来自欧委会发言人和媒体报道",
+    "basis": "欧盟经济安全战略；欧盟资金使用条件"
+   },
+   "nameZh": "欧盟对高风险光伏逆变器的限制措施",
+   "shortZh": "欧盟逆变器安全限制",
+   "category": "digital",
+   "relevance": "core",
+   "tags": [
+    "逆变器",
+    "网络安全",
+    "高风险供应商"
+   ],
+   "summaryZh": "欧盟正从多条路径限制高风险供应商的光伏逆变器：2026 年 4 月欧委会临时指引禁止欧盟资金（含欧洲投资银行、欧洲复兴开发银行融资）支持使用高风险国家逆变器的项目；《网络安全法案》修订提案（COM(2026) 11）拟授权欧委会认定高风险供应商；2026 年 10 月专家组建议把逆变器列为《网络韧性法案》二类重要产品。立陶宛 2024 年已立法禁止高风险国家远程访问 100 kW 以上的光伏、风电和储能设施。",
+   "impactZh": [
+    "使用中国逆变器的项目难以获得欧盟资金和开发性金融支持",
+    "《网络安全法案》修订和成员国措施可能把限制扩大到非公共资金项目",
+    "储能变流器同样受影响"
+   ],
+   "batteryImpact": null,
+   "council": [],
+   "milestones": [
+    {
+     "date": "2024-11-12",
+     "kind": "info",
+     "label": "立陶宛议会通过限制高风险国家远程访问能源设施的法律"
+    },
+    {
+     "date": "2026-01-20",
+     "kind": "info",
+     "label": "欧委会提出《网络安全法案》修订提案 COM(2026) 11"
+    },
+    {
+     "date": "2026-04-23",
+     "kind": "info",
+     "label": "欧委会临时指引限制欧盟资金支持使用高风险逆变器的项目（据媒体报道）"
+    },
+    {
+     "date": "2026-11-01",
+     "kind": "deadline",
+     "label": "在建项目按原框架提交决定的截止日（据报道）"
+    },
+    {
+     "date": "2027-04-15",
+     "kind": "deadline",
+     "label": "欧盟境外和非并网项目的过渡期结束（据报道）"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-24",
+    "source": "欧委会发言人 / 行业协会 / 媒体报道",
+    "url": "https://www.solarpowereurope.org/press-releases/statement-seeking-clarity-on-the-european-commission-s-funding-restrictions",
+    "items": [
+     {
+      "date": "2025-12-16",
+      "lane": "commission",
+      "text": "欧盟经济安全文件把光伏逆变器列为高风险依赖"
+     },
+     {
+      "date": "2026-04-23",
+      "lane": "commission",
+      "text": "欧委会临时指引出台"
+     },
+     {
+      "date": "2026-10-08",
+      "lane": "commission",
+      "text": "智慧能源专家组建议限制高风险供应商"
+     }
+    ],
+    "outlook": "关注欧委会光伏网络安全风险评估、《网络安全法案》修订谈判和更多成员国措施"
+   }
+  },
+  {
+   "id": "eu-pv-ecodesign",
+   "oeil": "",
+   "solarOnly": true,
+   "act": {
+    "kind": "planned",
+    "ref": "光伏组件和逆变器生态设计条例、能效标签授权条例（筹备中）",
+    "status": "planned",
+    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/12820-Energy-labelling-European-Commission-to-examine-need-for-new-rules-on-environmental-impact-of-photovoltaics_en",
+    "statusNote": "欧委会征求意见平台显示计划 2026 年第二季度通过能效标签授权条例，截至 2026 年 12 月未见通过",
+    "basis": "《生态设计指令》2009/125/EC、《能效标签框架条例》(EU) 2017/1369"
+   },
+   "nameZh": "欧盟光伏组件和逆变器生态设计与能效标签（筹备中）",
+   "shortZh": "欧盟光伏生态设计与能效标签",
+   "category": "renewable",
+   "relevance": "core",
+   "tags": [
+    "生态设计",
+    "能效标签",
+    "碳足迹"
+   ],
+   "summaryZh": "欧委会自 2019 年起研究对光伏组件和逆变器实施生态设计和能效标签要求，2022 年工作草案涉及能效、性能衰减、耐久性、可维修性和信息要求等（草案未获欧委会通过）。欧委会计划 2026 年第二季度通过能效标签授权条例，截至 2026 年 12 月尚未通过。在过渡安排下，《生态设计和可持续产品条例》（ESPR）的一般框架在 2026 年底前不适用于光伏产品。",
+   "impactZh": [
+    "通过后，组件和逆变器在欧盟销售须满足最低性能要求并加贴能效标签",
+    "若引入碳足迹要求，高碳电力生产的硅料和组件可能处于劣势",
+    "欧洲光伏制造商支持强制要求，部分企业反对给组件加能效标签"
+   ],
+   "batteryImpact": null,
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-06-30",
+     "kind": "deadline",
+     "label": "能效标签授权条例计划通过时间（第二季度，未按期通过）"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "deadline",
+     "label": "ESPR 一般框架对光伏产品的过渡安排结束"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-24",
+    "source": "欧委会征求意见平台",
+    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/12820-Energy-labelling-European-Commission-to-examine-need-for-new-rules-on-environmental-impact-of-photovoltaics_en",
+    "items": [
+     {
+      "date": "2026-06-30",
+      "lane": "commission",
+      "text": "能效标签授权条例计划第二季度通过，未按期通过"
+     }
+    ],
+    "outlook": "关注草案正式发布、WTO 通报和是否转入 ESPR 框架"
+   }
+  },
+  {
+   "id": "id-tkdn-solar",
+   "oeil": "",
+   "jurisdiction": "id",
+   "ptype": "local",
+   "local": true,
+   "solarOnly": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "能矿部条例 2024 年第 11 号（电力基础设施使用国产商品）、工业部条例 2024 年第 34 号（光伏组件 TKDN 计算）",
+    "status": "adopted",
+    "url": "https://www.esdm.go.id/en/media-center/news-archives/beri-relaksasi-tkdn-plts-ini-batas-waktunya",
+    "statusNote": "过渡放宽已到期；组件门槛是否下调未见正式文件，待官方确认",
+    "basis": "印尼本地含量（TKDN）制度"
+   },
+   "nameZh": "印尼光伏电站和组件本地含量（TKDN）要求",
+   "shortZh": "印尼光伏 TKDN",
+   "category": "id",
+   "relevance": "core",
+   "tags": [
+    "本地含量",
+    "光伏组件"
+   ],
+   "summaryZh": "印尼要求电力基础设施项目（含光伏电站）使用达到 TKDN 本地含量门槛的国产商品。2024 年第 11 号能矿部条例把执行权从工业部移交能矿部，工业部继续认定单个产品的 TKDN 值。据国际能源署政策库，组件最低 TKDN 自 2025 年 1 月起为 60%，能矿部曾提议降至 40%，未见正式通过。对光伏电站的临时放宽（进口组件至 2025 年 6 月 30 日）已到期。",
+   "impactZh": [
+    "政府、国家电力公司（PLN）项目须使用满足 TKDN 的组件，进口组件基本无法参与",
+    "据报道印尼国产组件 TKDN 多在 33%–59% 之间，满足 60% 门槛难度大",
+    "在印尼设厂的中资组件企业可借 TKDN 进入本地市场，但对美出口受双反限制"
+   ],
+   "batteryImpact": null,
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-01-01",
+     "kind": "apply",
+     "label": "组件 TKDN 最低 60% 开始适用（据国际能源署）"
+    },
+    {
+     "date": "2025-06-30",
+     "kind": "deadline",
+     "label": "光伏电站使用进口组件的临时放宽到期"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-24",
+    "source": "印尼能矿部 / 国际能源署政策库",
+    "url": "https://www.iea.org/policies/20264-under-discussion-2025-local-content-requirements-for-electricity-infrastructure-projects",
+    "items": [
+     {
+      "date": "2025-06-30",
+      "lane": "id",
+      "text": "临时放宽到期"
+     }
+    ],
+    "outlook": "关注组件 TKDN 门槛是否下调以及 100 GW 光伏计划的采购规则"
+   }
+  },
+  {
+   "id": "vn-rooftop-solar",
+   "oeil": "",
+   "jurisdiction": "vn",
+   "ptype": "energy",
+   "local": false,
+   "solarOnly": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "第 58/2025/ND-CP 号法令（屋顶光伏自发自用），经第 243/2026/ND-CP 号法令修订",
+    "status": "adopted",
+    "url": "https://www.bakermckenzie.com/en/insight/publications/2026/06/vietnam-decree-no-243-2026-nd-cp-enhanced-renewable-energy-dppa-framework",
+    "statusNote": "第 58/2025 号法令 2025 年 3 月生效，取代第 135/2024 号法令；第 243/2026 号法令 2026 年 6 月 26 日发布并立即生效，余电上网比例由 20% 提高到 50%",
+    "basis": "2024 年《电力法》"
+   },
+   "nameZh": "越南屋顶光伏自发自用规则",
+   "shortZh": "越南屋顶光伏规则",
+   "category": "vn",
+   "relevance": "core",
+   "tags": [
+    "屋顶光伏",
+    "自发自用"
+   ],
+   "summaryZh": "越南第 58/2025 号法令规定屋顶光伏自发自用机制，可选择并网或不并网。2026 年 6 月 26 日第 243/2026 号法令同时修订第 57/2025 号（直购电）和第 58/2025 号法令，把余电上网比例从发电量的 20% 提高到 50%，电网条件允许时 2030 年底前可超过 50%，并扩大余电可售对象。",
+   "impactZh": [
+    "工业园区和出口制造企业的屋顶光伏需求上升，带动组件和逆变器销售",
+    "余电比例提高改善项目经济性",
+    "越南在美双反之后仍有较大本土光伏产能，本地市场竞争加剧"
+   ],
+   "batteryImpact": null,
+   "council": [],
+   "milestones": [
+    {
+     "date": "2025-03-03",
+     "kind": "info",
+     "label": "第 58/2025 号法令发布（2025 年 3 月）"
+    },
+    {
+     "date": "2026-06-26",
+     "kind": "apply",
+     "label": "第 243/2026 号法令发布并生效，余电上网比例提高到 50%"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-24",
+    "source": "律所解读（Baker McKenzie、VTN Partners 等）",
+    "url": "https://vtn-partners.com/news/vietnam-overhauls-the-dppa-and-self-generation-self-consumption-regimes-decree-243-2026-nd-cp.html",
+    "items": [
+     {
+      "date": "2026-06-26",
+      "lane": "vn",
+      "text": "第 243/2026 号法令发布"
+     }
+    ],
+    "outlook": "关注越南电力集团（EVN）余电收购执行细则"
+   }
+  },
+  {
+   "id": "my-lss6",
+   "oeil": "",
+   "jurisdiction": "my",
+   "ptype": "energy",
+   "local": true,
+   "solarOnly": true,
+   "act": {
+    "kind": "nat-rule",
+    "ref": "马来西亚第六轮大型光伏招标（LSS6）",
+    "status": "draft",
+    "url": "https://solarquarter.com/2026/07/24/malaysia-launches-lss6-tender-for-2650-mw-solar-and-1250-mw-6000-mwh-battery-storage-projects/",
+    "statusNote": "2026 年 7 月启动，招标文件 7 月 27 日至 8 月 28 日发售；截至 2026 年 12 月中旬未公布中标结果，预计 2027 年第一季度",
+    "basis": "马来西亚能源委员会招标"
+   },
+   "nameZh": "马来西亚第六轮大型光伏招标（LSS6）",
+   "shortZh": "马来西亚 LSS6 招标",
+   "category": "my",
+   "relevance": "core",
+   "tags": [
+    "招标",
+    "光伏加储能",
+    "本地组件"
+   ],
+   "summaryZh": "马来西亚能源委员会 2026 年 7 月启动第六轮大型光伏招标，总规模 2,650 MW，配套 1,250 MW 电池储能（储能容量各来源为 5,000 或 6,000 MWh）。据报道评标优先考虑使用马来西亚本地制造组件的投标，投标方须为马来西亚注册且本地股权不低于 51% 的企业或联合体成员。",
+   "impactZh": [
+    "本地组件优先和本地股权要求，有利于在马来西亚设厂并与本地企业合作的组件企业",
+    "储能首次成为主要标包的必选项，带动储能系统需求",
+    "马来西亚光伏产能受美国双反影响后，本地市场重要性上升"
+   ],
+   "batteryImpact": null,
+   "council": [],
+   "milestones": [
+    {
+     "date": "2026-07-27",
+     "kind": "info",
+     "label": "招标文件开始发售"
+    },
+    {
+     "date": "2026-08-28",
+     "kind": "deadline",
+     "label": "招标文件发售截止"
+    }
+   ],
+   "tracking": {
+    "asOf": "2026-12-24",
+    "source": "马来西亚能源委员会 / 行业媒体",
+    "url": "https://solarquarter.com/2026/07/24/malaysia-launches-lss6-tender-for-2650-mw-solar-and-1250-mw-6000-mwh-battery-storage-projects/",
+    "items": [
+     {
+      "date": "2026-07-24",
+      "lane": "my",
+      "text": "LSS6 招标启动"
+     }
+    ],
+    "outlook": "预计 2027 年第一季度公布入围和中标名单"
+   }
   }
 ];
 

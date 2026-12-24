@@ -365,6 +365,22 @@ window.IMPACTS_EN = {
     "Precursors",
     "Recycling & recycled materials"
    ]
+  },
+  "solar": {
+   "levelNote": "Silicon metal is a critical and strategic raw material, and the EU has 2030 targets for domestic extraction, processing and recycling and a cap on single-country dependence",
+   "segments": [
+    "Polysilicon and wafers"
+   ],
+   "compliance": [],
+   "access": [
+    "Large companies must assess risks in strategic raw material supply chains, and customers may ask for diversified sourcing"
+   ],
+   "support": [
+    "Silicon metal and polysilicon projects in the EU can apply for strategic project status with faster permitting and financing support"
+   ],
+   "actions": [
+    "Review silicon metal sourcing and prepare supply-chain risk information"
+   ]
   }
  },
  "crma-strategic": {
@@ -640,6 +656,23 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "segments": []
+  },
+  "solar": {
+   "levelNote": "PV panels are within the WEEE scope; on 15 December 2026 the Commission proposed replacing the directive with a regulation, which would harmonise and tighten producer responsibility and registration",
+   "segments": [
+    "Cells and modules"
+   ],
+   "compliance": [
+    "Register as a producer (or appoint an authorised representative) in each member state where panels are sold, and finance collection and treatment"
+   ],
+   "access": [
+    "Online platforms and importers share liability for products of unregistered producers, making unregistered panels harder to sell"
+   ],
+   "support": [],
+   "actions": [
+    "Check producer registration and compliance-scheme membership in each sales country",
+    "Track how the new regulation changes PV recycling targets and registration"
+   ]
   }
  },
  "weee-2024": {
@@ -766,6 +799,28 @@ window.IMPACTS_EN = {
     "Cathode & anode materials",
     "Electrolyte / separators"
    ]
+  },
+  "solar": {
+   "levelNote": "PV modules, cells, wafers, polysilicon and inverters are all net-zero technologies under the NZIA; the resilience score in auctions and public procurement targets dependence on a single supplier country",
+   "segments": [
+    "Polysilicon and wafers",
+    "Cells and modules",
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [
+    "Renewable-energy auction bids must meet non-price criteria on sustainability, cybersecurity and responsible business conduct"
+   ],
+   "access": [
+    "Components where one third country supplies over 50% of EU demand lose points in auctions; PV modules and inverters depend heavily on China, putting Chinese products at a disadvantage"
+   ],
+   "support": [
+    "Solar manufacturing projects in the EU can apply for net-zero strategic project status, with faster permitting and priority support"
+   ],
+   "actions": [
+    "Study how target countries' auctions calculate and weight the resilience score",
+    "Assess EU module or inverter assembly and supply partnerships with European companies"
+   ]
   }
  },
  "iaa": {
@@ -832,6 +887,24 @@ window.IMPACTS_EN = {
     "Precursors",
     "Electrolyte / separators"
    ]
+  },
+  "solar": {
+   "levelNote": "The Industrial Accelerator Act proposal brings 'made in the EU' and low-carbon preferences into public procurement and public support, including solar, and attaches conditions to foreign direct investment above EUR 100 million in sectors such as solar",
+   "segments": [
+    "Cells and modules",
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [
+    "Solar investments above EUR 100 million in the EU may face joint-venture, technology-transfer or local-employment conditions"
+   ],
+   "access": [
+    "Non-EU modules and inverters may lose eligibility or points in public procurement and subsidised projects; details depend on the final text"
+   ],
+   "support": [],
+   "actions": [
+    "Track the product scope and 'made in the EU' definition in trilogues"
+   ]
   }
  },
  "nzia-nonprice": {
@@ -871,6 +944,25 @@ window.IMPACTS_EN = {
    "actions": [],
    "segments": [
     "Cathode & anode materials"
+   ]
+  },
+  "solar": {
+   "levelNote": "Non-price auction criteria apply from 30 December 2025, and solar auctions are a main use case",
+   "segments": [
+    "Cells and modules",
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [
+    "Developers must declare the origin of modules, inverters and other main components for the resilience score"
+   ],
+   "access": [
+    "At least 30% of auctioned capacity a year (or 6 GW) uses non-price criteria, where Chinese modules and inverters become less competitive"
+   ],
+   "support": [],
+   "actions": [
+    "Track auction rules in Germany, France, Spain, Italy and other main markets",
+    "Work with developers to provide origin and cybersecurity evidence in advance"
    ]
   }
  },
@@ -927,6 +1019,26 @@ window.IMPACTS_EN = {
     "Precursors",
     "Recycling & recycled materials"
    ]
+  },
+  "solar": {
+   "levelNote": "In 2024 the Commission opened in-depth investigations into Chinese bidders for a solar park tender in Romania, among the first in-depth FSR cases",
+   "segments": [
+    "Cells and modules",
+    "Project development and EPC"
+   ],
+   "compliance": [
+    "For public tenders worth an estimated EUR 250 million or more, foreign financial contributions over the past three years must be notified",
+    "Acquisitions of EU targets with turnover of EUR 500 million or more must be notified in advance"
+   ],
+   "access": [
+    "Contracts cannot be awarded during an investigation; in the Romanian case both Chinese bidders withdrew after in-depth investigations opened",
+    "The Commission can also investigate projects below the thresholds on its own initiative"
+   ],
+   "support": [],
+   "actions": [
+    "Assess FSR notification and investigation risk before bidding for large European solar EPC contracts",
+    "Keep records of grants, below-market loans and tax incentives so they can be fully declared"
+   ]
   }
  },
  "forced-labour": {
@@ -981,6 +1093,26 @@ window.IMPACTS_EN = {
     "Cathode & anode materials",
     "Precursors"
    ]
+  },
+  "solar": {
+   "levelNote": "Solar is among the sectors most scrutinised for forced-labour risk, polysilicon above all; from 14 December 2027 products found to involve forced labour are banned from the EU market and must be withdrawn",
+   "segments": [
+    "Polysilicon and wafers",
+    "Cells and modules"
+   ],
+   "compliance": [
+    "Trace the chain from polysilicon and wafers to cells and modules, proving polysilicon origin batch by batch",
+    "Respond to authority investigations: supply-chain information must be provided within set deadlines when requested"
+   ],
+   "access": [
+    "The Commission's database of high-risk areas and products will steer investigations towards the polysilicon sources it covers",
+    "Once a ban is issued the product cannot be sold in any member state, and stock already in the EU must be withdrawn"
+   ],
+   "support": [],
+   "actions": [
+    "Map polysilicon origins and suppliers in each module type and keep auditable traceability records",
+    "Use UFLPA experience to prepare evidence packs in advance"
+   ]
   }
  },
  "csddd": {
@@ -1028,6 +1160,19 @@ window.IMPACTS_EN = {
     "Mining & refining",
     "Cathode & anode materials"
    ]
+  },
+  "solar": {
+   "levelNote": "Large EU customers must carry out human-rights and environmental due diligence and will pass forced-labour and traceability requirements on to solar suppliers",
+   "segments": [
+    "Polysilicon and wafers",
+    "Cells and modules"
+   ],
+   "compliance": [
+    "Support EU customers' due-diligence questionnaires, audits and contract clauses"
+   ],
+   "access": [],
+   "support": [],
+   "actions": []
   }
  },
  "omnibus-i": {
@@ -1148,6 +1293,20 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "segments": []
+  },
+  "solar": {
+   "levelNote": "PV panels installed by professionals for permanent use at a defined location are excluded from RoHS, but inverters are electrical and electronic equipment and must meet the substance limits",
+   "segments": [
+    "Inverters"
+   ],
+   "compliance": [
+    "Inverters must meet the limits for ten restricted substances, including lead, mercury and cadmium, and carry CE marking"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check whether plug-in and other consumer-installed PV products fall within RoHS"
+   ]
   }
  },
  "pfas": {
@@ -1203,6 +1362,20 @@ window.IMPACTS_EN = {
    "segments": [
     "Cathode & anode materials",
     "Electrolyte / separators"
+   ]
+  },
+  "solar": {
+   "levelNote": "The universal PFAS restriction proposal covers fluoropolymers; PV backsheets and some encapsulation materials use them, and exemptions and transition periods are not yet settled",
+   "segments": [
+    "Cells and modules"
+   ],
+   "compliance": [],
+   "access": [
+    "Without an exemption, modules with fluorinated backsheets may need fluorine-free alternatives"
+   ],
+   "support": [],
+   "actions": [
+    "Inventory fluorinated materials in modules and assess fluorine-free backsheets"
    ]
   }
  },
@@ -1281,6 +1454,24 @@ window.IMPACTS_EN = {
    "segments": [
     "Mining & refining"
    ]
+  },
+  "solar": {
+   "levelNote": "Ecodesign and energy-labelling measures for PV modules and inverters are still being prepared under the Ecodesign Directive framework, and product passport and carbon-footprint requirements may follow",
+   "segments": [
+    "Cells and modules",
+    "Inverters"
+   ],
+   "compliance": [
+    "Once adopted, modules and inverters must meet efficiency, durability, repairability and information requirements"
+   ],
+   "access": [
+    "If carbon-footprint thresholds are introduced, polysilicon and modules made with high-carbon power could be disadvantaged"
+   ],
+   "support": [],
+   "actions": [
+    "Track the draft PV ecodesign and energy-labelling measures",
+    "Calculate module carbon footprints in advance"
+   ]
   }
  },
  "emd-reg": {
@@ -1319,6 +1510,20 @@ window.IMPACTS_EN = {
    "actions": [],
    "segments": [
     "Cathode & anode materials"
+   ]
+  },
+  "solar": {
+   "levelNote": "The electricity market design reform requires two-way contracts for difference for new direct price support from July 2027 and promotes long-term PPAs, changing solar project revenue models",
+   "segments": [
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "PPAs and two-way CfDs give more stable long-term revenues"
+   ],
+   "actions": [
+    "Assess how CfDs and PPAs affect project finance structures"
    ]
   }
  },
@@ -1565,6 +1770,18 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "segments": []
+  },
+  "solar": {
+   "levelNote": "Grid and permitting simplification shortens connection and permit times, easing the queue for solar projects",
+   "segments": [
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "Faster connection and permitting helps projects reach construction sooner"
+   ],
+   "actions": []
   }
  },
  "red3": {
@@ -1612,6 +1829,21 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "segments": []
+  },
+  "solar": {
+   "levelNote": "The revised Renewable Energy Directive raises the 2030 renewables target to 42.5% and sets acceleration areas and permit deadlines, directly shaping European solar demand",
+   "segments": [
+    "Project development and EPC",
+    "Cells and modules"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "Permits take no more than 12 months inside acceleration areas and 24 months outside; rooftop solar permits no more than 3 months"
+   ],
+   "actions": [
+    "Track transposition and acceleration-area mapping in key member states"
+   ]
   }
  },
  "eed": {
@@ -1688,6 +1920,22 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "segments": []
+  },
+  "solar": {
+   "levelNote": "Article 10 of the Energy Performance of Buildings Directive requires new public and non-residential buildings to be solar-ready by end-2026 and phases in rooftop solar by building type",
+   "segments": [
+    "Cells and modules",
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "Demand for rooftop solar on new buildings and large existing public buildings rises over 2026–2030"
+   ],
+   "actions": [
+    "Track national floor-area thresholds and timetables after transposition"
+   ]
   }
  },
  "co2-cars": {
@@ -1919,6 +2167,20 @@ window.IMPACTS_EN = {
     "Cathode & anode materials",
     "Mining & refining"
    ]
+  },
+  "solar": {
+   "levelNote": "PV modules themselves are outside CBAM, but separately imported aluminium frames and aluminium or steel mounting structures are aluminium or steel goods and need CBAM certificates",
+   "segments": [
+    "Project development and EPC"
+   ],
+   "compliance": [
+    "Imports of aluminium and steel structures and frames must be declared by an authorised declarant with their embedded emissions"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check whether the tariff codes of mounting structures and frames fall within CBAM"
+   ]
   }
  },
  "cbam-omnibus": {
@@ -2003,6 +2265,18 @@ window.IMPACTS_EN = {
    ],
    "segments": [
     "Cathode & anode materials"
+   ]
+  },
+  "solar": {
+   "levelNote": "The CBAM downstream extension targets steel- and aluminium-intensive downstream goods; whether PV structures or frames are included depends on the final list",
+   "segments": [
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Check the final list for mounting structures, frames and similar goods"
    ]
   }
  },
@@ -2183,6 +2457,24 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "segments": []
+  },
+  "solar": {
+   "levelNote": "Connected PV inverters are products with digital elements and must meet essential cybersecurity requirements; an EU expert group has recommended classifying inverters as Class II important products requiring third-party assessment",
+   "segments": [
+    "Inverters"
+   ],
+   "compliance": [
+    "From 11 September 2026, actively exploited vulnerabilities and severe incidents must be reported within 24 hours",
+    "From 11 December 2027, new inverters must meet secure-by-design, vulnerability-handling and security-update requirements and carry CE marking"
+   ],
+   "access": [
+    "If inverters become Class II important products, a notified body must assess them, adding time and cost"
+   ],
+   "support": [],
+   "actions": [
+    "Set up vulnerability disclosure and security-update processes",
+    "Review data flows and access controls for remote monitoring and firmware updates"
+   ]
   }
  },
  "cra-important": {
@@ -2272,6 +2564,23 @@ window.IMPACTS_EN = {
    "actions": [],
    "segments": [
     "Cathode & anode materials"
+   ]
+  },
+  "solar": {
+   "levelNote": "Electricity undertakings, including generators and storage operators, are essential entities; manufacturers of electrical equipment are important entities, so inverter makers' EU subsidiaries above the size thresholds have cybersecurity duties",
+   "segments": [
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [
+    "Apply risk-management measures and give early warning of significant incidents within 24 hours"
+   ],
+   "access": [
+    "Operators will ask inverter suppliers to support supply-chain security reviews"
+   ],
+   "support": [],
+   "actions": [
+    "Check whether EU subsidiaries are important entities and register where required"
    ]
   }
  },
@@ -2388,6 +2697,23 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "segments": []
+  },
+  "solar": {
+   "levelNote": "The Cybersecurity Act revision (COM(2026) 11) would let the Commission designate high-risk suppliers and restrict their components in key ICT assets; the EU has already flagged PV inverters as a high-risk dependency",
+   "segments": [
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [
+    "If Chinese inverter makers are designated high-risk, their products could be excluded from key assets; the reach depends on the final text",
+    "A Parliament draft report would move from country-based to company-by-company assessment, so the effect on individual firms remains uncertain"
+   ],
+   "support": [],
+   "actions": [
+    "Track Parliament and Council positions and assess the risk of designation",
+    "Prepare verifiable safeguards such as data localisation and remote-access controls"
+   ]
   }
  },
  "ai-act": {
@@ -3602,6 +3928,21 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "level": "low"
+  },
+  "solar": {
+   "levelNote": "Indonesia's 100 GW solar plan is one of the largest sources of solar demand in Southeast Asia, combined with TKDN local-content requirements",
+   "segments": [
+    "Cells and modules",
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [
+    "Government and state-owned projects require modules to meet TKDN local content, limiting imports"
+   ],
+   "support": [],
+   "actions": [
+    "Assess module capacity and TKDN certification in Indonesia"
+   ]
   }
  },
  "vn-auto-parts": {
@@ -3761,6 +4102,21 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "level": "none"
+  },
+  "solar": {
+   "levelNote": "Vietnam's revised PDP8 raises solar capacity targets sharply and sets the overall frame for solar demand",
+   "segments": [
+    "Project development and EPC",
+    "Cells and modules"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "Self-consumption rooftop and utility-scale solar both gain room in the plan"
+   ],
+   "actions": [
+    "Track provincial solar allocations and supporting grid projects"
+   ]
   }
  },
  "vn-bess-tariff": {
@@ -3823,6 +4179,20 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "level": "low"
+  },
+  "solar": {
+   "levelNote": "The DPPA mechanism lets solar generators sell directly to large consumers and was expanded by Decree 243/2026 in June 2026",
+   "segments": [
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "Supplies green power to industrial parks and exporters, driving solar project demand"
+   ],
+   "actions": [
+    "Assess DPPA models via private grids or the national grid"
+   ]
   }
  },
  "vn-epr": {
@@ -4105,6 +4475,19 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "level": "none"
+  },
+  "solar": {
+   "levelNote": "Thailand's Power Development Plan sets solar capacity targets and determines domestic solar demand",
+   "segments": [
+    "Project development and EPC",
+    "Cells and modules"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track solar and storage targets in the new PDP"
+   ]
   }
  },
  "th-dppa": {
@@ -4135,6 +4518,20 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "level": "low"
+  },
+  "solar": {
+   "levelNote": "Thailand's direct PPA pilot lets large consumers such as data centres buy directly from solar and other renewable generators; in July 2026 the National Energy Policy Council approved extending it to other industrial users",
+   "segments": [
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "Drives solar projects for commercial, industrial and data-centre users"
+   ],
+   "actions": [
+    "Track implementation of grid-access and wheeling rules"
+   ]
   }
  },
  "us-feoc-45x": {
@@ -4175,6 +4572,24 @@ window.IMPACTS_EN = {
     "Assess plants in North America or elsewhere with compliant ownership"
    ],
    "level": "high"
+  },
+  "solar": {
+   "levelNote": "The 45X advanced manufacturing credit covers PV modules, cells, wafers, polysilicon and inverters; the prohibited foreign entity rules make it hard for Chinese firms and US plants they control to claim it",
+   "segments": [
+    "Polysilicon and wafers",
+    "Cells and modules",
+    "Inverters"
+   ],
+   "compliance": [
+    "Claimants must show they are not specified foreign entities or foreign-influenced entities and meet material-assistance cost ratios"
+   ],
+   "access": [
+    "US solar plants owned or influenced by Chinese companies may lose 45X credits, weakening project economics"
+   ],
+   "support": [],
+   "actions": [
+    "Review equity, debt and licensing of US plants against the foreign entity rules"
+   ]
   }
  },
  "us-48e-storage": {
@@ -4214,6 +4629,22 @@ window.IMPACTS_EN = {
     "Track materials demand from new US storage cell capacity"
    ],
    "level": "medium"
+  },
+  "solar": {
+   "levelNote": "The One Big Beautiful Bill Act ends 45Y and 48E credits for solar and wind: projects starting construction after 4 July 2026 must be in service by end-2027 to qualify, and foreign entity rules also apply",
+   "segments": [
+    "Project development and EPC",
+    "Cells and modules",
+    "Inverters"
+   ],
+   "compliance": [],
+   "access": [
+    "US utility-scale and commercial solar demand may slow after 2028, and projects using Chinese components face material-assistance limits"
+   ],
+   "support": [],
+   "actions": [
+    "Check construction-start and in-service dates of US projects against credit eligibility"
+   ]
   }
  },
  "us-30d-end": {
@@ -4282,6 +4713,21 @@ window.IMPACTS_EN = {
     "Assess non-Chinese-origin supply"
    ],
    "level": "high"
+  },
+  "solar": {
+   "levelNote": "Under the China Section 301 tariffs, solar cells (including in modules) face 50%, and polysilicon and wafers 50%, making direct Chinese solar exports to the US largely uneconomic",
+   "segments": [
+    "Polysilicon and wafers",
+    "Cells and modules"
+   ],
+   "compliance": [],
+   "access": [
+    "Chinese cells, modules, wafers and polysilicon pay an additional 50% tariff in the US"
+   ],
+   "support": [],
+   "actions": [
+    "Assess origin rules for third-country capacity, keeping in mind stacked AD/CVD and Section 232 measures"
+   ]
   }
  },
  "us-301-global": {
@@ -4427,6 +4873,23 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "level": "high"
+  },
+  "solar": {
+   "levelNote": "Polysilicon is a UFLPA enforcement priority; imported solar products must show their polysilicon does not involve Xinjiang or listed entities, or they are detained",
+   "segments": [
+    "Polysilicon and wafers",
+    "Cells and modules"
+   ],
+   "compliance": [
+    "Prepare full traceability documents from polysilicon to module for detentions and evidence requests"
+   ],
+   "access": [
+    "Detained goods are barred unless the presumption is rebutted with clear and convincing evidence"
+   ],
+   "support": [],
+   "actions": [
+    "Build a polysilicon traceability system that third parties can audit"
+   ]
   }
  },
  "us-bps-eo": {
@@ -4462,6 +4925,20 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "level": "none"
+  },
+  "solar": {
+   "levelNote": "The grid equipment executive order targets risks from equipment made by foreign adversaries, and inverters and other power electronics may come under review",
+   "segments": [
+    "Inverters"
+   ],
+   "compliance": [],
+   "access": [
+    "US utilities and regulators may restrict purchases of Chinese inverters"
+   ],
+   "support": [],
+   "actions": [
+    "Track Department of Energy reviews and procurement limits for grid equipment"
+   ]
   }
  },
  "us-ndaa-battery": {
@@ -5306,6 +5783,180 @@ window.IMPACTS_EN = {
    "support": [],
    "actions": [],
    "level": "none"
+  }
+ },
+ "diversifyeu": {
+  "solar": {
+   "levelNote": "The DiversifyEU package (9 December 2026) focuses on cutting high-risk dependencies, and the Commission has named inverters",
+   "segments": [
+    "Inverters",
+    "Cells and modules"
+   ],
+   "compliance": [],
+   "access": [
+    "Inverters are among the most likely first products identified as high-risk dependencies and could face procurement limits or diversification requirements"
+   ],
+   "support": [],
+   "actions": [
+    "Track dependency assessments and any restrictive measures"
+   ]
+  }
+ },
+ "procurement-act": {
+  "solar": {
+   "levelNote": "The proposed public procurement regulation would bring in 'European preference' and similar criteria, which could affect public purchases of solar equipment",
+   "segments": [
+    "Cells and modules",
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the procurement rules for net-zero technologies in the proposal"
+   ]
+  }
+ },
+ "us-adcvd-sea4": {
+  "solar": {
+   "levelNote": "Chinese-owned cell and module capacity in Cambodia, Malaysia, Thailand and Vietnam is largely shut out of the US",
+   "segments": [
+    "Cells and modules"
+   ],
+   "compliance": [],
+   "access": [
+    "US exports must pay company-specific AD/CVD cash deposits, above 3,500% combined for some producers"
+   ],
+   "support": [],
+   "actions": [
+    "Redirect capacity in the four countries to local, European or other markets",
+    "Check cell origin rules so third-country assembly is not treated as circumvention"
+   ]
+  }
+ },
+ "us-adcvd-iil": {
+  "solar": {
+   "levelNote": "New Chinese-owned capacity in Indonesia and Laos and Indian modules are shut out of the US",
+   "segments": [
+    "Cells and modules"
+   ],
+   "compliance": [],
+   "access": [
+    "Cash deposits of about 107% AD and 126% CVD for India, 94.36% AD and 73.20%–173.70% CVD for Indonesia, and about 65% AD for Laos"
+   ],
+   "support": [],
+   "actions": [
+    "Reassess third-country capacity aimed at the US"
+   ]
+  }
+ },
+ "us-232-poly": {
+  "solar": {
+   "levelNote": "Minimum import prices and a 15% tariff cover polysilicon, ingots, wafers, cells and modules from all origins",
+   "segments": [
+    "Polysilicon and wafers",
+    "Cells and modules"
+   ],
+   "compliance": [
+    "At entry, show the first arm's-length sale was at or above the floor (USD 0.38/W for modules, USD 0.22/W for cells)"
+   ],
+   "access": [
+    "Low-priced modules and cells cannot enter the US, removing third-country price advantages"
+   ],
+   "support": [
+    "US investment in polysilicon-to-cell capacity can qualify for waivers"
+   ],
+   "actions": [
+    "Model US export prices with the floors and stacked tariffs"
+   ]
+  }
+ },
+ "eu-inverter-security": {
+  "solar": {
+   "levelNote": "The EU is restricting inverters from high-risk suppliers through funding rules, cybersecurity law and national measures",
+   "segments": [
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [
+    "Projects using Chinese inverters will struggle to get EU funds and EIB-type finance",
+    "Lithuania and other member states already restrict remote access from high-risk countries"
+   ],
+   "support": [],
+   "actions": [
+    "Prepare verifiable safeguards such as data localisation, remote-access controls and code audits",
+    "Discuss equipment choices for EU-funded projects with developers"
+   ]
+  }
+ },
+ "eu-pv-ecodesign": {
+  "solar": {
+   "levelNote": "Modules and inverters will need to meet EU minimum performance requirements and carry an energy label; the timetable has slipped",
+   "segments": [
+    "Cells and modules",
+    "Inverters"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Track the draft and WTO notification",
+    "Prepare efficiency, degradation and carbon-footprint data"
+   ]
+  }
+ },
+ "id-tkdn-solar": {
+  "solar": {
+   "levelNote": "Government and PLN solar projects must use TKDN-compliant modules, effectively excluding imports",
+   "segments": [
+    "Cells and modules",
+    "Project development and EPC"
+   ],
+   "compliance": [
+    "Modules need Ministry of Industry TKDN certification"
+   ],
+   "access": [],
+   "support": [],
+   "actions": [
+    "Assess an Indonesian plant or local partnerships to raise local content"
+   ]
+  }
+ },
+ "vn-rooftop-solar": {
+  "solar": {
+   "levelNote": "The surplus-sale cap rises to 50%, lifting commercial and industrial rooftop demand in Vietnam",
+   "segments": [
+    "Cells and modules",
+    "Inverters",
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [],
+   "support": [
+    "Rooftop projects at industrial parks and exporters become more economic"
+   ],
+   "actions": [
+    "Build sales channels for Vietnamese commercial rooftop solar"
+   ]
+  }
+ },
+ "my-lss6": {
+  "solar": {
+   "levelNote": "A 2,650 MW solar-plus-storage tender favouring locally made modules and requiring local equity",
+   "segments": [
+    "Cells and modules",
+    "Project development and EPC"
+   ],
+   "compliance": [],
+   "access": [
+    "Companies without Malaysian module production are at a disadvantage in evaluation"
+   ],
+   "support": [],
+   "actions": [
+    "Partner with local developers and check Malaysian module capacity for eligibility"
+   ]
   }
  }
 };
