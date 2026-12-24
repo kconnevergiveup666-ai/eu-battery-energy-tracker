@@ -2148,7 +2148,7 @@ window.CURATED = [
       { date: "2026-03-17", stage: "wp", label: "环境理事会政策辩论", body: "环境理事会" },
       { date: "2026-06-25", stage: "wp", label: "环境理事会第二次政策辩论", body: "环境理事会" },
       { date: "2026-12-09", stage: "wp", label: "成员国未能就理事会立场达成一致（媒体报道）", body: "常驻代表委员会" },
-      { date: "2026-12-16", stage: "ga", label: "主席国再次尝试达成总体方针（结果尚未公布）", body: "理事会" }
+      { date: "2026-12-21", stage: "wp", label: "成员国仍未达成一致，理事会立场推迟至 2027 年（媒体报道）", body: "理事会" }
     ],
     tracking: {
       asOf: "2026-10-25", source: "EP Legislative Train",
@@ -2159,10 +2159,11 @@ window.CURATED = [
         { date: "2026-04-17", lane: "epc", text: "报告员发布报告草案（提出进一步重大修改）" },
         { date: "2026-04-29", lane: "other", text: "欧洲经济和社会委员会通过意见（报告员 Matteo Borsani）" },
         { date: "2026-10-14", lane: "other", text: "欧洲地区委员会通过“汽车一揽子”意见" },
-        { date: "2026-11-23", lane: "epp", text: "全会通过议会谈判立场（363 : 189 : 102），2035 年乘用车减排 95%，其中至多 7.5% 用欧盟低碳钢补偿" },
-        { date: "2026-12-10", lane: "other", text: "媒体报道（electrive）：成员国 12 月 9 日仍未就理事会立场达成一致，主席国将于 12 月 16 日再试", src: "electrive（媒体）" }
+        { date: "2026-12-15", lane: "epp", text: "全会通过议会谈判立场（363 : 189 : 102），2035 年乘用车减排 95%，其中至多 7.5% 用欧盟低碳钢补偿" },
+        { date: "2026-12-10", lane: "other", text: "媒体报道（electrive）：成员国 12 月 9 日仍未就理事会立场达成一致，主席国将于 12 月 16 日再试", src: "electrive（媒体）" },
+        { date: "2026-12-21", lane: "other", text: "媒体报道（electrive）：磋商仍未达成妥协，理事会表决推迟到 2027 年，由立陶宛主席国接手", src: "electrive（媒体）" }
       ],
-      outlook: "议会已于 2026-12-15 通过谈判立场；理事会立场 12-09 未能达成，12-16 再次尝试的结果尚未公布，理事会立场形成后启动三方谈判。"
+      outlook: "议会已于 2026-12-15 通过谈判立场；理事会立场 12-09 未能达成，据媒体报道此后再次尝试也未成功，表决推迟到 2027 年；理事会立场形成后启动三方谈判，最早 2027 年上半年。"
     },
     milestones: []
   },
@@ -2415,7 +2416,7 @@ window.CURATED = [
     },
     council: [
       { date: "2026-10-12", stage: "wp", label: "环境理事会政策辩论", body: "环境理事会" },
-      { date: "2026-12-11", stage: "ga", label: "环境理事会目标达成总体方针", body: "环境理事会", planned: true }
+      { date: "2026-12-11", stage: "wp", label: "环境理事会未能达成总体方针，2027 年上半年再议", body: "环境理事会" }
     ],
     tracking: {
       asOf: "2026-10-25", source: "EP Legislative Train",
@@ -2425,9 +2426,9 @@ window.CURATED = [
         { date: "2026-09-15", lane: "epc", text: "ENVI 报告员 Peter Liese（EPP）提交报告草案" },
         { date: "2026-10-06", lane: "epc", text: "委员会修正案提交截止" },
         { date: "2026-10-21", lane: "other", text: "欧洲经济和社会委员会通过意见（报告员 Kädi Ristkok）" },
-        { date: "2026-12-31", lane: "epp", text: "议会目标在年底前形成立场", planned: true }
+        { date: "2026-12-16", lane: "epp", text: "议会全会表决从 12 月议程撤下，预计 2027 年 1–2 月表决" }
       ],
-      outlook: "议会与理事会目标在 2027 年第一季度达成协议。"
+      outlook: "理事会 12 月 11 日未能达成总体方针，议会也推迟了全会表决；双方目标在 2027 年初各自形成立场。"
     },
     milestones: []
   },

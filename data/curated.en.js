@@ -1883,7 +1883,7 @@ window.CURATED_EN = {
     "body": "Coreper"
    },
    {
-    "label": "Presidency tries again for a general approach (outcome not yet published)",
+    "label": "Member States still fail to agree; Council position postponed to 2027 (media reports)",
     "body": "Council"
    }
   ],
@@ -1896,9 +1896,10 @@ window.CURATED_EN = {
     "EESC adopts opinion (rapporteur Matteo Borsani)",
     "Committee of the Regions adopts opinion on the Automotive Package",
     "Plenary adopts Parliament's negotiating position (363 : 189 : 102): 95% cut for cars in 2035, up to 7.5% of it offset with EU low-carbon steel",
-    "Press report (electrive): Member States still had no Council position on 9 December; the Presidency will try again on 16 December"
+    "Press report (electrive): Member States still had no Council position on 9 December; the Presidency will try again on 16 December",
+    "Press report (electrive): talks still produced no compromise; the Council vote is postponed to 2027 and passes to the Lithuanian Presidency"
    ],
-   "outlook": "Parliament adopted its negotiating position on 2026-12-15; Member States failed to agree a Council position on 12-09 and the outcome of the 12-16 attempt has not been published; trilogues start once the Council has a position.",
+   "outlook": "Parliament adopted its negotiating position on 2026-12-15; Member States failed to agree a Council position on 12-09 and, according to press reports, a further attempt also failed and the vote was postponed to 2027; trilogues start once the Council has a position, at the earliest in H1 2027.",
    "src": [
     null,
     null,
@@ -2174,7 +2175,7 @@ window.CURATED_EN = {
     "body": "Environment Council"
    },
    {
-    "label": "Environment Council aims for a general approach",
+    "label": "Environment Council fails to agree a general approach; to resume in H1 2027",
     "body": "Environment Council"
    }
   ],
@@ -2185,9 +2186,9 @@ window.CURATED_EN = {
     "ENVI rapporteur Peter Liese (EPP) tables draft report",
     "Deadline for committee amendments",
     "EESC adopts opinion (rapporteur Kädi Ristkok)",
-    "Parliament aims to adopt its position by year-end"
+    "Plenary vote pulled from the December agenda; expected January–February 2027"
    ],
-   "outlook": "Parliament and Council aim for agreement in Q1 2027.",
+   "outlook": "The Council failed to agree on 11 December and Parliament postponed its plenary vote; both now aim to set their positions in early 2027.",
    "src": [
     null,
     null,
