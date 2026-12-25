@@ -2991,7 +2991,7 @@ window.CURATED_EN = {
    "From 2027, UK-built EVs using imported Asian cells or packs exported to the EU (and EU-built EVs exported to the UK) may lose tariff-free access and pay the 10% car tariff",
    "Final rules from 2027: no more than 45% non-originating content for vehicles (at least 55% local value), 70% local value for battery packs and 65% for cells and modules",
    "Cell and pack production in the UK or EU becomes much more valuable",
-   "The Partnership Council reportedly adopted Decision No 2/2026 on 21 Dec 2026: vehicles count as originating if the year's originating batteries at least equal those needed for exported vehicles (accounting segregation, reportedly until end-2029, covering cells, modules, packs and cathode active materials), and some origin statements stay valid longer; the final rules still apply from 1 Jan 2027, official text to be checked"
+   "The Partnership Council adopted Decision No 2/2026 on 21 Dec 2026: vehicles count as originating if the year's originating batteries at least equal those needed for exported vehicles (accounting segregation, until 31 Dec 2029, covering cells, modules, packs and cathode active materials), and origin statements based on 2026 supplier declarations stay valid until end-2028; the final rules still apply from 1 Jan 2027"
   ],
   "bi": {
    "levelNote": "Battery origin decides whether the vehicle trades tariff-free between the UK and EU",
@@ -3019,14 +3019,14 @@ window.CURATED_EN = {
   },
   "milestones": [
    "Partnership Council extends transitional rules to end-2026",
-   "Partnership Council adopts Decision No 2/2026: accounting segregation and other transitional flexibilities (reported)",
+   "Partnership Council adopts Decision No 2/2026: accounting segregation and other transitional flexibilities",
    "Transitional rules of origin expire",
    "Final Annex 3 rules apply to EVs and batteries",
    "No changes to EV and battery rules of origin before this date"
   ],
   "act": {
    "ref": "TCA Partnership Council Decision No 1/2023",
-   "statusNote": "Transitional rules expire 31 Dec 2026; final Annex 3 rules apply from 1 Jan 2027; no amendments before 2032 (except HS updates); the Partnership Council reportedly adopted Decision No 2/2026 on 21 Dec 2026, allowing temporary accounting segregation for batteries and EVs (reportedly until end-2029; the Commission proposed end-2028) and extending some origin statements, while the final rules apply as planned",
+   "statusNote": "Transitional rules expire 31 Dec 2026; final Annex 3 rules apply from 1 Jan 2027; no amendments before 2032 (except HS updates); the Partnership Council adopted Decision No 2/2026 on 21 Dec 2026 (official text published), allowing temporary accounting segregation for batteries and EVs (until end-2029; the Commission proposed end-2028) and extending some origin statements, while the final rules apply as planned",
    "basis": "UK–EU Trade and Cooperation Agreement, Article 68 and Annexes 3 and 5"
   }
  },
